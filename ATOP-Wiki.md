@@ -1,0 +1,1 @@
+Welcome to the ATOP wiki. We'll use this space to evolve our ideas and plans in their early stages; as ideas turn into specifications and guidelines, they'll be migrated into the formal documentation in the repository codebase. 
