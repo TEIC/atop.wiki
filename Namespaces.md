@@ -12,6 +12,7 @@
 * **fn:** (or nil) = `http://www.w3.org/2005/xpath-functions` for XPath functions
 * **map:** = `http://www.w3.org/2005/xpath-functions/map` for XPath maps
 * **rng:** = `http://relaxng.org/ns/structure/1.0` for RELAX NG
+* **ann:** = `http://relaxng.org/ns/compatibility/annotations/1.0` for RELAX NG annotations
 * **sch:** = `http://purl.oclc.org/dsdl/schematron` for ISO Schematron
 
  
