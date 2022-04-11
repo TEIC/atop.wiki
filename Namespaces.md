@@ -1,4 +1,4 @@
-# Namespces for use in ATOP
+# Namespaces for use in ATOP
 ## Our namespaces
 * **tei:** = `http://www.tei-c.org/ns/1.0`: main TEI namespace for document instances
 * **teix:** = `http://www.tei-c.org/ns/Examples`: TEI namespace for examples in ODD instances
