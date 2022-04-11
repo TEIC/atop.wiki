@@ -8,3 +8,6 @@ Not _necessarily_ in this order, but it is a reasonable one.
 * Move on to ODD chaining.
 * Nail down the subset of TEI that we plan to process (by tangling into RELAX NG and weaving into XHTML 5) by creating a new ODD, or by modifying p5odds.odd.
 * Work on the documentation rendering component.
+
+## Notes
+* We might went to develop a mechanism for a specification element (say, `<elementSpec>`) in the derived ODD to retain the information about which base ODD it came from. (We don’t want this to be on `@source`, though, because the derived specifications need not be derived again). This leads to a bit of a conundrum, does the output of processing a 2nd customization ODD that uses the 1st derived ODD as a base use the original base or the 1st derived ODD as its provenance? Probably both, eh?
