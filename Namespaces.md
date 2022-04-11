@@ -1,0 +1,17 @@
+# Namespces for use in ATOP
+## Our namespaces
+* **tei:** = `http://www.tei-c.org/ns/1.0`: main TEI namespace for document instances
+* **teix:** = `http://www.tei-c.org/ns/Examples`: TEI namespace for examples in ODD instances
+* **atop:** = `http://www.tei-c.org/ns/program#atop`: Namespace for XSLT templates and functions in atop project
+## The usual suspects
+* **xi:** = `http://www.w3.org/2001/XInclude` for XInclude
+* **xsl:** = `http://www.w3.org/1999/XSL/Transform` for XSLT
+* **xs:** = `http://www.w3.org/2001/XMLSchema` for XSD datatypes
+* **math:** = `http://www.w3.org/2005/xpath-functions/math` for XPath mathematic functions (I never use them — do you?)
+* **xd:** = `http://www.oxygenxml.com/ns/doc/xsl` for OXygen documentation
+* **fn:** (or nil) = `http://www.w3.org/2005/xpath-functions` for XPath functions
+* **map:** = `http://www.w3.org/2005/xpath-functions/map` for XPath maps
+* **rng:** = `http://relaxng.org/ns/structure/1.0` for RELAX NG
+* **sch:** = `http://purl.oclc.org/dsdl/schematron` for ISO Schematron
+
+ 
