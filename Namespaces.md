@@ -14,5 +14,6 @@
 * **rng:** = `http://relaxng.org/ns/structure/1.0` for RELAX NG
 * **ann:** = `http://relaxng.org/ns/compatibility/annotations/1.0` for RELAX NG annotations
 * **sch:** = `http://purl.oclc.org/dsdl/schematron` for ISO Schematron
+* **err:** = `http://www.w3.org/2005/xqt-errors` for XPath and XSLT errors.
 
  
