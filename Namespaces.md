@@ -2,7 +2,7 @@
 ## Our namespaces
 * **tei:** = `http://www.tei-c.org/ns/1.0`: main TEI namespace for document instances
 * **teix:** = `http://www.tei-c.org/ns/Examples`: TEI namespace for examples in ODD instances
-* **atop:** = `http://www.tei-c.org/ns/program#atop`: Namespace for XSLT templates and functions in atop project (why not just http://www.tei-c.org/ns/atop ?)
+* **atop:** = `http://www.tei-c.org/ns/atop`: Namespace for XSLT templates and functions in atop project (why not just http://www.tei-c.org/ns/atop ?)
 ## The usual suspects
 * **xi:** = `http://www.w3.org/2001/XInclude` for XInclude
 * **xsl:** = `http://www.w3.org/1999/XSL/Transform` for XSLT
