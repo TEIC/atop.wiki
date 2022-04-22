@@ -20,5 +20,5 @@ Issues #6 and #7 lead to a discussion about ```altIdent``` and support for diffe
 
 ## Action Items:
 
-- [ ] Syd to create a ticket about a better documentation about usage and constraints of ```altIdent```
+- [x] Syd to create a ticket about a better documentation about usage and constraints of ```altIdent```
 - [x] David to rebase PR #2 and #4 and merge them to ```dev```
