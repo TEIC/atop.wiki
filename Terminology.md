@@ -5,3 +5,4 @@ We need to establish basic terminology for products and stages in the processing
 * **Derivation** is the process by which a customization ODD is compiled/expanded against a base ODD.
 * The result of that derivation process (expanded ODD, or compiled ODD, in original terminology) is a **derived ODD**.
 * The derived ODD (which should not have any references to any base ODDs via `@source` on *Spec elements) may be used as the base ODD for a chained derivation step.
+* Creating a RELAX NG file from a derived ODD will be referred to as transpiling. In Knuth terminology, this is a tangle process.
