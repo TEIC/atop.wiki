@@ -31,7 +31,7 @@ Issues #6 and #7 lead to a discussion about ```altIdent``` and support for diffe
 
 ## Meeting 2022-04-27
 
-   * We have decided to try out Framapad for our notes
+   * We have decided to try out Framapad for our notes.
    * Task: MH will determine which attribute (@docLang or @targetLang) controls the language of the annotations in the RELAX NG output by 2022-05-04.
    * Task: MH will copy the scratchpad into the wiki page after the meeting by 2022-05-04.
    * How to deal with required enhancements in the current ODD?
