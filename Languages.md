@@ -24,7 +24,9 @@ For an `<elementSpec>` like this:
   
  if `@docLang` on schemaSpec is "ja", then the parenthesized gloss in the annotation becomes 何かしら:
 ``` 
-<a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">(何かしら) 散文の段落を示す． [3.1. Paragraphs 7.2.5. Speech Contents]</a:documentation>
+<a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">
+  (何かしら) 散文の段落を示す． [3.1. Paragraphs 7.2.5. Speech Contents]
+</a:documentation>
 ```
  and all other glosses/descs etc. are taken from the ja versions in the p5subset.
  
