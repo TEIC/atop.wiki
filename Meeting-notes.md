@@ -77,7 +77,7 @@ Elements to discuss in the following meeting:
        * `@preserveOrder`?
        * EOW1: Multiple `<content>` or `<valList>` children of `<macroSpec>` or `<dataSpec>`
        * EOW1: Multiple `<elementSpec>`s with same `@ident`
-   * Other questions to be discussed:
-       *  Does it have warnings (in which case transpilation continues) or just errors (in which case no further processing)?
+   * Other questions to be discussed concerning the derived ODD:
+       *  Does it have warnings (in which case transpilation continues) or just errors (in which case no further processing)? In other words: “stop at first sign of problem” vs “soldier on if there is even a chance of generating usable output” 
        * What should it be written in?
        *  What directory does the schema file go in?
