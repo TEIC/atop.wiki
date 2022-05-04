@@ -26,9 +26,6 @@ Issues #6 and #7 lead to a discussion about ```altIdent``` and support for diffe
 - [x] Syd to create a ticket about a better documentation about usage and constraints of ```altIdent```
 - [x] David to rebase PR #2 and #4 and merge them to ```dev```
 
-
-#  TEI ATOP 2022 notes
-
 ## Meeting 2022-04-27
 
    * We have decided to try out Framapad for our notes.
@@ -39,3 +36,43 @@ Issues #6 and #7 lead to a discussion about ```altIdent``` and support for diffe
    * We're OK with not supporting something (e.g. `@preserveOrder`), especially if we're explicit about it, and we raise a ticket with a particular category that says that we don't support it, asking for input from Council.
    * What should happen with multiple `<schemaSpec>` elements in one file? The current Stylesheets don't handle them; we also don't believe we should handle them in the sense that a derived ODD should only ever have one `<schemaSpec>`, and we believe that in the real world, nobody actually has multiple schemaSpecs in the same file, so perhaps we should just make a feature request to TEI to disallow multiple schemaSpecs. We don't have to handle this until we're writing the first stage of the process, though.
    * The first part of step 2 (transpiling) should actually be a validation stage where we check the derived ODD against a set of rules which cover things we believe to be wrong and are justified in rejecting, and things we are not yet able to handle, which we can warn about.
+
+## Meeting 2022-05-04
+
+   * Results of MH tests concerning `@docLang` vs `@targetLang`:
+       * `@docLang` changed `<gloss>` (and presumably `<desc>`) and the schema annotations
+       * `@targetLang` changed the element name (i.e., used `<altIdent xml:lang=MATCH>`)
+       * Description of the attributes is correct and the Stylesheets process them correctly
+       * Currently processor does not handle more than one `@docLang` attribute (although it’s allowed)
+       * Discussion: Does ATOP handle more than one `@docLang` value? In principle, yes.
+       * Thus use of `<xsl:result-document/>` because this allows us to generate multiple schemas from one transformation process, where (for example) `@docLang` has multiple languages.
+   * We still want a user to be able to run transform on commandline (although we may drop this later), so for now presume the ant driver sends in wacky parameter to tell the XSLT it is being run from `ant`. (Thus if it does not see that param, it can give the user info.)
+   * **Action** on Syd: contact the people working in TEIGarage to ask whether `ant` and `ant-contrib` can be integrated/supported.
+   * Assign ODD collection roles:
+       * SB will ask on TEI-L.
+       * HBS will search on GitHub for likely candidates.
+       * MH will examine the ones already on the wiki.
+   * Ask ODD providers how they want to be credited; anonymity being an option. A list of anonymous contributors can be kept on Slack if necessary so we can still contact any particular contributor.
+   * ODD header: keep provenance (except if anonymous, in which case just use an `<idno>` that corresponds to that list on Slack), license, and modifications implemented by us.
+   * We decided last week that step 1 of transpiling a derived ODD into RELAX NG is a validation stage. Preliminary list of things that will be checked (EOW1 means either error, or a warning that only the first will be processed, others will be ignored): 
+       * Error: More than 1 `<schemaSpec>` (which does not preclude more than 1 in a customization ODD; we will decide that later)
+       * Error: contains `@source` on ODD element(s)
+       * Error: contains `<specGrpRef>` or `<xi:include>`
+       * Warn: contains `<specGrp>`
+           * We are not sure that `<specGrp>` and `<specGrpRef>` should ever appear in the schemaSpec of a derived ODD, because they are essentially a grouping and inclusion mechanism for organizing documentation (the prose). MH to check this understanding by a) generating some derived ODDs, and b) contacting James, who is an expert on this.
+       * Something we can’t handle on `@docLang` or `@targetLang` per above conversation (we do not have to worry about multiple values on `@targetLang`, only 1 is allowed; do we care if one of the values of `@docLang` is not a proper BCP 47 language tag? As long as it matches an `@xml:lang`, it will work, ey?
+               * Check `@xml:lang` values in pertinent elements and create warning if there is no match
+               * EOW1: Multiple `<altIdent>` siblings without `@xml:lang` or the same `@xml:lang`
+
+
+Elements to discuss in the following meeting:
+
+   * Concerning the things to be checked in the derived ODD:
+       * `<*Ref>` things that cannot be found?
+       * `@preserveOrder`?
+       * EOW1: Multiple `<content>` or `<valList>` children of `<macroSpec>` or `<dataSpec>`
+       * EOW1: Multiple `<elementSpec>`s with same `@ident`
+   * Other questions to be discussed:
+       *  Does it have warnings (in which case transpilation continues) or just errors (in which case no further processing)?
+       * What should it be written in?
+       *  What directory does the schema file go in?
