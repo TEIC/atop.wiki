@@ -2,11 +2,51 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-05-25](#meeting-2022-05-25)
   * [Meeting 2022-05-18](#meeting-2022-05-18)
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2022-05-25
+
+   * Notes concerning the compilation of samples\_ODDS (with references).
+       * Decision: ODDs that are not a simple .odd file, but have multiple parts (a few of which are so complex they have their own build files) will be included (creating any necessary subdirectories).
+       * Lou reminds me we should look in [https://github.com/TEIC/TEI/tree/dev/Extensions](https://github.com/TEIC/TEI/tree/dev/Extensions).
+       * ODDs included in the repo (many at Lou’s suggestion):
+           * [https://github.com/istex/odd-istex/blob/master/tei-istex.odd](https://github.com/istex/odd-istex/blob/master/tei-istex.odd):
+           * [https://www.deutschestextarchiv.de/doku/basisformat/schema.html](https://www.deutschestextarchiv.de/doku/basisformat/schema.html)  (added “ODD des DTABf für Manuskripte” and for “ODD des DTABf für Drucke” we included the more recent version found in GitHub repo)
+           * [https://lodel.org/ns/odd/tei.openedition.1.6.2.odd.xml](https://lodel.org/ns/odd/tei.openedition.1.6.2.odd.xml): 
+           * [https://lombardpress.org/schema/docs/](https://lombardpress.org/schema/docs/):  (added release version ones to the repo, BUT NOTE: no license)
+           * [https://raw.githubusercontent.com/scottphamlin/kitmarloweproject/master/Marlowe\_odd.xml](https://raw.githubusercontent.com/scottphamlin/kitmarloweproject/master/Marlowe\_odd.xml): 
+           * ODDs behind [http://www.bvh.univ-tours.fr/XML-TEI/odd/odd.html](http://www.bvh.univ-tours.fr/XML-TEI/odd/odd.html)
+           * [http://portal.textometrie.org/bfm/files/BFM-MSS-ODD.xml](http://portal.textometrie.org/bfm/files/BFM-MSS-ODD.xml): 
+           * DHQ ODD
+       * Lou points out that the search [https://github.com/search?l=XML\&o=desc\&p=1\&q=schemaSpec\&s=indexed\&type=Code](https://github.com/search?l=XML\&o=desc\&p=1\&q=schemaSpec\&s=indexed\&type=Code) 
+       * []Appendix: List of some complex TEI Customizations[]
+           * LB: [https://github.com/COST-ELTeC/Schemas/tree/master/ODD](https://github.com/COST-ELTeC/Schemas/tree/master/ODD) Note — see ../README.md
+           * MSMcQ: [https://uyghur.ittc.ku.edu/2018/05/atmo-schema-augmentation.xml](https://uyghur.ittc.ku.edu/2018/05/atmo-schema-augmentation.xml)
+           * EBB: [https://github.com/DigitalMitford/DM\_documentation/blob/master/MitfordODD/mitfordEditable.odd](https://github.com/DigitalMitford/DM\_documentation/blob/master/MitfordODD/mitfordEditable.odd)
+           * SB: [https://github.com/kshawkin/Best-Practices-for-TEI-in-Libraries/tree/master/BestPractices](https://github.com/kshawkin/Best-Practices-for-TEI-in-Libraries/tree/master/BestPractices)
+           * RV: [https://github.com/EarlyModernSongscapes/songscapes/blob/master/data/odd/mei-source.xml](https://github.com/EarlyModernSongscapes/songscapes/blob/master/data/odd/mei-source.xml)
+           * PS: [https://github.com/edirom/WeGA-ODD/](https://github.com/edirom/WeGA-ODD/)
+           * TEILex0 :[https://github.com/DARIAH-ERIC/lexicalresources/tree/master/Schemas/TEILex0](https://github.com/DARIAH-ERIC/lexicalresources/tree/master/Schemas/TEILex0)
+   * 
+
+   * A decision: use Ant as the build runner, and have one build file which runs the tests on our own codebase; that one could/should be run as a pre-push git hook so we don't depend on the CI server to find errors (although we will also have CI builds that do this on the TEI Jenkins servers). Depend on a local install of ant, but put saxon, trangex and jing directly into the repo in a lib folder; we're not yet clear on whether we should add ant-contrib directly or ask the end-user to install it.
+   * Action on DM: create a build step to run XSpec to test the atop files
+   * Action on MH:  create lib/ hierarchy with:
+       * Saxon
+       * jing
+       * trang
+       * XSpec (DM)
+       * Mausatron
+       * ant-contrib?
+   * Action on SB: Create in\_vivo/ and in\_vitro/ subdirs for ODDs
+   * Action on SB: generate derivations of complex customizations in in\_vivo
+   * Action on SB: check with MS \& JC whether atop should be presented during Council report (in which case, make sure council report is at least ½ hour long) or submitted as a paper.
+   * Action on HBS: download a few additional ODD files that have “peculiarities” and add source information for each one of the files already in the repo
+   * Next week: In vitro tests for `<content>`. Note: derived ODDs should be self-contained. All datatypes and macrospecs should be there. It seems that this is already the behaviour of current Stylesheets.
 
 ## Meeting 2022-05-18
 
