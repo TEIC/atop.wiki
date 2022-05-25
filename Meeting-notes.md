@@ -23,7 +23,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
            * [http://portal.textometrie.org/bfm/files/BFM-MSS-ODD.xml](http://portal.textometrie.org/bfm/files/BFM-MSS-ODD.xml): 
            * DHQ ODD
        * Lou points out that the search [https://github.com/search?l=XML\&o=desc\&p=1\&q=schemaSpec\&s=indexed\&type=Code](https://github.com/search?l=XML\&o=desc\&p=1\&q=schemaSpec\&s=indexed\&type=Code) 
-       * []Appendix: List of some complex TEI Customizations[]
+       * Appendix: List of some complex TEI Customizations
            * LB: [https://github.com/COST-ELTeC/Schemas/tree/master/ODD](https://github.com/COST-ELTeC/Schemas/tree/master/ODD) Note — see ../README.md
            * MSMcQ: [https://uyghur.ittc.ku.edu/2018/05/atmo-schema-augmentation.xml](https://uyghur.ittc.ku.edu/2018/05/atmo-schema-augmentation.xml)
            * EBB: [https://github.com/DigitalMitford/DM\_documentation/blob/master/MitfordODD/mitfordEditable.odd](https://github.com/DigitalMitford/DM\_documentation/blob/master/MitfordODD/mitfordEditable.odd)
