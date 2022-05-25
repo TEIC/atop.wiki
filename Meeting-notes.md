@@ -31,7 +31,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
            * RV: [https://github.com/EarlyModernSongscapes/songscapes/blob/master/data/odd/mei-source.xml](https://github.com/EarlyModernSongscapes/songscapes/blob/master/data/odd/mei-source.xml)
            * PS: [https://github.com/edirom/WeGA-ODD/](https://github.com/edirom/WeGA-ODD/)
            * TEILex0 :[https://github.com/DARIAH-ERIC/lexicalresources/tree/master/Schemas/TEILex0](https://github.com/DARIAH-ERIC/lexicalresources/tree/master/Schemas/TEILex0)
-   * 
+  
 
    * A decision: use Ant as the build runner, and have one build file which runs the tests on our own codebase; that one could/should be run as a pre-push git hook so we don't depend on the CI server to find errors (although we will also have CI builds that do this on the TEI Jenkins servers). Depend on a local install of ant, but put saxon, trangex and jing directly into the repo in a lib folder; we're not yet clear on whether we should add ant-contrib directly or ask the end-user to install it.
    * Action on DM: create a build step to run XSpec to test the atop files
