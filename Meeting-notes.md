@@ -2,12 +2,39 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-06-08](#meeting-2022-06-08)
   * [Meeting 2022-06-01](#meeting-2022-06-01)
   * [Meeting 2022-05-25](#meeting-2022-05-25)
   * [Meeting 2022-05-18](#meeting-2022-05-18)
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2022-06-08
+
+### Present: DM, HBS, SB, MDH
+
+#### Agenda
+
+* Initial discussion relating to @SB's unique-ident() function; both MDH and DM have objections, but these may be moot since we may not need the function anyway, and if we do, can we not just use generate-id(), since we believe that a derived ODD should only have one *Spec element for any given item.
+
+* The arrangement of the in vivo ODDs. Action on: HBS: add complex odds to sample directory.
+
+* The in vitro ODD(s) for <content>. (SB)
+
+* Getting ant​ to run XSpec (DM): https://github.com/TEIC/atop/pull/12. Universally admired and merged.
+
+* XSpec tests for calls that should fail? (SB,DM; see functions_module.xspec)
+
+* How to handle large @minOccurs and @maxOccurs — Do we set a limit (as current Stylesheets do; it is 400 by default, search for $maxint in odds/teiodds.xsl), or just let user get an enormous RNG schema if she is silly enough to use minOccurs=100 maxOccurs=10000? (SB). Not addressed because of time.
+
+* One week remains for submission to TEI Members Meeting. We don't believe we have enough to say for a full-length session, as suggested by JC, but we can do a 20-minute paper. But SB will check with Council whether they want a formal report, and if so whether we can get 30 minutes on the schedule for that, or whether we should submit a formal paper. We are tending towards submitting a paper because we will get useful feedback from the review process, and we may be able to engage more people. 
+
+### Actions items:
+
+- [x] SB to talk to Council re Members Meeting report.
+- [x] DM to look into XSpec tests that are supposed to test failure.
+- [x] Everyone to think about what should go into a Members Meeting paper or report. 
 
 ## Meeting 2022-06-01
   * As of Oct 22 Nick will find it nearly impossible to make the Wed 15:15Z meetings, so by Sep 22 we should schedule a new meeting time. **Action on SB by 2022-09-15**: send out Doodle poll or whatever to schedule new meeting time.
@@ -164,28 +191,4 @@ Issues #6 and #7 lead to a discussion about ```altIdent``` and support for diffe
 - [x] Syd to create a ticket about a better documentation about usage and constraints of ```altIdent```
 - [x] David to rebase PR #2 and #4 and merge them to ```dev```
 
-## Meeting 2022-06-08
 
-### Present: DM, HBS, SB, MDH
-
-#### Agenda
-
-* Initial discussion relating to @SB's unique-ident() function; both MDH and DM have objections, but these may be moot since we may not need the function anyway, and if we do, can we not just use generate-id(), since we believe that a derived ODD should only have one *Spec element for any given item.
-
-* The arrangement of the in vivo ODDs. Action on: HBS: add complex odds to sample directory.
-
-* The in vitro ODD(s) for <content>. (SB)
-
-* Getting ant​ to run XSpec (DM): https://github.com/TEIC/atop/pull/12. Universally admired and merged.
-
-* XSpec tests for calls that should fail? (SB,DM; see functions_module.xspec)
-
-* How to handle large @minOccurs and @maxOccurs — Do we set a limit (as current Stylesheets do; it is 400 by default, search for $maxint in odds/teiodds.xsl), or just let user get an enormous RNG schema if she is silly enough to use minOccurs=100 maxOccurs=10000? (SB). Not addressed because of time.
-
-* One week remains for submission to TEI Members Meeting. We don't believe we have enough to say for a full-length session, as suggested by JC, but we can do a 20-minute paper. But SB will check with Council whether they want a formal report, and if so whether we can get 30 minutes on the schedule for that, or whether we should submit a formal paper. We are tending towards submitting a paper because we will get useful feedback from the review process, and we may be able to engage more people. 
-
-### Actions items:
-
-- [x] SB to talk to Council re Members Meeting report.
-- [x] DM to look into XSpec tests that are supposed to test failure.
-- [x] Everyone to think about what should go into a Members Meeting paper or report. 
