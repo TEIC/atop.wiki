@@ -20,13 +20,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 * The arrangement of the in vivo ODDs. Action on: HBS: add complex odds to sample directory.
 
-* The in vitro ODD(s) for <content>. (SB)
+* The in vitro ODD(s) for `<content>`. (SB)
 
 * Getting ant​ to run XSpec (DM): https://github.com/TEIC/atop/pull/12. Universally admired and merged.
 
 * XSpec tests for calls that should fail? (SB,DM; see functions_module.xspec)
 
-* How to handle large @minOccurs and @maxOccurs — Do we set a limit (as current Stylesheets do; it is 400 by default, search for $maxint in odds/teiodds.xsl), or just let user get an enormous RNG schema if she is silly enough to use minOccurs=100 maxOccurs=10000? (SB). Not addressed because of time.
+* How to handle large `@minOccurs` and `@maxOccurs` — Do we set a limit (as current Stylesheets do; it is 400 by default, search for `$maxint` in odds/teiodds.xsl), or just let user get an enormous RNG schema if she is silly enough to use minOccurs=100 maxOccurs=10000? (SB). Not addressed because of time.
 
 * One week remains for submission to TEI Members Meeting. We don't believe we have enough to say for a full-length session, as suggested by JC, but we can do a 20-minute paper. But SB will check with Council whether they want a formal report, and if so whether we can get 30 minutes on the schedule for that, or whether we should submit a formal paper. We are tending towards submitting a paper because we will get useful feedback from the review process, and we may be able to engage more people. 
 
