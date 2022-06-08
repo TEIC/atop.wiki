@@ -12,7 +12,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 ## Meeting 2022-06-01
   * As of Oct 22 Nick will find it nearly impossible to make the Wed 15:15Z meetings, so by Sep 22 we should schedule a new meeting time. **Action on SB by 2022-09-15**: send out Doodle poll or whatever to schedule new meeting time.
   * **Action on MH by 2022-09-01**: Replace Saxon 10 with Saxon 11 (to make sure that we don’t build in any features which will break (e.g. use of `document-uri()` from the context of a collection).
-  * We agreed to defer much of the proposed agenda, including folder naming conventions, to next week (2022-06-08) in order to thoroughly discuss `atop:unique-ident()`. We came up with some code for it [which SB re-wrote after the meeting].
+  * We agreed to defer much of the proposed agenda, including folder naming conventions, to next week (2022-06-08) in order to thoroughly discuss `atop:unique-ident()`. We came up with some code for it [which SB re-wrote after the meeting]: [results](https://github.com/TEIC/atop/blob/a71a0dcd062eb000950a6e965ede4b3fc263444b/XSLT/modules/functions_module.xslt#L42).
 
 ## Meeting 2022-05-25
 
