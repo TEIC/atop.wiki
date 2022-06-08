@@ -2,11 +2,17 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-06-01](#meeting-2022-06-01)
   * [Meeting 2022-05-25](#meeting-2022-05-25)
   * [Meeting 2022-05-18](#meeting-2022-05-18)
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2022-06-01
+  * As of Oct 22 Nick will find it nearly impossible to make the Wed 15:15Z meetings, so by Sep 22 we should schedule a new meeting time. **Action on SB by 2022-09-15**: send out Doodle poll or whatever to schedule new meeting time.
+  * **Action on MH by 2022-09-01**: Replace Saxon 10 with Saxon 11 (to make sure that we don’t build in any features which will break (e.g. use of `document-uri()` from the context of a collection).
+  * We agreed to defer much of the proposed agenda, including folder naming conventions, to next week (2022-06-08) in order to thoroughly discuss `atop:unique-ident()`. We came up with some code for it [which SB re-wrote after the meeting].
 
 ## Meeting 2022-05-25
 
