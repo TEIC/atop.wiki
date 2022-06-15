@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-06-15](#meeting-2022-06-15)
   * [Meeting 2022-06-08](#meeting-2022-06-08)
   * [Meeting 2022-06-01](#meeting-2022-06-01)
   * [Meeting 2022-05-25](#meeting-2022-05-25)
@@ -9,6 +10,124 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## 2022-06-15
+
+   * One week remains for submission to TEI Members Meeting. We don't believe we have enough to say for a full-length session, as suggested by James, but we can do a 20-minute paper. But SB will check with Council whether they want a formal report, and if so whether we can get 30 minutes on the schedule for that, or whether we should submit a formal paper. We are tending towards submitting a paper because we will get useful feedback from the review process, and we may be able to engage more people. 
+       * ATOP -- A new TEI ODD Processor
+       * Keywords: ODD, schema, RELAX NG, XSLT Stylesheets, ODD chaining
+       * Abstract:
+           * Who is involved?
+           * Why is it needed?
+           * How far have we got?
+               * Decisions so far
+               * Processing sequence
+                   * pre-flight schema
+                   * assembling customization ODD \& base ODD  (and chaining)
+                   * [double-check validity of derived ODD]
+                   * XSLT derived ODD -> RNG]
+               * Plan of work (derived ODD -> RELAX NG XML, then go back to work on deriving/chaining)
+               * XSpec testing framework along the way
+           * demo (if we’re lucky)
+   * How to handle large @minOccurs and @maxOccurs — Do we set a limit (as current Stylesheets do; it is 400 by default, search for $maxint in odds/teiodds.xsl), or just let user get an enormous RNG schema if she is silly enough to use minOccurs=100 maxOccurs=10000? (SB)
+       * Decision— At least at first (until it’s a problem), no upper bound. HOWEVER, the pre-flight input schema check should issue a warning if @maxOccurs > 100 (or whatever).
+       * Note— Another use of this input schema would be to check @source attr is resolvable.
+
+
+
+
+
+
+       * I'm uncertain if we need an internal representation of minOccurs/maxOccurs (cf. atop:min-max-to-int) at all. Why not use a named template that is called with RelaxNG content, its min and max occurrence and returns a corresponding RelaxNG pattern?
+
+```
+        <xd:doc>
+
+            <xd:desc>
+
+                <xd:p>Given element content, an optional minimum, and an optional maximum occurrence, return a corresponding RelaxNG pattern.</xd:p>
+
+            </xd:desc>
+
+            <xd:param name="pContent">Element content</xd:param>
+
+            <xd:param name="pMinOccurrence">Minimum occurrence, defaults to 1.</xd:param>
+
+            <xd:param name="pMaxOccurrence">Maximum occurrence, defaults to 1.</xd:param>
+
+            <xd:return>RelaxNG pattern</xd:return>
+
+        </xd:doc>
+
+        <xsl:template name="atop:repeat-content" as="element()*">
+
+            <xsl:param name="pContent" as="element()*"/>
+
+            <xsl:param name="pMinOccurrence" as="xs:integer?"/>
+
+            <xsl:param name="pMaxOccurrence" as="xs:string?"/>
+
+            <xsl:if test="exists($pContent)">
+
+                <xsl:variable name="vMinOccurrence" as="xs:integer" select="($pMinOccurrence, 1)[1]"/>
+
+                <xsl:variable name="vMaxOccurrence" as="xs:string" select="($pMaxOccurrence, '1')[1]"/>
+
+                <xsl:for-each select="1 to $vMinOccurrence">
+
+                    <xsl:sequence select="$pContent"/>
+
+                </xsl:for-each>
+
+                <xsl:choose>
+
+                    <xsl:when test="$pMaxOccurrence eq 'unbounded'">
+
+                        <rng:zeroOrMore>
+
+                            <xsl:sequence select="$pContent"/>
+
+                        </rng:zeroOrMore>
+
+                    </xsl:when>
+
+                    <xsl:otherwise>
+
+                        <xsl:for-each select="($vMinOccurrence + 1) to xs:integer($vMaxOccurrence)">
+
+                            <rng:optional>
+
+                                <xsl:sequence select="$pContent"/>
+
+                            </rng:optional>
+
+                        </xsl:for-each>
+
+                    </xsl:otherwise>
+
+                </xsl:choose>
+
+            </xsl:if>
+
+        </xsl:template>
+
+```
+
+   * Reconsider usage of modules (DM)
+       * Take for example a function that uses a global variable to avoid a magic string. The function is defined in function\_module.xslt, the variable in global\_vars\_module.xslt. If this is the case, then function\_module.xslt has an implicit dependency on global\_var\_module.xslt. This is not good. [Note that Oxygen handles this with Main/Master Files.]
+           * One consequence: XSpec tests for functions cannot run against function\_module.xslt but e.g. against a stylesheet that includes both files.
+       * Decision: We keep the modules and revisit this issue later
+   * New functions (DM)
+       * `atop:get-element-QName ($elementSpec as element(elementSpec)) as xs:QName`
+       * `atop:get-attribute-QName ($elementSpec as element(elementSpec)) as xs:QName`
+   * New terminology: Assembling (DM)
+       * **Assembling** is the process by which references to external components are merged into a customization ODD.
+   * Action on MDH: Raise a TEI issue to question why e.g. elementSpec is available in all sorts of ridiculous contexts. It's arguable that most tagdocs elements should only be available in other tagdocs elements, and if we can constrain this (e.g. elementSpec can only be a child of specGrp or schemaSpec) our work will be much easier.
+   * Action on MDH: Create a content\_module.xslt file to contain the named templates above, and more as we write it.
+   * Action on HBS: Create an in-vitro ODD intended for testing <content> processing.
+   * Action on DM: Expand comments in functions\_module to explain the logic around ident sequence.
+   * Action on DM: Check XSpec tests for calls that should fail? (SB,DM; see functions\_module.xspec)
+
 
 ## Meeting 2022-06-08
 
