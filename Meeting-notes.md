@@ -122,8 +122,8 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
        * `atop:get-attribute-QName ($elementSpec as element(elementSpec)) as xs:QName`
    * New terminology: Assembling (DM)
        * **Assembling** is the process by which references to external components are merged into a customization ODD.
-   * Action on MDH: Raise a TEI issue to question why e.g. elementSpec is available in all sorts of ridiculous contexts. It's arguable that most tagdocs elements should only be available in other tagdocs elements, and if we can constrain this (e.g. elementSpec can only be a child of specGrp or schemaSpec) our work will be much easier.
-   * Action on MDH: Create a content\_module.xslt file to contain the named templates above, and more as we write it.
+   * Action on MDH: Raise a TEI issue to question why e.g. elementSpec is available in all sorts of ridiculous contexts. It's arguable that most tagdocs elements should only be available in other tagdocs elements, and if we can constrain this (e.g. elementSpec can only be a child of specGrp or schemaSpec) our work will be much easier. (Done 2022-06-15.)
+   * Action on MDH: Create a content\_module.xslt file to contain the named templates above, and more as we write it. (Done 2022-06-15.)
    * Action on HBS: Create an in-vitro ODD intended for testing <content> processing.
    * Action on DM: Expand comments in functions\_module to explain the logic around ident sequence.
    * Action on DM: Check XSpec tests for calls that should fail? (SB,DM; see functions\_module.xspec)
