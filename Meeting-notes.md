@@ -32,87 +32,45 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
    * How to handle large @minOccurs and @maxOccurs — Do we set a limit (as current Stylesheets do; it is 400 by default, search for $maxint in odds/teiodds.xsl), or just let user get an enormous RNG schema if she is silly enough to use minOccurs=100 maxOccurs=10000? (SB)
        * Decision— At least at first (until it’s a problem), no upper bound. HOWEVER, the pre-flight input schema check should issue a warning if @maxOccurs > 100 (or whatever).
        * Note— Another use of this input schema would be to check @source attr is resolvable.
-
-
-
-
-
-
-       * I'm uncertain if we need an internal representation of minOccurs/maxOccurs (cf. atop:min-max-to-int) at all. Why not use a named template that is called with RelaxNG content, its min and max occurrence and returns a corresponding RelaxNG pattern?
-
+       * I (DM) am not certain we need an internal representation of minOccurs/maxOccurs (cf. atop:min-max-to-int) at all. Why not use a named template that is called with RelaxNG content, its min and max occurrence and returns a corresponding RelaxNG pattern?
 ```
-        <xd:doc>
+<xd:doc>
+  <xd:desc>
+    <xd:p>Given element content, an optional minimum, and an optional maximum occurrence, return a corresponding RelaxNG pattern.</xd:p>
+  </xd:desc>
+  <xd:param name="pContent">Element content</xd:param>
+  <xd:param name="pMinOccurrence">Minimum occurrence, defaults to 1.</xd:param>
+  <xd:param name="pMaxOccurrence">Maximum occurrence, defaults to 1.</xd:param>
+  <xd:return>RelaxNG pattern</xd:return>
+</xd:doc>
 
-            <xd:desc>
-
-                <xd:p>Given element content, an optional minimum, and an optional maximum occurrence, return a corresponding RelaxNG pattern.</xd:p>
-
-            </xd:desc>
-
-            <xd:param name="pContent">Element content</xd:param>
-
-            <xd:param name="pMinOccurrence">Minimum occurrence, defaults to 1.</xd:param>
-
-            <xd:param name="pMaxOccurrence">Maximum occurrence, defaults to 1.</xd:param>
-
-            <xd:return>RelaxNG pattern</xd:return>
-
-        </xd:doc>
-
-        <xsl:template name="atop:repeat-content" as="element()*">
-
-            <xsl:param name="pContent" as="element()*"/>
-
-            <xsl:param name="pMinOccurrence" as="xs:integer?"/>
-
-            <xsl:param name="pMaxOccurrence" as="xs:string?"/>
-
-            <xsl:if test="exists($pContent)">
-
-                <xsl:variable name="vMinOccurrence" as="xs:integer" select="($pMinOccurrence, 1)[1]"/>
-
-                <xsl:variable name="vMaxOccurrence" as="xs:string" select="($pMaxOccurrence, '1')[1]"/>
-
-                <xsl:for-each select="1 to $vMinOccurrence">
-
-                    <xsl:sequence select="$pContent"/>
-
-                </xsl:for-each>
-
-                <xsl:choose>
-
-                    <xsl:when test="$pMaxOccurrence eq 'unbounded'">
-
-                        <rng:zeroOrMore>
-
-                            <xsl:sequence select="$pContent"/>
-
-                        </rng:zeroOrMore>
-
-                    </xsl:when>
-
-                    <xsl:otherwise>
-
-                        <xsl:for-each select="($vMinOccurrence + 1) to xs:integer($vMaxOccurrence)">
-
-                            <rng:optional>
-
-                                <xsl:sequence select="$pContent"/>
-
-                            </rng:optional>
-
-                        </xsl:for-each>
-
-                    </xsl:otherwise>
-
-                </xsl:choose>
-
-            </xsl:if>
-
-        </xsl:template>
-
+<xsl:template name="atop:repeat-content" as="element()*">
+  <xsl:param name="pContent" as="element()*"/>
+  <xsl:param name="pMinOccurrence" as="xs:integer?"/>
+  <xsl:param name="pMaxOccurrence" as="xs:string?"/>
+  <xsl:if test="exists($pContent)">
+    <xsl:variable name="vMinOccurrence" as="xs:integer" select="($pMinOccurrence, 1)[1]"/>
+    <xsl:variable name="vMaxOccurrence" as="xs:string" select="($pMaxOccurrence, '1')[1]"/>
+    <xsl:for-each select="1 to $vMinOccurrence">
+      <xsl:sequence select="$pContent"/>
+    </xsl:for-each>
+    <xsl:choose>
+      <xsl:when test="$pMaxOccurrence eq 'unbounded'">
+        <rng:zeroOrMore>
+          <xsl:sequence select="$pContent"/>
+        </rng:zeroOrMore>
+      </xsl:when>
+      <xsl:otherwise>
+        <xsl:for-each select="($vMinOccurrence + 1) to xs:integer($vMaxOccurrence)">
+          <rng:optional>
+            <xsl:sequence select="$pContent"/>
+          </rng:optional>
+        </xsl:for-each>
+      </xsl:otherwise>
+    </xsl:choose>
+  </xsl:if>
+</xsl:template>
 ```
-
    * Reconsider usage of modules (DM)
        * Take for example a function that uses a global variable to avoid a magic string. The function is defined in function\_module.xslt, the variable in global\_vars\_module.xslt. If this is the case, then function\_module.xslt has an implicit dependency on global\_var\_module.xslt. This is not good. [Note that Oxygen handles this with Main/Master Files.]
            * One consequence: XSpec tests for functions cannot run against function\_module.xslt but e.g. against a stylesheet that includes both files.
