@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-06-22](#meeting-2022-06-22)
   * [Meeting 2022-06-15](#meeting-2022-06-15)
   * [Meeting 2022-06-08](#meeting-2022-06-08)
   * [Meeting 2022-06-01](#meeting-2022-06-01)
@@ -11,7 +12,29 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
-## 2022-06-15
+## Meeting 2022-06-22
+
+    Decision: we will use the schemaSpec as the root TEI element for derived ODDs to differentiate between them and input ODDs, so that we can associate different schemas with them in the Oxygen environment. Action on MH to test this and set it up using tei_all for both cases, anticipating that we will have a special schema to validate derived ODDs in the future. We should probably develop the derived ODD schema in both RELAX NG and ODD, to see if we come up with differences.
+
+    The chain now becomes slightly more complex:
+
+    Take a set of source ODDs and
+
+    a) assemble (include external stuff in the ODD);
+
+    b) apply change instructions based on @mode (which may be a lather-rinse-repeat cycle, repeated until there are no mode=change left to apply). This gives us a pre-derived ODD, and this would be the input to any documentation generation process.
+
+    c) discard everything which is not schemaSpec, and simplify the use of TEI elements in the prose of glosses, descs, remarks and so on.
+
+    d) validate the resulting schemaSpec against our special derived ODD schema.
+
+    e) process the derived ODD to create the RELAX NG.
+
+Action on MH to start building a RELAX NG schema directly for the schemaSpec-rooted derived ODD (derivedSchemaSpec.rng), and on Action on SB to do the same using ODD (derivedSchemaSpec.odd).
+
+    XSpec and dynamic errors: https://github.com/xspec/xspec/wiki/Testing-Dynamic-Errors
+
+## Meeting 2022-06-15
 
    * One week remains for submission to TEI Members Meeting. We don't believe we have enough to say for a full-length session, as suggested by James, but we can do a 20-minute paper. But SB will check with Council whether they want a formal report, and if so whether we can get 30 minutes on the schedule for that, or whether we should submit a formal paper. We are tending towards submitting a paper because we will get useful feedback from the review process, and we may be able to engage more people. 
        * ATOP -- A new TEI ODD Processor
