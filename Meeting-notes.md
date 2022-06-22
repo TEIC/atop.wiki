@@ -19,15 +19,15 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
  * The chain now becomes slightly more complex:
  * Take a set of source ODDs and
 
-     ** a) assemble (include external stuff in the ODD);
+    * a) assemble (include external stuff in the ODD);
 
-     ** b) apply change instructions based on @mode (which may be a lather-rinse-repeat cycle, repeated until there are no mode=change left to apply). This gives us a pre-derived ODD, and this would be the input to any documentation generation process.
+    * b) apply change instructions based on @mode (which may be a lather-rinse-repeat cycle, repeated until there are no mode=change left to apply). This gives us a pre-derived ODD, and this would be the input to any documentation generation process.
 
-     ** c) discard everything which is not schemaSpec, and simplify the use of TEI elements in the prose of glosses, descs, remarks and so on.
+    * c) discard everything which is not schemaSpec, and simplify the use of TEI elements in the prose of glosses, descs, remarks and so on.
 
-     ** d) validate the resulting schemaSpec against our special derived ODD schema.
+    * d) validate the resulting schemaSpec against our special derived ODD schema.
 
-     ** e) process the derived ODD to create the RELAX NG.
+    * e) process the derived ODD to create the RELAX NG.
 
  * Action on MH to start building a RELAX NG schema directly for the schemaSpec-rooted derived ODD (derivedSchemaSpec.rng), and on Action on SB to do the same using ODD (derivedSchemaSpec.odd).
 
