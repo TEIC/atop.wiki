@@ -16,10 +16,10 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 ## Meeting 2022-06-29
 
 * Back to nomenclature. We're beginning to figure out what a derived ODD is, but we don't yet have nomenclature to separate the two stages before it: combining in input subset with a new customization, then filtering out unwanted language materials and prose. We could call the last step localization: it prunes the tree to remove unwanted stuff, and that includes material unwanted because it's not in the target language.
- - customization ODD + language ODD -> derived ODD
- - derived ODD pruned & localized (i.e., lang selection) -> pruned, localized ODD
- - We read the PLODD for creating RNG (it has `@xml:lang`, which gets copied to <a:annotation>
- - We will probably separate the localization and pruning stages.
+   - customization ODD + language ODD -> derived ODD
+   - derived ODD pruned & localized (i.e., lang selection) -> pruned, localized ODD
+   - We read the PLODD for creating RNG (it has `@xml:lang`, which gets copied to <a:annotation>
+   - We will probably separate the localization and pruning stages.
 
 * We should follow the pattern of the XInclude language fix-up specification and in the early phases of the process, we should do the same thing, and decorate every element with `@xml:lang`. We can also call this process language fix-up. We may actually have to do this at multiple stages in the process.
 
