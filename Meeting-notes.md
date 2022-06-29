@@ -11,6 +11,30 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+  * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2022-06-29
+
+    * Back to nomenclature. We're beginning to figure out what a derived ODD is, but we don't yet have nomenclature to separate the two stages before it: combining in input subset with a new customization, then filtering out unwanted language materials and prose. We could call the last step localization: it prunes the tree to remove unwanted stuff, and that includes material unwanted because it's not in the target language.
+
+    > * customization ODD + language ODD -> derived ODD
+    > *     derived ODD pruned & localized (i.e., lang selection) -> pruned, localized ODD
+    > *     We read the PLODD for creating RNG (it has `@xml:lang`, which gets copied to <a:annotation>
+    > *     We will probably separate the localization and pruning stages.
+
+    * We should follow the pattern of the XInclude language fix-up specification and in the early phases of the process, we should do the same thing, and decorate every element with `@xml:lang`. We can also call this process language fix-up. We may actually have to do this at multiple stages in the process.
+
+*     Action on MDH to update the wiki nomenclature page.
+*     Question we have to consider: Do we need to perform xml:base fix-up when using, e.g., `<elementRef>`? Consensus is yes, we do. 
+*     Suggestion: absolutify every relative URI early in the processing, so there are no more relative URIs to worry about. (Which is the same as base-uri fixup?)
+
+*     Suggestion: we generate a base-uri for every piece of incoming content, make use of that throughout our own processing, but then we discard the base-uri in the output RELAX NG, leaving any remaining issues to the user, since we can't control where the output RELAX NG will end up.
+
+*     Another possible ticket to improve ODD specification: when you define Schematron, you should EITHER depend entirely on the context in the ODD to provide the context for the Schematron rule, OR you should provide a fully-fledged @context attribute. Action on SB to investigate whether a constraintSpec without @context in the context of a classSpec should trigger an error, because the inherent context is meaningless.
+
+*     Suggestion: We should define quite clearly in which contexts a <constraint> has a useful context which we put on @context (and what it is), and thus in which contexts it does not.
+
+*     Attributes needed on schemaSpec in a derived ODD are only: start, xml:lang, xml:id, prefix, defaultExceptions.
 
 ## Meeting 2022-06-22
 
