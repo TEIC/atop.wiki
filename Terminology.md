@@ -2,7 +2,7 @@ We need to establish basic terminology for products and stages in the processing
 
 * The **original base ODD**, which is normally p5subset.xml.
 * A **customization ODD**, which is compiled/expanded/processed against a base ODD.
-* (NEW) **Assembling** is the process by which references to external components are merged into a customization ODD (NEW)
+* **Assembling** is the process by which references to external components are merged into a customization ODD.
 * **Derivation** is the process by which a customization ODD is compiled/expanded against a base ODD.
 * The result of that derivation process (expanded ODD, or compiled ODD, in original terminology) is a **derived ODD**.
 * The derived ODD (which should not have any references to any base ODDs via `@source` on *Spec elements) may be used as the base ODD for a chained derivation step.
