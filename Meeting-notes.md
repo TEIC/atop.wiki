@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-07-06](#meeting-2022-07-06)
   * [Meeting 2022-06-22](#meeting-2022-06-22)
   * [Meeting 2022-06-15](#meeting-2022-06-15)
   * [Meeting 2022-06-08](#meeting-2022-06-08)
@@ -12,6 +13,40 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+
+## 2022-07-06
+
+Questions arising from SB and MH trying to create schemas for PLODDs.
+
+   * One and only one `<valDesc>`? (With an `@xml:lang`). Decision:  no `<valDesc>` allowed in PLODDs.
+   * Always `<gloss>` first, then `<desc>`. Decision:  Yes, that order, zero or one of each
+   * `@xml:lang` values of `""` and `"und"`. Decision:  going with only `"und"` in a PLODD (because they are essentially identical, see  [https://www.w3.org/International/questions/qa-no-language](https://www.w3.org/International/questions/qa-no-language). So the PLODDing process will replace empty `@xml:lang` with `"und"`. And the PLODD schemas should not permit `xml:lang=""`.
+   * Because it's reasonable to have multiple `<elementSpec>`s etc. with different `<altIdent>`s, our previous decision that there should be only one of each with the same `@ident` is presumably wrong. What we think is the case now is that there can only be one `<*Spec>` with the same `@ident` without any `<altIdent>`; every other `<*Spec>` with the same `@ident` must have a distinct `<altIdent>`. This can only be enforced with Schematron.
+   * Our final discussion centred on the case of `<moduleRef>` having a `<content>` element with some RELAX NG, and also `@url` pointing to an external RNG schema. When you do this, are you effectively including the entirety of that target schema in the content element and then modifying/drawing on it to build the definition that's in your `<content> `element? We think this is essentially what this means, so it might make sense for pre-PLODD processing to import that schema and just dump it in place. [Aside: what if the `@url` points to something which is not a RELAX NG schema? — Then it is invalid: “`@url` refers to a non-TEI module of RELAX NG code by external location”].
+    
+
+    # A tiny schema that has different definitions of <p>, one for
+
+    # metadata (in the <header>) and one for content (in the <stuff>).
+
+    start = element test { 
+
+      header, stuff
+
+    }
+
+    header = element header { metaP+ }
+
+    stuff = element stuff { textP+ }
+
+    metaP = element p { text }
+
+    textP = element p { text | name | emph }
+
+    name = element name { text }
+
+    emph = element emph { text }
 
 ## Meeting 2022-06-29
 
