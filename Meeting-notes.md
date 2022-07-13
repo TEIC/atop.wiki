@@ -52,7 +52,7 @@ A parallel issue is the question of `<dataRef>`. This can point to an XSD dataty
 
 
 
-From 2022-06-29 SB was supposed to check into `<constraintSpec>` inside `<classSpec>`. A quick test says 1) yes, any <constraint> inside a `<classSpec>` should have an <sch:rule>, else the context is `"*"` (in the .isosch) or `"tei:"`  (i.e., an error, in the RNG); and 2) there is no constraint that says that (there is one for <macroSpec>). (Note that when you generate the .isosch file you get the message `"INFO: constraint for XXXX class does not have a context=. Resulting rule is applied to *all* elements."`.)
+From 2022-06-29 SB was supposed to check into `<constraintSpec>` inside `<classSpec>`. A quick test says 1) yes, any <constraint> inside a `<classSpec>` should have an `<sch:rule>`, else the context is `"*"` (in the .isosch) or `"tei:"`  (i.e., an error, in the RNG); and 2) there is no constraint that says that (there is one for <macroSpec>). (Note that when you generate the .isosch file you get the message `"INFO: constraint for XXXX class does not have a context=. Resulting rule is applied to *all* elements."`.)
 
 ## 2022-07-06
 
