@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-07-13](#meeting-2022-07-13)
   * [Meeting 2022-07-06](#meeting-2022-07-06)
   * [Meeting 2022-06-22](#meeting-2022-06-22)
   * [Meeting 2022-06-15](#meeting-2022-06-15)
@@ -14,6 +15,44 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
 
+## 2022-07-13
+
+Still need to discuss `<moduleRef>` of a foreign schema some more. If there is a `<moduleRef url="http://www.example.edu/FML.rng"/>` in the input, what ends up in the PLODD? (FML stands for Fun Markup Language :-) Worse, what if there is a 
+
+    <moduleRef url="http://www.example.edu/FML.rng">
+
+      <content>
+
+        <rng:define name="tei_model.pLike" combine="choice">
+
+          <rng:ref name="fun"/>
+
+        </rng:define>
+
+      </content>
+
+    </moduleRef>
+
+
+
+What does that even mean?
+
+
+
+After some investigation, we think the following:
+
+* `<moduleRef>` with `@url` should be resolved prior to PLODD. 
+
+* The pointed-at content from the external schema should be retrieved and placed alongside any RNG code which is inside the `moduleRef/content`.
+
+* The `@url` attribute URI should be replaced  with a period, to signify that the content is here and now, not external.
+
+    
+A parallel issue is the question of `<dataRef>`. This can point to an XSD datatype using @name, which is fine, but it can also in theory point to an externally-defined datatype using `@ref` (not `@url`). The current stylesheets do not handle this, and we don't intend to either (for the moment) because there is no agreed-upon way of defining an external datatype library. 
+
+
+
+From 2022-06-29 SB was supposed to check into `<constraintSpec>` inside `<classSpec>`. A quick test says 1) yes, any <constraint> inside a `<classSpec>` should have an <sch:rule>, else the context is `"*"` (in the .isosch) or `"tei:"`  (i.e., an error, in the RNG); and 2) there is no constraint that says that (there is one for <macroSpec>). (Note that when you generate the .isosch file you get the message `"INFO: constraint for XXXX class does not have a context=. Resulting rule is applied to *all* elements."`.)
 
 ## 2022-07-06
 
