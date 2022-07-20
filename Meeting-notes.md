@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-07-20](#meeting-2022-07-20)
   * [Meeting 2022-07-13](#meeting-2022-07-13)
   * [Meeting 2022-07-06](#meeting-2022-07-06)
   * [Meeting 2022-06-22](#meeting-2022-06-22)
@@ -15,7 +16,29 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
 
-## 2022-07-13
+## Meeting 2022-07-20
+
+Present: SB, MH, & DM. SB volunteers to do notes→minutes conversion this week.
+
+* We confirmed that (despite SB’s instict otherwise) the rules for parameter names apply not only to internal but also to external params users will use.
+* We decided (or confirmed, if we had already decided) that the `atop:` prefix should be used for global variables and global parameters. This means a global parameter looks like `atop:pThing` and a global variable looks like `atop:vOther_Thing`. We will revisit this if users object, but otherwise …
+* Syd asserted that as Chair he expects a certain level of workload (like chairing meetings, being liason to Council & the world, writing reports, requesting funding if we ever do that, etc.), but simultaneously intends to do things (and things we all should do things) in a completely transparant manner. That means that if Syd gets hit by a bus, one of the other Task Force members should be able to pick up with little or no difficulty. But that means having some shared space for notes (e.g., recent notes on how to generate psuedo-PLODDs from our collection of customization ODDs). We agreed to create a root-level Notes/ directory in the GitHub repo for such things.
+* XSpec — David plans to present an XSpec-for-atop tutorial (including testing cases that are intended to fail) next week.
+* We agreed to treat `classSpec/constraintSpec/constraint/sch:assert` (or `sch:report`) as if it had the same constraints as `macroSpec/constraintSpec/constraint/sch:assert` (or `sch:report`) — i.e., as if the TEI schema issues a warning (because the `sch:rule/@context` is missing). That is we will not feel compelled to do anything intelligent if it occurs, but won’t crash. We could even abort with an error, but no crashing.
+* On schema for PLODDs (Schemas/derivedSchemaSpecification.odd):
+  * Any given element should never have > 1 `<altIdent>` child.
+  * For every element type _E_ and `@ident` attribute value _I_ there should be only one occurrence of _E_ with an `@ident` of _I_. (There might be more than 1 @ident of _I_, e.g. one could imagine both a `<gender>` and a `@gender`, thus an `<elementSpec ident="gender">` and an `<attDef ident="gender">`.)
+* On routine to convert an old Stylesheet “compiled ODD” into a pseudo-PLODD:
+  * [Current name is XSLT/pare_down_compiled_to_PLODD.xslt; SB plans to rename to XSLT/prune_compiled_to_PLODD.xslt]
+  * Action on SB: Update names to match correct ATOP conventions.
+  * We decided that `<desc>` elements with a `@type` of "deprecationInfo" should be dropped from the PLODD.
+* On `<altIdent>`:
+  * We convinced ourselves that an `@ident` is used to create a pattern name, and an <altIdent> to create the element name in the output schema, so when we wish to create (for example) two versions of a `<p>` element for use in different contexts, we create two `<elementSpec>`s with different `@ident`s but both having `<altIdent>p</altIdent>`.
+  * Any given `<*Spec>` in a PLODD may have at most one `<altIdent>`. Multiple `<altIdent>`s at earlier stages are permitted for the purposes of differentiating element names between language versions, but this should have been processed out by the time we get to the PLODD, which is dealing with only one language.
+
+
+
+## Meeting 2022-07-13
 
 Still need to discuss `<moduleRef>` of a foreign schema some more. If there is a `<moduleRef url="http://www.example.edu/FML.rng"/>` in the input, what ends up in the PLODD? (FML stands for Fun Markup Language :-) Worse, what if there is a 
 
