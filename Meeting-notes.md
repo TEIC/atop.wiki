@@ -43,20 +43,12 @@ Present: SB, MH, & DM. SB volunteers to do notes→minutes conversion this week.
 Still need to discuss `<moduleRef>` of a foreign schema some more. If there is a `<moduleRef url="http://www.example.edu/FML.rng"/>` in the input, what ends up in the PLODD? (FML stands for Fun Markup Language :-) Worse, what if there is a 
 
     <moduleRef url="http://www.example.edu/FML.rng">
-
       <content>
-
         <rng:define name="tei_model.pLike" combine="choice">
-
           <rng:ref name="fun"/>
-
         </rng:define>
-
       </content>
-
     </moduleRef>
-
-
 
 What does that even mean?
 
