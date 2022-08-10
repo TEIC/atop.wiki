@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-08-10](#meeting-2022-08-10)
   * [Meeting 2022-07-27](#meeting-2022-07-27)
   * [Meeting 2022-07-20](#meeting-2022-07-20)
   * [Meeting 2022-07-13](#meeting-2022-07-13)
@@ -16,6 +17,21 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+
+## Meeting 2022-08-10
+
+We would like to be generating some RELAX NG before the September conference. DM has already made a start on the <content> element. We briefly discussed the possibility of issues arising out of mixed RELAX NG and Pure ODD content, but having checked, it seems that we only have to deal with Pure ODD or RELAX NG, not both together.
+
+Discussion about modularization. DM would like to start with a single `transpile.xslt` file, and then when things are a little developed, start modularizing. Division by grouped elements seems the most practical approach: `attDef + attList + attRef` in one file, for example, or all the `*Ref` elements in one file. DM will check in his transpilation work in the next week or so, and then we can all work on expanding comments and possible modularization. The master file transpile.xslt will go in the XSLT folder directly; any modules with be split out into `modules/transpile/*_module.xslt`.
+
+Action on DM: push the (draft) transpiler he has already developed to atop repository
+
+Discussion about Schematron, especially query language binding: we believe there should be a feature request for a TEI mechanism (an att on schemaSpec?) to specify this.
+
+Action on SB: revise `Tests/resources/in_vitro_ODDS/vitro_content.odd`
+
+Agenda item for next meeting: TEI Conference presentation
 
 ## Meeting 2022-07-27
 
