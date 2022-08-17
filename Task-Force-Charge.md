@@ -32,9 +32,11 @@ The task force is expected to revise this schedule as needed.
    * Calendar 2023: Council evaluates and tries to break new testing process. Council and task force evaluate and modify the documentation as required.
    * Fall 2023: Complete a working method + new draft end-user documentation to release the schema associated with the TEI Guidelines. 
    * By end December 2023: Give the Council a new set of Stylesheets.
-   * Summer 2024: Council decides what to do with the old Stylesheets and garage services, and which ones we will continue to maintain.Administrative
+   * Summer 2024: Council decides what to do with the old Stylesheets and garage services, and which ones we will continue to maintain.
+
+
+## Administrative
+
 The task force is chaired by Syd Bauman. Members include Martin Holmes and Helena Bermúdez Sabel. 
-
-
 
 The task force is required to provide regular progress reports to the TEI Technical Council, which maintains the authority to accept or reject deliverables by the task force. 
