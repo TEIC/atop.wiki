@@ -5,5 +5,6 @@ Notes for the conference presentation.
  - Principles, rules and standards we've adopted
  - Breakdown of the process (how the old Stylesheets did it, and how we'll do it)
  - What we'll do and what we won't do
+ - Initial work suggests that ODD must be more clearly specified (no surprise there)
  - Timeline (!)
 
