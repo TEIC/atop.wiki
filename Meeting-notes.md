@@ -29,7 +29,9 @@ Action on DM: push the (draft) transpiler he has already developed to atop repos
 
 Discussion about Schematron, especially query language binding: we believe there should be a feature request for a TEI mechanism (an att on schemaSpec?) to specify this.
 
-Action on SB: revise `Tests/resources/in_vitro_ODDS/vitro_content.odd`
+Action on SB: revise `Tests/resources/in_vitro_ODDS/vitro_content.odd`, including:
+ * `@minOccurs` / `@maxOccurs` mis-match errors (“when maxOccurs is not specified minOccurs must be 0 or 1”; also maybe "unbounded" is not being treated properly) 
+ * only 1 thing in `<sequence>`
 
 Agenda item for next meeting: TEI Conference presentation
 
