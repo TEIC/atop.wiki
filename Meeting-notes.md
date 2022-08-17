@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-08-17](#meeting-2022-08-17)
   * [Meeting 2022-08-10](#meeting-2022-08-10)
   * [Meeting 2022-07-27](#meeting-2022-07-27)
   * [Meeting 2022-07-20](#meeting-2022-07-20)
@@ -18,6 +19,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
 
+## Meeting 2022-08-17
+
+ * DM’s transpiler: https://github.com/TEIC/atop/tree/dmaus/transpile-draft
+    * XSLT/transpile.xslt is the transpiler that creates a valid RelaxNG from Tests/resources/in_vitro_ODDS/transpile.odd
+    * Util/transpile.xpl is an XProc 3.0 pipeline that transpiles transpile.odd and checks the result against the RelaxNG grammar Schemas/relaxng.rnc
+    * XSLT/modules/functions_module.xslt got more functions and some indexes
+    * atop:repeat-content is moved from content_module.xslt to functions_module.xslt because there are minOccurs and maxOccurs outside of content, too
+    * Issues due to the underspecification of ODD (e.g. ambiguities that need to be discussed).
+
+ * Decision: `@validUntil` and `<desc type="deprecationInfo">` should make it through to the PLODD, and the latter should be prepended to the `<a:documentation>` element in the RELAXNG schema.
+
+ * Worked together to produce an outline of the TEI presentation, which SB will now turn into a Google presentation, where we can all contribute.
 
 ## Meeting 2022-08-10
 
