@@ -4,7 +4,7 @@ Notes for the conference presentation.
  - The GitHub repo
  - Principles, rules and standards we've adopted
  - Breakdown of the process (how the old Stylesheets did it, and how we'll do it)
- - What we'll do and what we won't do
+ - What we'll do and what we won't do (e.g. we don't care about DTDs)
  - Initial work suggests that ODD must be more clearly specified (no surprise there)
  - Timeline (!)
 
