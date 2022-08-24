@@ -21,13 +21,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
 
 ## Meeting 2022-08-24
-    Maps vs keys: to be decided in a case by case basis.
 
-    DM's initial transpiler code uses keys, and has a recursive function to discover class membership; action on MH to rewrite this in a branch as an xsl:map, so we can compare the two approaches.
+Maps vs keys: to be decided in a case by case basis.
 
-    DM points out that according to the TEI Guidelines for `schemaSpec`, the `@prefix` is only applied to `elementSpec`s; SB believes that attributes also get prefixes with the current stylesheets, which presumably shouldn't happen according to the Guidelines; and DM discovered that if prefixes were applied to other constructs such as classes, then the DHQ ODD (for example) would fail. Action on *WHO?* to look into this, figure out what the Guidelines mean/should mean, what the stylesheets do, and whether we think the documentation and/or the processing should change. Instinct says that any prefix defined should be used on all constructs. The terms "all TEI elements" and "pattern" seem ambiguous in the current Guidelines.
+DM's initial transpiler code uses keys, and has a recursive function to discover class membership; action on MH to rewrite this in a branch as an xsl:map, so we can compare the two approaches.
 
-    MH did some test documentation of the `xsl:key`s DM created, and we determined that a) `xd:ref` with only `@name` and no content will be processed identically by the Oxygen documentation generator to xd:ref with the name repeated in the content, so there's no need to provide content for `xd:ref`, and b) we agree that a single block of documentation for a set of constructs which `xd:ref`s them all and provides a single explanation is an effective approach where it's suitable (as in this case).
+DM points out that according to the TEI Guidelines for `schemaSpec`, the `@prefix` is only applied to `elementSpec`s; SB believes that attributes also get prefixes with the current stylesheets, which presumably shouldn't happen according to the Guidelines; and DM discovered that if prefixes were applied to other constructs such as classes, then the DHQ ODD (for example) would fail. Action on *WHO?* to look into this, figure out what the Guidelines mean/should mean, what the stylesheets do, and whether we think the documentation and/or the processing should change. Instinct says that any prefix defined should be used on all constructs. The terms "all TEI elements" and "pattern" seem ambiguous in the current Guidelines.
+
+MH did some test documentation of the `xsl:key`s DM created, and we determined that a) `xd:ref` with only `@name` and no content will be processed identically by the Oxygen documentation generator to xd:ref with the name repeated in the content, so there's no need to provide content for `xd:ref`, and b) we agree that a single block of documentation for a set of constructs which `xd:ref`s them all and provides a single explanation is an effective approach where it's suitable (as in this case).
 
 ## Meeting 2022-08-17
 
