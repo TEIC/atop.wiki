@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-09-21](#meeting-2022-09-21)
   * [Meeting 2022-08-17](#meeting-2022-08-24)
   * [Meeting 2022-08-17](#meeting-2022-08-17)
   * [Meeting 2022-08-10](#meeting-2022-08-10)
@@ -19,6 +20,17 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## 2022-09-21
+
+   * Following discussion, SB merged DM's transpiler branch into dev. The transpiler work will now continue in dev, with temporary branches created for experimental work.
+   * We started figuring out for ourselves how the `$x:result` map works, and various ways to query it. At least MH seems to understand it. We also provided evidence that the following are equivalent:
+       * `map:get( map:get( $x:result, 'err'), 'code')`
+       * `map:get( $x:result, 'err') => map:get('code')`
+       * `$x:result?err?code`
+       * ([https://www.w3.org/TR/2017/REC-xpath-31-20170321/#id-lookup)](https://www.w3.org/TR/2017/REC-xpath-31-20170321/#id-lookup)).
+   * We discussed various approaches to storing XSpec contexts and variables externally to the tests, for clarity and convenience.
+   * We discussed canonical identity of RNG schemas: whether it's possible to canonicalize two schemas such that they are provably equivalent, even in the case where they may have different pattern names/prefixes. We will ask on the xml.com Slack to see if anyone else has approached this problem. SB will test out this simplification routine: [https://github.com/maxtoroq/rng.xsl/blob/master/src/rng-simplify.xsl](https://github.com/maxtoroq/rng.xsl/blob/master/src/rng-simplify.xsl)
 
 ## Meeting 2022-08-24
 
