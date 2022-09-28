@@ -4,8 +4,8 @@ We need to establish basic terminology for products and stages in the processing
 * A **customization ODD**, which is compiled/expanded/processed against a base ODD.
 * **Assembling** is the process by which references to external components are merged into a customization ODD.
 * **Derivation** is the process by which a customization ODD is compiled/expanded against a base ODD.
-* The result of that derivation process (expanded ODD, or compiled ODD, in original terminology) is a **derived ODD**.
 * A **derivation statement** is a *Spec element in the customization with a `@mode` attribute which proposes a change to the base schema.
+* The result of that derivation process (expanded ODD, or compiled ODD, in original terminology) is a **derived ODD**.
 * The derived ODD (which should not have any references to any base ODDs via `@source` on *Spec elements) may be used as the base ODD for a chained derivation step.
 * The last **derived ODD** in the chain is then pruned (unnecessary components removed) and localized (based on selected language) to create a **PLODD**.
 * Creating a RELAX NG file from a PLODD will be referred to as **transpiling**. 
