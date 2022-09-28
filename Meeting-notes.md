@@ -25,7 +25,6 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 ## 2022-09-28
 
    * Slides for TEI2022 will be added by SB to the Documentation folder, together with the logo. HBS will add the one from Balisage Open Mic.
-   * Simplification of schemas for testing. Existing resources don’t tackle content models, but they work well with pattern names and annotations.
    * It looks like the simplification process will get us most of the way towards being able to compare two schemas for equivalence, but there are some cases, particularly in content models, where equivalent structures do not emerge identically. It's possible we could extend the canonical simplification process described in the RELAX NG specification to deal with some or most of these cases, and this would get us closer to being able to write tests which are fundamentally semantic rather than just text diffs.
    * TODO: SB will check in presentations and logo.
    * TODO: DM and SB will collaborate on DM's implementation of the schema simplification process,  which he is implementing as a multi-step process. We may extend this after the spec's step 22, to add further conversions and possibly canonicalization of XML or conversion to compact syntax, in order to get us closer to comparability between two schemas.
