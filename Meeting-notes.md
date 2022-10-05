@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-10-05](#meeting-2022-10-05)
   * [Meeting 2022-09-28](#meeting-2022-09-28)
   * [Meeting 2022-09-21](#meeting-2022-09-21)
   * [Meeting 2022-08-17](#meeting-2022-08-24)
@@ -21,6 +22,15 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+##2022-10-05
+
+   * Only DM and MH available.
+   * Began looking at the processing of `@defaultExceptions`, and discovered some errors in the O'Reilly RELAX NG book; it's quite difficult to figure out how `@require` and `@except` on `<anyElement>` should be handled, especially since it's possible to create irrational combinations using these two attributes (require a namespace, then exclude all elements from that namespace, for example). 
+   * We should suggest a Schematron rule for TEI which says that the same namespace should not appear in both `@require` and `@except`, unless it's acting as a prefix for an element name in `@except`. In other words, you can't simultaneously require a namespace and then exclude it. TODO: MH to create a ticket for that.
+   * In order to construct a self-contained `<schemaSpec>`, we need to be able to put imported blocks of RELAX NG code somewhere. The only natural option really is in `<xenoData>`, but since `<xenoData>` is not allowed inside `<schemaSpec>`, our notion of a self-contained schema would have to be expanded to a complete TEI ODD file. Is that reasonable, or should we ask that `<xenoData>` be allowed in `<schemaSpec>`? We'll discuss this with HBS and SB next week.
+   * We also discussed the case of multiple `<schemaSpec>`s which refer to each other in the same file; we believe that at the assembly stage, the target should be to assemble one or other of these, completing it by importing anything from the other `<schemaSpec>` which is required/pointed at; then, from the Assembled ODD stage onwards, we are only dealing with a single `<schemaSpec>`.
+   * TODO: DM to rework the `<anyElement>` handling in `transpile.xslt` to see if he can work in handling of `@require`, and we can then write some tests for that.
 
 ## 2022-09-28
 
