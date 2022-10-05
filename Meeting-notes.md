@@ -23,7 +23,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
 
-##2022-10-05
+## 2022-10-05
 
    * Only DM and MH available.
    * Began looking at the processing of `@defaultExceptions`, and discovered some errors in the O'Reilly RELAX NG book; it's quite difficult to figure out how `@require` and `@except` on `<anyElement>` should be handled, especially since it's possible to create irrational combinations using these two attributes (require a namespace, then exclude all elements from that namespace, for example). 
