@@ -23,7 +23,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
 
-## 2022-10-05
+## Meeting 2022-10-05
 
    * Only DM and MH available.
    * Began looking at the processing of `@defaultExceptions`, and discovered some errors in the O'Reilly RELAX NG book; it's quite difficult to figure out how `@require` and `@except` on `<anyElement>` should be handled, especially since it's possible to create irrational combinations using these two attributes (require a namespace, then exclude all elements from that namespace, for example). 
@@ -32,7 +32,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
    * We also discussed the case of multiple `<schemaSpec>`s which refer to each other in the same file; we believe that at the assembly stage, the target should be to assemble one or other of these, completing it by importing anything from the other `<schemaSpec>` which is required/pointed at; then, from the Assembled ODD stage onwards, we are only dealing with a single `<schemaSpec>`.
    * TODO: DM to rework the `<anyElement>` handling in `transpile.xslt` to see if he can work in handling of `@require`, and we can then write some tests for that.
 
-## 2022-09-28
+## Meeting 2022-09-28
 
    * Slides for TEI2022 will be added by SB to the Documentation folder, together with the logo. HBS will add the one from Balisage Open Mic.
    * It looks like the simplification process will get us most of the way towards being able to compare two schemas for equivalence, but there are some cases, particularly in content models, where equivalent structures do not emerge identically. It's possible we could extend the canonical simplification process described in the RELAX NG specification to deal with some or most of these cases, and this would get us closer to being able to write tests which are fundamentally semantic rather than just text diffs.
@@ -44,7 +44,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 
 
-## 2022-09-21
+## Meeting 2022-09-21
 
    * Following discussion, SB merged DM's transpiler branch into dev. The transpiler work will now continue in dev, with temporary branches created for experimental work.
    * We started figuring out for ourselves how the `$x:result` map works, and various ways to query it. At least MH seems to understand it. We also provided evidence that the following are equivalent:
