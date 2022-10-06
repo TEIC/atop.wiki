@@ -4,9 +4,9 @@ bound to the prefix ```example``` or to the namespace URI ```example:name```.
 ATOP resolves this ambiguity as follows.
 
 If the value belongs to the lexical space of the ```xs:Name``` type and contains a colon and the substring before the colon is in the list of
-the in scope prefixes, then the value is consired an element reference.
+the in scope prefixes, then the value is an element reference.
 
-If the value is not an element reference and belongs to the lexical space of the ```xs:anyURI``` type, then the value is considered a namespace URI.
+If the value is not an element reference and belongs to the lexical space of the ```xs:anyURI``` type, then the value is a namespace URI.
 
 Values that are neither an element reference nor a namespace URI are ignored, assuming that schema validation of the ODD document reports these values.
 
