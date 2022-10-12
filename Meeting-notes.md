@@ -39,12 +39,13 @@ MH reports no significant progress worth reporting.
 SB reports generated PLODDs from our in vivo ODDs and ran through transpile.xslt with 22 errors. DM points out they should be run through Util/transpile.xpl, not XSLT/transpile.xslt directly. SB to re-run and report on remaining errors. (Both SB & DM suspect there will be far fewer, if any, errors.)
 
 ### TODOs
-* DM: Put`MorganaXProc…` into repo.
+* DM: Put`MorganaXProc…` into repo. — DONE
 * DM: Exemplify ant target for running XProc (presumably using MorganaXProc) from an ant build file.
 * SB: Hand-simulate [DM’s approach](https://github.com/TEIC/atop/wiki/On-anyElement) and post any problems noticed to the atop-internal channel.
 * DM: Implement [approach](https://github.com/TEIC/atop/wiki/On-anyElement).
 * MH: Prepare to catch us up on how testing framework is going next week.
 * SB: Re-test in vivo PLODDs using proper XProc, not directly running XSLT.
+* SB or DM: Add 1st step to transpile.xpl to validate PLODD against what is now called ploddSchemaSpecification.odd (i.e., against ploddSchemaSpecification.rng and ploddSchemaSpecification.isosch). 
 
 ## Meeting 2022-10-05
 
