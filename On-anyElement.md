@@ -9,11 +9,11 @@ schema's ```@defaultExceptions``` attribute which defaults to ```'http://www.tei
 
 The use of ```@require```, ```@except``` and ```@defaultExceptions``` allows for declarations that are contradictory or nonsensical such as:
 
-- a namespace both beeing required and not permitted;
-- a namespace beeing required and an element from a different namespace not permitted;
-- a namespace beeing required and a different namespace not permitted.
+- a namespace both being required and not permitted;
+- a namespace being required and an element from a different namespace not permitted;
+- a namespace being required and a different namespace not permitted.
 
-The ```<anyElement>``` translates to a pattern containing a ```<rng:element>``` with a name class. The name class is constructed as follows:
+The ```<anyElement>``` translates to a pattern containing an ```<rng:element>``` with a name class. The name class is constructed as follows:
 
 If the ```<anyElement>``` has a ```@require```, then the name class consists of a ```<rng:nsName>``` for each required namespace URI with a ```<rng:exclude>``` for each not permitted element from this namespace. If the ```@require``` contains more then one namespace URI, the ```<rng:nsName>``` elements are combined with a ```<rng:choice>```.
 
