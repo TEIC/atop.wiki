@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-10-12](#meeting-2022-10-12)
   * [Meeting 2022-10-05](#meeting-2022-10-05)
   * [Meeting 2022-09-28](#meeting-2022-09-28)
   * [Meeting 2022-09-21](#meeting-2022-09-21)
@@ -22,6 +23,28 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2022-10-12
+
+### `<anyElement>` and its `@require` and `@except`
+
+General agreement that [DM’s suggested approach](https://github.com/TEIC/atop/wiki/On-anyElement) seems like the way to go. We note that this process will function correctly whether TEI decides to enforce `@require` and `@except` as mutually exclusive, or to allow both with “can’t do stupid things” caveats.
+
+### Unit Testing
+
+MH reports no significant progress worth reporting.
+
+### PLODDs for Testing
+
+SB reports generated PLODDs from our in vivo ODDs and ran through transpile.xslt with 22 errors. DM points out they should be run through Util/transpile.xpl, not XSLT/transpile.xslt directly. SB to re-run and report on remaining errors. (Both SB & DM suspect there will be far fewer, if any, errors.)
+
+### TODOs
+* DM: Put`MorganaXProc…` into repo.
+* DM: Exemplify ant target for running XProc (presumably using MorganaXProc) from an ant build file.
+* SB: Hand-simulate [DM’s approach](https://github.com/TEIC/atop/wiki/On-anyElement) and post any problems noticed to the atop-internal channel.
+* DM: Implement [approach](https://github.com/TEIC/atop/wiki/On-anyElement).
+* MH: Prepare to catch us up on how testing framework is going next week.
+* SB: Re-test in vivo PLODDs using proper XProc, not directly running XSLT.
 
 ## Meeting 2022-10-05
 
