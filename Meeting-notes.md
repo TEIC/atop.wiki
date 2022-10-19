@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-10-19](#meeting-2022-10-19)
   * [Meeting 2022-10-12](#meeting-2022-10-12)
   * [Meeting 2022-10-05](#meeting-2022-10-05)
   * [Meeting 2022-09-28](#meeting-2022-09-28)
@@ -23,6 +24,21 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+
+## Meeting 2022-10-19
+
+ * SB has managed to get the Morgana-run XProc working at the command line, but had some difficulty until he used the Morgana and Saxon versions DM put into our repo. MH has been trying to get it running as a transformation scenario in Oxygen, but gets errors suggesting perhaps a class collision between in-scope Oxygen java classes and something in Morgana or Saxon 11.
+ * On checking errors from the XProc output: MH added removal of `<paramList>` from schema during pruning process; this structure is part of the processing model stuff, and has no bearing on schema generation.
+ * One of our test ODDs has an empty `<content/>` element, but this is not allowed in current TEI. Should ATOP have to fix this by inserting an `<empty/>` element, or should we assume we don't have to handle old versions of ODD?
+ * The pruning process should remove any `<constraintSpec>` whose constraint element reduces to an empty string; this is valid TEI but not actionable at the transpile stage, so removing it makes life simpler. **Action on MDH** to do this.
+ * **Action on HBS** to fix the invalidity in `vmmachine.odd`. It has a duplicated `<valList>`. Also there are other invalidities in other test ODDs, which HBS will fix.
+ * The PLODD schema should not insist on the order of gloss and desc in `<*Spec>` and `<valItem>` elements, because the TEI schema does not. We do want to expect a maximum of one `<gloss>` and/or one `<desc>`, because by the PLODD stage which should be working with only one language. SB is acting on this. **Action on SB** to check what the fallout from `<altIdent>` changes in TEI 4.5 will cause.
+ * Do we need a process for removing unreferenced classes in the earlier stages of the process so that we don't get unreferenced classes in the PLODD? This would have to be a recursive process.
+ * From DM: Command line to run Morgana XProc transpile step: 
+~~~~~
+   Lib/morgana/Morgana.sh Util/pipeline.xpl -option:teiOddSpecification=Tests/resources/in_vivo_ODDs/msdesc.odd -output:result=odd.rng
+~~~~~
 
 ## Meeting 2022-10-12
 
