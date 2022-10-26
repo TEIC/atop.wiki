@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-10-26](#meeting-2022-10-26)
   * [Meeting 2022-10-19](#meeting-2022-10-19)
   * [Meeting 2022-10-12](#meeting-2022-10-12)
   * [Meeting 2022-10-05](#meeting-2022-10-05)
@@ -25,6 +26,29 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
 
+## Meeting 2022-10-26
+
+Only MH and DM were available.
+
+ * (MH) Saxon 11 required an xmlresolver jar which was not in our repo; it has to be in a lib subfolder of the folder containing the Saxon jar. I've set that up. I wonder if Saxon should be in its own subfolder like Morgana is, so we can include all the license info etc. DM agrees: Action on MH to do this.
+ * (MH) The transpile target in the build.xml file errored out with this:
+   `[xslt] ERROR: Cannot expand members of the class 'class-model' as 'sequenceRepeatable' because the class only allows 'sequenceOptionalRepeatable'`
+MH fixed it and it seems to be working now. However, I did that by changing the @expand in the classRef to match the @generate in the classSpec; prior to this, the `classSpec/@generate` was `"sequenceOptionalRepeatable"` and the `classRef/@expand` was `"sequenceRepeatable"`. It's not clear to us from the tagdocs documentation whether it was an error to have a `classRef/@expand` that did not match the `classSpec/@generate`, in which case there should be a Schematron rule to prevent it, or whether it wasn't actually wrong at all, and the transpilation should not have failed. We discussed this and we believe that the former is the case. **Action on MH** to raise a ticket on the TEI repo to ask for a) confirmation of our interpretation that a `classRef` which references a `classSpec` which has `@generate` must have `@expand` that has a value which is one of the values appearing in the `@generate`, and b) if we are correct, ask for a Schematron rule to catch such cases. Note that this can't catch cases where the `classRef` is in a customization ODD and the `classSpec` is in a source ODD, but it would still be useful.
+ * MH has tweaked the build.xml file so that it can now run the transpiler either directly in Saxon (`ant transpile`) or through Morgana (`ant transpileMorgana`). By default, it will process the `transpile.odd` file and put the result in `output/transpile.rng`, then validate it there, but if you provide a path to a different ODD file, it will use that instead (`ant transpile -DinputTestOdd=Tests/resources/in_vivo_ODDs/dracor.odd`). In the process, MH noticed a discrepancy in the naming of two folders (...ODDS vs ...ODDs), so he renamed the first to match the second. DM provided this target which shows how to run Morgana using the java lib, which should allow us to avoid trying to figure out the platform and switch between the `.sh` and `.bat` files. **Action on MH to test this and see if it actually does work on Windows.**
+
+~~~~~
+    <target name="entities" description="Erstellt die Datei 'daten/entities.xml' mit allen erkannten Entitäten">
+      <java failonerror="true" fork="true" jar="bin/morgana/MorganaXProc-IIIse.jar" dir="bin/morgana">
+        <jvmarg value="-javaagent:MorganaXProc-IIIse_lib/quasar-core-0.7.9.jar"/>
+        <arg value="-config=config.xml"/>
+        <arg value="../../../src/entities/entities.xpl"/>
+        </java>
+    </target>
+~~~~~
+
+ * DM has worked on the transpiler and we can now generate valid RNG from ODDs using TEI modules. We have a problem processing `attLists`; especially getting rid of duplicate definitions for inherited attributes, and attributes with the same name but different datatypes in the same `attList`. For example a type attribute specified in an `elementSpec` which [partially] overrides a definition from a `classSpec` of which the element is a member. We first need terminology to explain to ourselves what overriding actually is, both in the abstract (in a customization ODD or a source ODD), when it behaves hierarchically like a Object-based inheritance, and at our PLODD level, when we may find it much more convenient to make every definition of an attribute complete wherever it appears. So for example when we have `attDef[@mode="change"]` in an `elementSpec` and the `attList` is replaced but the `gloss` and `desc` remain unchanged at the earlier stage, by the time we get to the PLODD, we might simply have imported the `gloss` and `desc` explicitly into the `attDef` as though they had also been overridden. We could call this process (for example) "attribute expansion". We might also create at the element level a complete `attList` which is constructed of all the inherited, native, and overridden attributes. This would be easier than trying to use patterns because determining when a pattern can be used is quite complicated. It would result in a RELAX NG file that is larger; however, a subsequent pass through the RELAX NG could detect identical patterns and abstract them. This uncouples the TEI class structure from RELAX NG patterns, which is good because they're really not the same thing at all. We should discuss this next week. **Action on HBS and SB to think about this before the next meeting.**
+ * Build problem with ant test.xspec: on MH's Ubuntu 22.04 with Java 17, this fails because the Saxon class is not found, but it works for DM on Gentoo with Java 17, because DM has Saxon in his global classpath, whereas MH doesn't. If Saxon is removed from the classpath, both the initial transform creating the xspec-runner.xml file and the subsequent xspec process fail. **Action on MH to follow up on this and figure out the problem.**
+ * We need to discuss our policy on giving feedback to users with problematic ODDs. Everything we can delegate to TEI itself (RELAX NG or Schematron) we should delegate, but there are some things that you can only know when you do the transformation, such as misnamed patterns in RELAX NG code in a content model, or pointers to local files which should be URLs. Our transformation should fail with useful, explicit errors wherever possible. For our in-vivo ODDs, we should go back to the original authors to get them fixed if possible, and if that's not possible, we should stop using them. We don't have an obligation to successfully process a broken ODD, even if the old stylesheets might handle it.
 
 ## Meeting 2022-10-19
 
