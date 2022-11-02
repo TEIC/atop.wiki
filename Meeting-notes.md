@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-00-02](#meeting-2022-11-02)
   * [Meeting 2022-10-26](#meeting-2022-10-26)
   * [Meeting 2022-10-19](#meeting-2022-10-19)
   * [Meeting 2022-10-12](#meeting-2022-10-12)
@@ -25,6 +26,17 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2022-11-02
+
+Only MH, HBS and DM were available. SB left reports on his work in the agenda.
+
+ * SB: Loosened PLODD schema from ( gloss?, desc? ) => ( gloss? & desc? ).
+ * SB: Looked at changes to `<altIdent>`… they should be something that requires a minor change in our schema but we (TEI Council, primarily me) failed to get the `<altIdent>` changes into release 4.5.0, so it is not an issue for another ~6 months.
+ * SB: MH, it would be very useful to set up ant build so that we could run multiple PLODDs through transpilation at one time (preferably in parallel), no? (I realize users probably don't need that feature, but would make our work faster. :-) Now we have figured out the next issue,   **Action on MH to do that**.
+ * MH could not get the Morgana task to run via an Ant java task. We tried various solutions in the meeting, and it turned out that Morgana fails with Saxon 10.8, and works with 10.5. **Action on MH to raise a ticket in SF for this.** Another alternative is to switch in Ant based on the OS and run the .bat file when on Windows, which might work much better. **Action on MH to try this.** 
+ * We looked at the issue of `classSpec/@generate` and `classRef/@expand`, and we still can't figure out a use-case for `@generate` that makes sense. The old stylesheets output it into documentation and into the processing model, and reference it when doing `oddtodtd`, but other than that it does not seem to be used. One test we should run is to create instances of ODD where `@generate` apparently disallows the value that is used in `@expand`, and where it doesn't disallow it, and see if the current stylesheets do anything different. **Action on DM to do that.**
+ * We worked on running the xspec tests through Ant, and discovered that subant does not seem to be able to pass a classpath to the subant task; however, if you run `ant -lib Lib/saxon test.xspec`, it works because the classpath specified on the command line is inherited by the subant. It seems to be the case that the java task and the xslt task both create new forked JVMs, which means that classpaths can be passed to them, but the subant task does not, so if we want to avoid specifying that `-lib` on the command line we'll have to find another approach to doing this. **Action on HBS to investigate this.**
 
 ## Meeting 2022-10-26
 
