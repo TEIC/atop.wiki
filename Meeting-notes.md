@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-11-09](#meeting-2022-11-09)
   * [Meeting 2022-11-02](#meeting-2022-11-02)
   * [Meeting 2022-10-26](#meeting-2022-10-26)
   * [Meeting 2022-10-19](#meeting-2022-10-19)
@@ -26,6 +27,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2022-11-09
+
+DM was absent.
+
+   * We talked about the problems of classpaths when we're running various Java tasks (subant, Morgana and so on) from ant within an already instantiated JVM. MH feels that ultimately the only real solution is to provide .sh and .bat files which set up all the classpaths we need and pass them to the main Ant build file, from which (we think) they can be successfully inherited when running e.g. XSpec or Morgana. MH will try to test this.
+   * We discussed the issue of expansion of overridden content models and particularly attDef, and our collective sense is that by the time we get to the PLODD we should have a completely expanded version of any overridden attribute, meaning that at transpile time, all we need to do is either point to a pattern or have a complete fresh attDef we can process. Having thought through the case of an ODD chain in which an attribute is partially overridden at one stage, but then a later ODD changes something in the original class definition which was not part of the override, we want the overridden attDef to inherit the change to the class. Therefore we can only do this expansion ("melding"?) at either prune-and-localize time or at transpile time. MH and HBS believe that since pruning and localizing is designed to produce an ODD which is the simplest possible input to the transpile process (separation of concerns), we should do this work at the prune/localize stage. SB is not so convinced. He believes we should write this process as a separate module, which we could include at either stage so we can put it at either stage, either at the end of pruning or the beginning of transpiling. Modularizing it will make testing easier too. Terminology: we could call a melded PLODD an MPLODD, so "imploding" would be the verb for generating a PLODD.
+   * We looked at two of the atop-labelled tickets on the TEI repo, in preparation for HBS and SB to discuss them at the TEI Council meeting tomorrow.
 
 ## Meeting 2022-11-02
 
