@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-11-16](#meeting-2022-11-16)
   * [Meeting 2022-11-09](#meeting-2022-11-09)
   * [Meeting 2022-11-02](#meeting-2022-11-02)
   * [Meeting 2022-10-26](#meeting-2022-10-26)
@@ -27,6 +28,24 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2022-11-16
+
+DM was absent.
+
+   * Progress reports 
+       * SB \& HBS had no opportunity to bring up ATOP tickets at TEI meeting (which was jam-packed)
+       * Results of Syd’s transpilation testing, iff I get a chance to redo it this afternoon
+       * MH — multiple transpilations at once? No chance to work on this yet.
+       * HBS — any luck on avoiding -lib Lib/saxon​ on the ant​ commandline? Dirty solution exists, but we would prefer to be able to use the XSpec build file unchanged, so we hope that the script solutions may solve this.
+       * MH — Morgana ticket? Hasn't had a chance to do it yet.
+       * MH — .sh and .bat drivers? No time to work on it yet. Windows VM is ready to use for testing, though.
+   * Can we start on attDef melding?
+   * Testing the transpile step, we found an interesting issue: An attDef with @ident="prev " (with trailing space) is valid (correctly), but generates an error because it's never normalized. We should normalize-space() this (and other similar key-like attributes which are supposed to be QNames) at an earlier stage in the processing, to avoid having to call normalize-space() all over the place in our transpilation functions and keys. **Action on MH** to figure out how/where to record decisions like this, which we can't yet act on but mustn't forget. Wiki page for "Notes on future work", organized by processing step.
+   * We found an instance in the vmachine.odd file where an attDef was duplicated inside an attList; this caused a transpile failure. The current Stylesheets are robust against this, possibly by accident, but we believe it should be made invalid by the addition of a Schematron rule to TEI which says that you can't have two attDefs with the same @ident in the same attList. **Action on MH** to raise the TEI issue for this. (Although there is a counterargument that says user may wish to modify <desc> here and <content> there.) **Action on SB: Comment on ticket.**
+   * **Action on SB:** Change test PLODD generation to normalize-space( @ident ), and to validate PLODD.
+   * **Action on SB:** Validate RNG result of transpilation, send results to group.
+   * **Action on HBS** to validate all the in-vivo ODDs, and fix any that are not valid against tei\_odds or tei\_all.
 
 ## Meeting 2022-11-09
 
