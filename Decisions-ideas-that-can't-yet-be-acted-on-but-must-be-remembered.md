@@ -2,3 +2,6 @@ This page is for decisions we make or ideas we formulate which we can't yet act 
 
 ### Normalize all `@ident` values early in the processing chain. 
 We discovered an in-vivo ODD which had an ident with a trailing space, which broke our transpile step, even though it's not actually invalid (and can't really be made so, because of whitespace rules in XML). By the time we get to the transpile step, we are using `@ident`s all over the place to build keys and ids and look things up, so we don't want to have to normalize-space() on every instance, so an earlier stage in the processing should make a point of running normalize-space() on every instance of this and other attributes which are defined as QNames.
+
+### Making test diffs more robust
+When writing tests which depend on diffing invalidity messages from Jing, we should delete everything after the semi-colon before diffing, to avoid test breakages due to irrelevant changes.
