@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-11-30](#meeting-2022-11-30)
   * [Meeting 2022-11-16](#meeting-2022-11-16)
   * [Meeting 2022-11-09](#meeting-2022-11-09)
   * [Meeting 2022-11-02](#meeting-2022-11-02)
@@ -28,6 +29,28 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2022-11-30
+
+2022-11-30
+
+   * Catch-up after vacations and absences.
+
+   * Actions from last week:
+      * Action on MH to raise TEI about  `@ident`: https://github.com/TEIC/TEI/issues/2371 DONE.
+      * Action on MH to figure out how/where to record decisions like this, which we can't yet act on but mustn't forget. DONE: https://github.com/TEIC/atop/wiki/Decisions-ideas-that-can't-yet-be-acted-on-but-must-be-remembered 
+      * Action on SB: Change test PLODD generation to normalize-space( @ident ), and to validate PLODD. DONE
+      * Action on HBS to validate all the in-vivo ODDs, and fix any that are not valid against tei_odds: IN PROGRESS
+
+   * Action on MH to create a branch where the transpileMorgana2 step becomes the transpile step and the other two are removed, then create a pull request. We hereby basically commit to Morgana (although we could reverse this later if we needed, perhaps for end-user interface functionality).
+
+   * Reaffirm action on MH to post the ticket to the Morgana repo (https://sourceforge.net/p/morganaxproc-iiise/tickets/) on the fact that Morgana III will not work with anything after Saxon 10.5.
+
+   * We are now at a point where we should be able to enumerate all the individual features of a PLODD that we need to test. This will enable us to first specify what we expect from each individual feature in terms of output. So this might take the form of a table in the wiki initially -- a list of descriptions, each with a note -- and then later be converted into an XSpec file that will do the testing.
+   * This will also surface a lot of edge cases in ODD each of which may require that we either ask for changes to ODD which make it invalid; or we decide that they need to be handled prior to the PLODD stage; or we have to force clarity from Council along with a clear description of how they should be processed. This list should be created here in the Framapad, and we should all contribute in advance of next week's meeting, with the objective of that meeting being to finalize that list. Action on everyone to do this.
+
+
+
 
 ## Meeting 2022-11-16
 
