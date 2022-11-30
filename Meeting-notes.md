@@ -42,7 +42,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
    * Action on MH to create a branch where the transpileMorgana2 step becomes the transpile step and the other two are removed, then create a pull request. We hereby basically commit to Morgana (although we could reverse this later if we needed, perhaps for end-user interface functionality).
 
-   * **Reaffirm action on MH** to post the ticket to the Morgana repo (https://sourceforge.net/p/morganaxproc-iiise/tickets/) on the fact that Morgana III will not work with anything after Saxon 10.5.
+   * **Reaffirm action on MH** to post the ticket to the Morgana repo (https://sourceforge.net/p/morganaxproc-iiise/tickets/) on the fact that Morgana III will not work with anything after Saxon 10.5. DONE: https://sourceforge.net/p/morganaxproc-iiise/tickets/120/
 
    * We are now at a point where we should be able to enumerate all the individual features of a PLODD that we need to test. This will enable us to first specify what we expect from each individual feature in terms of output. So this might take the form of a table in the wiki initially -- a list of descriptions, each with a note -- and then later be converted into an XSpec file that will do the testing.
 
