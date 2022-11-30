@@ -40,7 +40,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
       * Action on SB: Change test PLODD generation to normalize-space( @ident ), and to validate PLODD. DONE
       * **Action on HBS** to validate all the in-vivo ODDs, and fix any that are not valid against tei_odds: IN PROGRESS
 
-   * Action on MH to create a branch where the transpileMorgana2 step becomes the transpile step and the other two are removed, then create a pull request. We hereby basically commit to Morgana (although we could reverse this later if we needed, perhaps for end-user interface functionality).
+   * Action on MH to create a branch where the transpileMorgana2 step becomes the transpile step and the other two are removed, then create a pull request. We hereby basically commit to Morgana (although we could reverse this later if we needed, perhaps for end-user interface functionality). DONE.
 
    * **Reaffirm action on MH** to post the ticket to the Morgana repo (https://sourceforge.net/p/morganaxproc-iiise/tickets/) on the fact that Morgana III will not work with anything after Saxon 10.5. DONE: https://sourceforge.net/p/morganaxproc-iiise/tickets/120/
 
