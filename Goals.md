@@ -7,6 +7,7 @@ This is the rough list of goals we developed initially on the TEI wiki, in no pa
 * No support for DTDs
 * Should we attempt to flag up scenarios which will generate ambiguity that will not convert to XML Schema? Perhaps if we have ODD-to-XSD, we should follow it with Xerces validation of the resulting schema to catch ambiguity issues.
 * Support for Schematron (ISO or the new community Schematron, but not both) via putting rules into RELAX NG, then extracting to separate .sch file from there
+  * Note: per some [investigation by RVDB](https://github.com/TEIC/Stylesheets/issues/335#issuecomment-421996598), this means not expressing a query binding, and thus we may want to reconsider.
 * Plan to use HTML5, rather than a bastardized TEI_Lite, as intermediate stage
 * Well documented (using xd: elements and comments — at least partially enforced by Schematron), using consistent naming conventions, typed variables, etc.
 * naming conventions: camelCase for variables, hyphenation-for-functions().
