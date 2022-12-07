@@ -6,4 +6,5 @@ We discovered an in-vivo ODD which had an ident with a trailing space, which bro
 ### Making test diffs more robust
 When writing tests which depend on diffing invalidity messages from Jing, we should delete everything after the semi-colon before diffing, to avoid test breakages due to irrelevant changes.
 
-### We would like to thoroughly normalize the content of a `<content>` element at the early stages, so that it only has a single child, removing some of the ambiguity where (for instance) a single sequence element means the same as its children being the direct children of `<content>`.
+### Normalize the content of `<content>`
+We would like to thoroughly normalize the content of a `<content>` element at the early stages, so that it only has a single child, removing some of the ambiguity where (for instance) a single sequence element means the same as its children being the direct children of `<content>`.
