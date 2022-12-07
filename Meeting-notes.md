@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2022-12-07](#meeting-2022-12-07)
   * [Meeting 2022-11-30](#meeting-2022-11-30)
   * [Meeting 2022-11-16](#meeting-2022-11-16)
   * [Meeting 2022-11-09](#meeting-2022-11-09)
@@ -29,6 +30,52 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2022-12-07
+
+ - Any thoughts on the Morgana ticket? https://sourceforge.net/p/morganaxproc-iiise/tickets/120/
+ - SB: No. (Still waiting on Achim, no?)
+ - It looks like this might be caused by the old included stylesheets having version 2.0; Action on MH to test this by using first a single identity transform at version 3.0; if that works, then create a version of the old stylesheets which are all 3.0 and see if that works. Apparently Saxon has stopped supporting 2.0.
+ - MDH: Testing with XSpec: external files for both testing inputs and expected results, and the whitespace complications. It is straightforward to use external files or collections using doc(), collection() etc. as inputs to XSpec tests, defining them as variables, and it's also possible to define expected results in the same way. One complication is that when you do that, whitespace is deemed significant. This means that matching expected results against actual results is a bit more awkward. However, for cases where the expected result is one or more components in an existing input file (if you're testing, for example, a complex retrieval process), then it works fine of course, and if you have a canonical expected-results file or collection, then it's less of a problem. I would also like to consider the idea of writing per-file Schematron to check expected-results rather than doing diffing as we currently do. The Schematron can express exactly what we deem significant about a test result and ignore any of the complicating incidental/accidental differences that may occur (generated ids etc.).— Complete agreement on comparing XML constructs rather than diffing serializations; general agreement on using Schematron to do so, as (it turns out) XProc test suite already does it this way.
+ - Arising out of discussion of list below: Action on MH to add to the wiki page of things we will deal with later: we would like to thoroughly normalize the content of a `<content>` element at the early stages, so that it only has a single child, removing some of the ambiguity where (for instance) a single sequence element means the same as its children being the direct children of `<content>`.
+ - Action on SB to make generated PLODDs have a single child element, and to raise with Council the issue (perhaps on a ticket) that this should be a general rule for Pure ODD.
+
+
+
+### List of PLODD features we need the transpile stage to handle
+    
+Most of the content models below need to be expressed with various combinations of @minOccurs and @maxOccurs (e.g.: unspecified, min=0 max=1, min=0 max=3, min=0 max=unbounded, min=1 max=1, min=1 max=3, min=1 max=unbounded, min=3 max=3, min=3 max=unbounded).
+    
+1. `<elementSpec>` with empty content
+1. `<elementSpec>` with content a sequence of just `<elementRef>`s
+1. `<elementSpec>` with content a `<sequence>` of `<elementRef>`s (MDH: Is this different from the above, and if not, shouldn't we have normalized to one of them by the time of PLODD? See above.)
+1. `<elementSpec>` with content an `<alternate>` of `<elementRef>`s
+1. `<elementSpec>` with content a `<sequence>` of `<alternate>`s of `<elementRef>`s
+1. `<elementSpec>` with content an  `<alternate>` of `<sequences>`s of `<elementRef>`s
+1. `<elementSpec>`s with an `<altIdent>`, a @ns, and both
+1. (2)–(6) with `<classRef>`s instead of `<elementRef>`s
+1. (2)–(6) with `<macroRef>`s instead of `<elementRef>`s
+1. (2)–(6) with combinations of `<elementRef>`, `<classRef>`, and `<macroRef>`
+1. `<classSpec>` with (1)–(9)
+1. `<macroSpec>` with (1)–(9) and `<textNode>`
+1. `<elementSpec>` with child `<altIdent>`, `<gloss>`, `<desc>` in various combinations
+1. `<elementSpec>` membership in a model class
+1. `<elementSpec>` membership in a model class that is itself is a member of a model class
+1. `<elementSpec>` membership in an attribute class
+1. `<elementSpec>` membership in an attribute class that is itself a member of an attribute class
+1. `<attList>` (both choice and regular) with child `<attDef>`s
+1. `<attList>` (both choice and regular) with child `<attList>`s (both choice and regular)
+1. `<attDef>` with various different `<datatype>`s (20–23 could be wrapped into tests for 18 & 19)
+1. `<attDef>` with various different `<datatype>`s and a `<valList>` (closed, semi, and open)
+1. `<attDef>` with `<altIdent>`
+1. `<attDef>` with @ns
+1. `<attDef>`s that over-ride various parts (datatype, required, value list, `<altIdent>`) of a definition inherited from a class
+1. `<valItem>` with `<altIdent>`
+1. `<constraintSpec>`s both with and without `<sch:rule>`. (Question from MDH: are constraintSpecs unchanged from source to PLODD? — SB: Good question. At the moment, I think so (although no constraintSpec with @mode survives to a PLODD, those that survive are unchanged, I think). That said, should probably also drop those that are not scheme="schematron", and no need to keep any children other than `<constraint>`, right?)
+1. classRef w/o @expand
+1. classRef w/ @expand = alternation, sequence, sequenceOptional, sequenceOptionalRepeatable, sequenceRepeatable
+1. classRef to a base model class (i.e. inheriting members) w/o @expand
+1. classRef to a base model class (i.e. inheriting members) w/ @expand = alternation, sequence, sequenceOptional, sequenceOptionalRepeatable, sequenceRepeatable
 
 ## Meeting 2022-11-30
 
