@@ -44,7 +44,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
        * validating the generated RELAXNG; and
        * running validation/invalidation tests on instance files against the generated RELAXNG.
 
-   * **Action on SB**: add a comment to issue #2381 to the effect that we also would like any block of RELAXNG code including in a TEI <content> element to be wrapped in an <rng:div> element, so the single-child model can be consistent. This would require that our pre-PLODD processing add this element to handle any legacy ODD files. (This should be added to the Things to Remember page.)
+   * **Action on SB**: add a comment to issue [#2381](https://github.com/TEIC/TEI/issues/2381) to the effect that we also would like any block of RELAXNG code including in a TEI <content> element to be wrapped in an <rng:div> element, so the single-child model can be consistent. — DONE. (This may require that our pre-PLODD processing add this element to handle legacy ODD files, which should be added to the Things to Remember page.)
 
    * We will use the .plodd extension for all our PLODD files, so that a Document Type can be created in Oxygen to validate them against our schema.
 
