@@ -33,6 +33,25 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
 
+## Meeting 2022-12-21
+
+   * Test suite: XSpec or ant & jing? We agree on both. XSpec tests the output of a transformation; jing will test the validity (and invalidity) of the test files. Ant can run the entire process.
+
+   * **Action on MH**: adapt an ant file from the Test2 set to run all three types of test below.
+
+   * Three levels of testing:
+       * XSpec tests output of transformation;
+       * validating the generated RELAXNG; and
+       * running validation/invalidation tests on instance files against the generated RELAXNG.
+
+   * **Action on SB**: add a comment to issue #2381 to the effect that we also would like any block of RELAXNG code including in a TEI <content> element to be wrapped in an <rng:div> element, so the single-child model can be consistent. This would require that our pre-PLODD processing add this element to handle any legacy ODD files. (This should be added to the Things to Remember page.)
+
+   * We will use the .plodd extension for all our PLODD files, so that a Document Type can be created in Oxygen to validate them against our schema.
+
+   * Should we allow `<front>` and `<revisionDesc>` in a PLODD?— Yes. **Action on SB**: Add them to `ploddSchemaSpecification.odd`.
+
+   * During the meeting, we created the first test file, covering points 1 to 5 in the things-to-test list. @sydb will commit the results when they are complete. We put the introductory explanation into the `<front>` element, and the `<schemaSpec>` in the `<body>`, as required by the PLODD schema.
+
 ## Meeting 2022-12-14
 
    * Progress reports:
