@@ -8,3 +8,6 @@ When writing tests which depend on diffing invalidity messages from Jing, we sho
 
 ### Normalize the content of `<content>`
 We would like to thoroughly normalize the content of a `<content>` element at the early stages, so that it only has a single child, removing some of the ambiguity where (for instance) a single sequence element means the same as its children being the direct children of `<content>`.
+
+### Single-element child of `<content>`
+If TEI issue 2381 https://github.com/TEIC/TEI/issues/2381 is agreed, then we will have to add a step to our pre-PLODD processing two wrap any sequence of one or more elements in the RNG namespace which are children of a TEI `<content>` element in a single `<rng:div>`, so that our PLODD processing can assume the single-element-child model.
