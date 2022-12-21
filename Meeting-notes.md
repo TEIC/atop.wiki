@@ -48,7 +48,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
    * We will use the .plodd extension for all our PLODD files, so that a Document Type can be created in Oxygen to validate them against our schema.
 
-   * Should we allow `<front>` and `<revisionDesc>` in a PLODD?— Yes. **Action on SB**: Add them to `ploddSchemaSpecification.odd`.
+   * Should we allow `<front>` and `<revisionDesc>` in a PLODD?— Yes. **Action on SB**: Add them to `ploddSchemaSpecification.odd`. — DONE.
 
    * During the meeting, we created the first test file, covering points 1 to 5 in the things-to-test list. @sydb will commit the results when they are complete. We put the introductory explanation into the `<front>` element, and the `<schemaSpec>` in the `<body>`, as required by the PLODD schema.
 
