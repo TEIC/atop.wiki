@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-01-04](#meeting-2023-01-04)
   * [Meeting 2022-12-21](#meeting-2022-12-21)
   * [Meeting 2022-12-14](#meeting-2022-12-14)
   * [Meeting 2022-12-07](#meeting-2022-12-07)
@@ -32,6 +33,23 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2023-01-04
+HBS not available.
+
+   * Discussion of whether our distribution should be simple and not include (for example) all our tests, or whether we should expect users to deal with the entire repo. The consensus is that we should aim towards creating a much simpler distro for end-users with good instructions, without the distractions of our own code. 
+
+   * The distribution could allow for multiple controllers; it might run with XProc or Ant, or the user might write their own driver.
+
+   * Should we distribute Morgana and/or Ant and/or Jing or anything else as part of the package? Should we validate a user's RELAXNG or not? 
+
+   * Should we have a single build file that does everything, or separate out (for instance) the test build file from the main build file? The consensus is to start with a single build file, so MH will add the test targets to the existing build.xml file.
+
+   * During the meeting, SB moved targets from his PLODD-generation build file into the main build file; **Action on MH** (DONE as far as is possible given that they rely on *NIX bin files) to make these targets cross-platform, to conform with our general principle that we want to support Windows as a matter of course, even though these specific targets are temporary dev work and will eventually be deleted. Consensus is to create/delete a tmp folder inside the atop folder so that results of transformations can be seen and in Oxygen and by other processes more easily.
+
+   * These changes are now made and the build basically runs, except that the requirement for the ploddSchemaSpecification.rng file is not yet met; **Action on MH** (DONE) to build a conditional task into the build file which checks for this file and builds it from its ODD if it's not available.
+
+   * Global decision: when we define a property or variable which contains a path to a folder, we do NOT add a terminating slash; when files inside the folder are addressed elsewhere, the slash is added as necessary.
 
 ## Meeting 2022-12-21
 
