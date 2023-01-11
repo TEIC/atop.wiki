@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-01-11](#meeting-2023-01-11)
   * [Meeting 2023-01-04](#meeting-2023-01-04)
   * [Meeting 2022-12-21](#meeting-2022-12-21)
   * [Meeting 2022-12-14](#meeting-2022-12-14)
@@ -33,6 +34,19 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2023-01-11
+HBS not available.
+ * We agreed that we need an ant target (or XProc pipeline) for the Tests/PLODD_test_suite/\*/\*.plodd files, i.e. a single process that will collect those files, transpile them, and test the outputs.
+ * Although it is a reasonable idea to allow PLODD files to have a <revisionDesc> just so we can store changes to our own test files, we agreed not to allow them: the PLODD schema (i.e., Schemas/ploddSchemaSpecification.rnc) should continue to disallow <revisionDesc> in a PLODD, on the theory that a) they are often inaccurate, b) we  want PLODDs to be as trim as possible, and c) we have no changes we want users to know about yet, anyway. (We do want each other to know, but we have git commit msgs and Slack and email and…)
+ * During the meeting, we reorganized the transpile target (of build.xml) so that it expects a .plodd file as input (specified on the -DinputTestPlodd= switch) and outputs a .rng to the same folder.
+ * Consider: Do we want to have the content of each of the child directories of Test/PLODD_test_suite/ have a consistent naming convention (like thing2test.plodd, validInputs/ invalidInputs/, whatever). The consensus is that the names within the folder should all be the same (i.e. we should not repeat the directory name in the filename).
+### Action items:
+* **MH:** create ant target for transpiling all of the PLODD test suite files, validating the result (against both RELAX NG and any special-purpose schemata), and validating any test instances (both those intended to be valid and those intended to be invalid) against the result.
+* **SB:** add Schematron to the ploddSchemaSpecification.odd to insist that for every element referenced in `schemaSpec/@start`, an `<elementSpec>` with that `@ident` must exist.
+* **SB:** change said schema so that `<gloss>` and `<desc>` are not allowed as children of `<schemaSpec>`, `<classSpec>`, nor `<macroSpec>`.
+* **MH:** add a step to inputTestPlodd target which converts the output .rng to .rnc alongside it.
+* **MH:** set up a document type for PLODDs in Oxygen and associated with our PLODD schema.
 
 ## Meeting 2023-01-04
 HBS not available.
