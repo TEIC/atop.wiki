@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2022-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-01-18](#meeting-2023-01-18)
   * [Meeting 2023-01-11](#meeting-2023-01-11)
   * [Meeting 2023-01-04](#meeting-2023-01-04)
   * [Meeting 2022-12-21](#meeting-2022-12-21)
@@ -34,6 +35,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+##Meeting 2023-01-18
+HBS not available.
+ * This was a shorter meeting than usual because we would rather spend the time actually doing things, and have more things to do than things to discuss.
+ * SB introduced an XSLT script he's writing that will potentially generate test PLODDs rather than our having to manually construct them. This may or may not prove efficient.
+ * **Action on MH** to write the XSpec tests for the atop:repeat-content() function.
+ * We agreed we do not need every single combination of `@minOccurs` & `@maxOccurs` in our test PLODDs. Rather, most of the heavy lifting will be done by XSpec, and the PLODDs need only have at least one case each of unspecified, 0, 1, 2, and unbounded. (But does not need the combinatorial nightmare.)
+ * **Action on SB** to spend a bit of time testing an upper limit that causes performance problems.
 
 ## Meeting 2023-01-11
 HBS not available.
