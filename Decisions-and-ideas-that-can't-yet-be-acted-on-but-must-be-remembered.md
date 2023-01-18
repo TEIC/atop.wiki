@@ -11,3 +11,6 @@ We would like to thoroughly normalize the content of a `<content>` element at th
 
 ### Single-element child of `<content>`
 If TEI issue 2381 https://github.com/TEIC/TEI/issues/2381 is agreed, then we will have to add a step to our pre-PLODD processing two wrap any sequence of one or more elements in the RNG namespace which are children of a TEI `<content>` element in a single `<rng:div>`, so that our PLODD processing can assume the single-element-child model.
+
+### minoccurs and maxoccurs should be checked and a warning possibly issued before the PLODD step
+Although we don't know what constitutes a "high" value for an item occurrence count, it seems a bit strange to have a constraint on occurrence which exists but is inordinately high; when would you want up to 700 instances of an element but no more? So if we can decide on a logical point at which to warn users, we should catch such cases to point out that schemas may get large and slow if you don't use unbounded instead.
