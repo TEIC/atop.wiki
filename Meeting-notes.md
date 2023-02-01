@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-02-01](#meeting-2023-02-01)
   * [Meeting 2023-01-18](#meeting-2023-01-18)
   * [Meeting 2023-01-11](#meeting-2023-01-11)
   * [Meeting 2023-01-04](#meeting-2023-01-04)
@@ -35,6 +36,16 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2023-02-01
+
+HBS not available.
+
+ * Pull-Request: Remove support for classRef/@expand and classSpec/@generate: https://github.com/TEIC/atop/pull/19
+
+ * We discussed TEI issue https://github.com/TEIC/TEI/issues/2369, trying to frame a position with regard to these attributes that we would support, because it would be easily/logically processable. We are leaning towards a position where @generate is removed, and @expand, would get a default of alternate, along with the interleave-related values from RELAX NG because only interleave values make sense; there is no logical sequence which can be defined or inferred from an ODD structure. Action on SB: Look into this more carefully, especially with respect to sequence, and then post his conclusions on the ticket.
+
+ * We then went on to discuss the issue of Schematron: at which stage should inferred contexts be expanded, and where should the resulting Schematron be stored in the output RNG? The current stylesheets expand inferred contexts, but retain the location of a Schematron rule from an elementSpec such that it appears within the define/element context in the output RNG. We may prefer a simpler approach, where the Schematron is all grouped under a div with an explanatory attribute (suggestions for name?), making for slightly easier discovery and/or export to create a Schematron schema. As this ticket indicates: https://github.com/TEIC/TEI/issues/2173 there are contexts in which it is very difficult to infer context, so ideally we can make the case that rules without `@context` should not be allowed in difficult or ambiguous contexts. That would make it easy to make all contexts explicit much earlier in the process, so all the transpile step needs to do is to spit out the rules.
 
 ## Meeting 2023-01-18
 HBS not available.
