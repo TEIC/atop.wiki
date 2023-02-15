@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-02-08](#meeting-2023-02-08)
   * [Meeting 2023-02-01](#meeting-2023-02-01)
   * [Meeting 2023-01-18](#meeting-2023-01-18)
   * [Meeting 2023-01-11](#meeting-2023-01-11)
@@ -36,6 +37,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2023-02-08
+
+HBS not available.
+
+* Continuing the discussion of Schematron, we touched on: can we, and should we try, to generate missing `@context` attributes for constraints defined in the context of a `<classSpec>`? If so, we can only do this at the final stage, transpile, because only then do we know all the element members of a class.
+* We also determined that earlier in the chain we can generate `@context` attributes for the `elementSpec/constraintSpec` and `elementSpec//attDef/constraintSpec` contexts. It was suggested we should probably use Clark notation (Q{ns}ident) at that stage, and then only at the transpile stage convert to a convenient prefix.
+  * SB addendum: except for those prefixes, if any, that are defined in the `<constraintDecl>` (if & when TEI creates that element), no?
+* DM suggests the “Schematron State of the Union” talk from _XML Prague 2022_: https://www.youtube.com/watch?v=pb5oHBQpGM0
+
+
+
 
 ## Meeting 2023-02-01
 
