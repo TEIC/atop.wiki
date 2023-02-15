@@ -46,7 +46,7 @@ HBS not available.
  * GitHub issue labels on the ATOP repo: we tweaked some of them and may make further changes. We added a "blocked" label.
  * Reorganization of ant build files (MH):
        * The ant build is now broken up into several files, but user still expected to interact with build.xml. 
-       * **Action on MH** to fold build.properties into the XML build files (the logic being all of our users are happy reading XML)
+       * **Action on MH (DONE)** to fold build.properties into the XML build files (the logic being all of our users are happy reading XML)
   * Discussion: What p5subset should we make the default? Live release (requiring Internet)? Download it locally, and then default to local copy if we can't get it from the web? (I think I prefer that. Of course we would allow override.) **Action on MH** to lay out the algorithm for this.
   * Discussion on the relationship and interdependency of P5 and ATOP. Council does not want ATOP in the TEI repo; MH likes idea that ATOP is wrapped up with TEI release, so that compatible versions always ship together.
   * SB suggests each release of ATOP should explicitly list versions of P5 it works with; for old version not in list give error, for future not in list give warning. The compatibility could be checked by running all our tests with each specific version of TEI.
