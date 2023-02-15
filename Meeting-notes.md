@@ -43,20 +43,20 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 HBS not available.
 
-* GitHub issue labels on the ATOP repo: we tweaked some of them and may make further changes. We added a "blocked" label.
-* Reorganization of ant build files (MH)
-* The ant build is now broken up into several files, but user still expected to interact with build.xml. 
-* **Action on MH** to fold build.properties into the XML build files (the logic being all of our users are happy reading XML)
-* Discussion: What p5subset should we make the default? Live release (requiring Internet)? Download it locally, and then default to local copy if we can't get it from the web? (I think I prefer that. Of course we would allow override.) **Action on MH** to lay out the algorithm for this.
-* Discussion on the relationship and interdependency of P5 and ATOP. Council does not want ATOP in the TEI repo; MH likes idea that ATOP is wrapped up with TEI release, so that compatible versions always ship together.
-* SB suggests each release of ATOP should explicitly list versions of P5 it works with; for old version not in list give error, for future not in list give warning. The compatibility could be checked by running all our tests with each specific version of TEI.
-* Testing of the transpiler step:
+ * GitHub issue labels on the ATOP repo: we tweaked some of them and may make further changes. We added a "blocked" label.
+ * Reorganization of ant build files (MH):
+       * The ant build is now broken up into several files, but user still expected to interact with build.xml. 
+       * **Action on MH** to fold build.properties into the XML build files (the logic being all of our users are happy reading XML)
+  * Discussion: What p5subset should we make the default? Live release (requiring Internet)? Download it locally, and then default to local copy if we can't get it from the web? (I think I prefer that. Of course we would allow override.) **Action on MH** to lay out the algorithm for this.
+  * Discussion on the relationship and interdependency of P5 and ATOP. Council does not want ATOP in the TEI repo; MH likes idea that ATOP is wrapped up with TEI release, so that compatible versions always ship together.
+  * SB suggests each release of ATOP should explicitly list versions of P5 it works with; for old version not in list give error, for future not in list give warning. The compatibility could be checked by running all our tests with each specific version of TEI.
+  * Testing of the transpiler step:
        * What do we call the test rng generated in each of the test folders. test.rng?
        * Test suite structure: build `.plodd` to `.rng` in the same folder. `instances_valid` and `instances_invalid` folders should be inside each test folder, and the test build should validate those with the built schema. These test files should be heavily commented. The generated rng should be validated against the RELAX NG schema, and should also be validated against a single global project-level Schematron file that tests generic things, and against a local Schematron file that checks things that are specific to the test context.
-* gitHub issues:
+  * gitHub issues:
        * ATOP (https://github.com/TEIC/atop/issues)
        * TEI (https://github.com/TEIC/TEI/issues?q=is%3Aopen+is%3Aissue+label%3Aatop)
- * **Action on MH** to check whether the current Stylesheets support defining one TEI version on the `<schemaSpec>` and a completely different one on (say) an `<elementSpec>`. If the current Stylesheets don't support this, DM and MH would like to suggest that we raise an issue that suggests removing this from the Guidelines, because it's underspecified and possibly unimplementable. SB is not sure.
+  * **Action on MH** to check whether the current Stylesheets support defining one TEI version on the `<schemaSpec>` and a completely different one on (say) an `<elementSpec>`. If the current Stylesheets don't support this, DM and MH would like to suggest that we raise an issue that suggests removing this from the Guidelines, because it's underspecified and possibly unimplementable. SB is not sure.
 
 ## Meeting 2023-02-08
 
