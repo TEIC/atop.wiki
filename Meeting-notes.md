@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-02-22](#meeting-2023-02-22)
   * [Meeting 2023-02-15](#meeting-2023-02-15)
   * [Meeting 2023-02-08](#meeting-2023-02-08)
   * [Meeting 2023-02-01](#meeting-2023-02-01)
@@ -38,6 +39,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2023-02-22
+
+Only SB and MH available.
+
+ * Structure of test ODDs: MH would like to suggest that they be constructed such that a single instance file can be constructed which tests most of the things they're testing. SB agrees, and the current elements test is a good example.
+ * We reviewed the new pair of test targets for the element tests, and considered how to handle the invalid instances. We agreed that the simplest thing for now is just to channel the error messages into an actual-results file and diff against expected-results. Action on MH to set this up.
+ * We had other discussions on Ant and ways to minimize runtime and resources used.
 
 ## Meeting 2023-02-15
 
