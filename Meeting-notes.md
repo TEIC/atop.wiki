@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-03-01](#meeting-2023-03-01)
   * [Meeting 2023-02-22](#meeting-2023-02-22)
   * [Meeting 2023-02-15](#meeting-2023-02-15)
   * [Meeting 2023-02-08](#meeting-2023-02-08)
@@ -39,6 +40,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2023-03-01
+
+All present.
+
+ * We need distinct Schematron for checking RELAX NG files resulting from the transpile step. This should be a distinct file, separate from the PLODD file. So far MH has not come up with any cases in the existing three tests which need Schematron, but there will be cases down the road.
+ * We confirmed the earlier decision that Schematron expanded and extracted from the PLODD file should go in a single div at the end of the RELAX NG file.
+ * Re usage of EQName in Schematron: For query binding xslt3 this is possible in all XPath expressions (context, test, select etc.). 
+> "The query language used shall be the extended version of XPath3 specified in XSLT3 with backwards compatibility mode as false. Consequently, the data model used shall be the data model of XDM constructed from an infoset or a PSVI. All namespaces, prefixes, functions and operators defined by XPath3 Functions shall be available. An implementation may allow user-written functions and extensions, in the appropriate namespace."
+ * **Action on MH** to create a sample PLODD file which exemplifies every context in a PLODD file in which we may plausibly find a partially-specified Schematron context. This would be the input to some tests, which we would then use to build the function.
+ * **Action on SB** to implement the next two PLODD tests, for `<elementSpec>`s with an `<altIdent>`, an `@ns`, and both, covering `@ns` on and absent from `<schemaSpec>`.
+ * We will discuss submitting a paper to the TEI conference on generating Schematron contexts, particularly with regard to `<classSpecs>`.
 
 ## Meeting 2023-02-22
 
