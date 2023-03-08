@@ -51,7 +51,7 @@ MH, DM and SB.
        * If any test fails, the build fails, and SB and MH receive an email.
 
  * PLODD schema: `<gloss>` in `<attDef>` should be allowed, no? Both `<gloss>` and `<desc>` are used in constructing the annotations that e.g. Oxygen uses  to provide context-sensitive help. This problem turned out to be caused by a recent change to P5 which removed the model.glossLike class; the PLODD odd needs to be updated to handle that.
- * Namespaces for testing: we need more than 1. MH has two additional ones in the nascent Schematron test, but a general policy might be helpful. We decided that all test namespaces should be based on http://www.tei-c.org/ns/atop/test_suite.
+ * Namespaces for testing: we need more than 1. MH has two additional ones in the nascent Schematron test, but a general policy might be helpful. We decided that all test namespaces should be based on http://www.tei-c.org/ns/atop/test_suite. **Action on MH and SB** to fix any test namespaces they have already created.
  * Should a `<dataRef>` in a PLODD have a `@key`, or only `@name`? In other words, should all `@key`s be expanded to something else by the PLODD stage? Is that possible? (Note: this question arose because MH inadvertently created a PLODD with `@key` without including the required `<dataSpec>`.) `@key` should work fine as long as the target `<dataSpec>` is there.
 
 ## Meeting 2023-03-01
