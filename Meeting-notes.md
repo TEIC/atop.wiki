@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-03-15](#meeting-2023-03-15)
   * [Meeting 2023-03-08](#meeting-2023-03-08)
   * [Meeting 2023-03-01](#meeting-2023-03-01)
   * [Meeting 2023-02-22](#meeting-2023-02-22)
@@ -40,7 +41,21 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
-  * [Meeting 2022-04-27](#meeting-2022-04-27)
+
+## Meeting 2023-03-15
+
+DM, SB, HBS and MH.
+
+Things to cover in the paper for TEI2023:
+
+   * Schematron contexts: when can we reliably derive a context, and when should we force users to supply a context?
+   * `@generate` and `@expand` on content models.
+   * `<interleave>` (or `<bag>` or `<verschachteln>`?)
+   * no duplicate `/attList/attDef/@ident`
+   * specify Schematron query language binding (see: [https://github.com/TEIC/TEI/issues/2330)](https://github.com/TEIC/TEI/issues/2330))
+   * tagdoc elements allowed most anywhere
+   * Schematron to avoid contradictory use of `@require` and `@except`
+   * three functions of an ODD file: documentation, customization, schema modelling. tagdocs elements may occur in various contexts for different purposes. How should ATOP transformation handle that? In an early stage, we could pull all such elements into specific contexts in the schemaSpec. e.g. `classRef` has different semantics when it's inside a content model from when it's not. Not to mention the processing model stuff (which ATOP can ignore).
 
 ## Meeting 2023-03-08
 MH, DM and SB.
