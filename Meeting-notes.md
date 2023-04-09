@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-04-05](#meeting-2023-04-05)
   * [Meeting 2023-03-22](#meeting-2023-03-22)
   * [Meeting 2023-03-15](#meeting-2023-03-15)
   * [Meeting 2023-03-08](#meeting-2023-03-08)
@@ -44,11 +45,25 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
 
+## Meeting 2023-04-05
+SB, HBS, and DM met for an abbreviated time on Zoom (as 3+ people cannot Huddle on free Slack)
+
+All send their best wishes to MH and family. He will probably also miss 04-12 meeting, will probably be at 04-19 meeting.
+
+Both the write-up of the Newcastle 2022 presentation as a jTEI paper and the TEI conference proposal for  Paderborn 2023 are due shortly after our next meeting (Wed 12 Apr). [To be precise: proposals for Paderborn are due Sun 04-16 22:59Z (an hour earlier than you might expect); jTEI paper is due Mon 04-17, no time specified.]
+
+DM notes he has extra availability to review on Tue 11 Apr.
+
+To-do list:
+ * SB to write Paderborn proposal.
+ * DM to write up a draft proposal for a 1-day “Taking ATOP for a Spin” workshop at Paederborn. People bring TEI customizations, we see what ATOP generates. Discussions of problems designing ODD processors likely to occur as side conversations. 
+ * SB to write jTEI paper from Newcastle presentation in some sharable medium. (Probably start in Framapad, but perhaps as a TEI document in our repo, which is what it will end up as, anyway.)
+    
 ## Meeting 2023-03-22
 
-SB, HBS and MH.
+SB, HBS, and MH.
 
-   * Minute taking. The last few minutes of each meeting will be spent reviewing the minutes together to assure that all important decisions are recorded (while they are still fresh). 
+   * Minute taking. The last few minutes of each meeting should be spent reviewing the minutes together to assure that all important decisions are recorded (while they are still fresh). 
    * Test suite advancements. SB presents tests for`@namespace` and `<altIndent>`. The RELAX NG files generated from running the testing PLODD both with the old Stylesheets and the atop processor are equivalent.
    * Schematron context derivation: on-demand or decorate-them-all? On-demand for now, at least. We discussed the question of how to handle situations in which a single `constraintSpec` wraps both fully-realized Schematron rules and Schematron fragments which need to be enclosed in a rule with a derived `@context`. The approach should be: 1. apply-templates to all rules; 2. Create a single rule wrapper for all non-wrapped sch content. We also discussed the issue of how to discover a) the namespace required (which is working already in the function MH has written), and b) an in-scope prefix for that namespace; we determined that the best approach might be to generate a map of all namespace URIs to the in-scope (for the target element) prefixes for that namespace, and then take the first of those if there is one; if there is no in-scope prefix, we should invent one with the pattern `atopns1`, `atopns2` etc., using an accumulator to ensure we don't duplicate.
    * Following up from 2023-03-08, we need to clarify the decision we reached about `@key` and `@name` in PLODDs: We do (and we should) allow both `@key` and `@name`, but the Schematron for PLODD files should check that there is a referent for every `@key`. **Action on MDH** to implement that Schematron.
