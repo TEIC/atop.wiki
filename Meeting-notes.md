@@ -45,7 +45,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
-## 2023-04-12
+## Meeting 2023-04-12
 
 SB, DM, and HBS
 
