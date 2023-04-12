@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-04-12](#meeting-2023-04-12)
   * [Meeting 2023-04-05](#meeting-2023-04-05)
   * [Meeting 2023-03-22](#meeting-2023-03-22)
   * [Meeting 2023-03-15](#meeting-2023-03-15)
@@ -44,6 +45,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## 2023-04-12
+
+SB, DM, and HBS
+
+We send our warmest wishest to MH and his family.
+
+   * Paderborn paper proposal
+       * Discussion about the topics that can be addressed on a paper for Paderborn, since the list created on March 15th is too large to handle in a sole paper.
+       * A panel seems the most appropriate format. Action on SB: to create the first draft of the panel.
+       * The idea to present a workshop as well is disregarded. The panel could include within the introduction of our work some instructions on how to test the available code.
+   * JTEI paper proposal (Newcastle conference)
+       * Action on SB: to upload a TEI version of the JTEI paper by Friday.
 
 ## Meeting 2023-04-05
 SB, HBS, and DM met for an abbreviated time on Zoom (as 3+ people cannot Huddle on free Slack)
