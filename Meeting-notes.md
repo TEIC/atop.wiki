@@ -3,6 +3,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
   * [Meeting 2023-04-12](#meeting-2023-04-12)
+  * [Meeting 2023-04-12](#meeting-2023-04-12)
   * [Meeting 2023-04-05](#meeting-2023-04-05)
   * [Meeting 2023-03-22](#meeting-2023-03-22)
   * [Meeting 2023-03-15](#meeting-2023-03-15)
@@ -45,11 +46,22 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2023-04-19
+SB, DM, HBS, MH
+
+   * Action on SB to fix the remaining test to make the Jenkins build work.
+   * Action on MH to add a test target to build.xml which calls our existing tests:
+       * ant -f buildTest.xml test.xspec
+       * ant -f buildTest.xml runPloddTests
+   * Action on everyone to provide bios (here in the framapad) and on MH to insert into our repo and somehow into the submission process. 
+   * Paderborn proposal: We decided to split the proposal into two, one being the proposal (which needs to be concise and conform to the submission limit) and one being the actual presentation script, which can be expansive and detailed.
+   * Action on everyone to read and edit the proposal to flesh it out a bit, and add links to relevant tickets.
+
 ## Meeting 2023-04-12
 
 SB, DM, and HBS
 
-We send our warmest wishest to MH and his family.
+We send our warmest wishes to MH and his family.
 
    * Paderborn paper proposal
        * Discussion about the topics that can be addressed on a paper for Paderborn, since the list created on March 15th is too large to handle in a sole paper.
