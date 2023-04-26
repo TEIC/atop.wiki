@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-04-26](#meeting-2023-04-26)
   * [Meeting 2023-04-19](#meeting-2023-04-19)
   * [Meeting 2023-04-12](#meeting-2023-04-12)
   * [Meeting 2023-04-05](#meeting-2023-04-05)
@@ -45,6 +46,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-04-26
+SB, DM, HBS, MH
+
+   * We worked on the panel proposal for TEI 2023.
 
 ## Meeting 2023-04-19
 SB, DM, HBS, MH
