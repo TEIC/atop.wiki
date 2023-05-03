@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-05-03](#meeting-2023-05-03)
   * [Meeting 2023-04-26](#meeting-2023-04-26)
   * [Meeting 2023-04-19](#meeting-2023-04-19)
   * [Meeting 2023-04-12](#meeting-2023-04-12)
@@ -46,6 +47,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-05-03
+SB, DM, MH
+   * We started by looking at the question of whether `<dataRef>`s should be resolved BEFORE the PLODD stage, or whether they should persist in the PLODD, along with their required `<dataSpec>`s. Our decision is that we should assume for now that `<dataRef>` and `<dataSpec>` should persist until the PLODD stage, and MH has tested that this works. We also note that an error should be raised if a `<dataSpec>` contains an element reference when the `<dataSpec>` is referenced from a `<dataRef>` used in an attribute definition. However, we believe we should raise a ticket to make a clear distinction between macros and `<dataSpec>`s, such  that while both macros and `<dataSpec>`s can be used in the definitions of elements and attributes, only `<dataSpec>` should be used for attributes, and therefore `<elementRef>` should not be allowed in it. Action on MH to raise a ticket for this. The idea would be to add Schematron which prevents the use of `<elementRef>` or `<anyElement>` inside `<content>` in a `<dataSpec>`.
+
+   * This could or should be checked at the PLODD stage, using a Schematron rule which uses a recursive function to check for any eventual chain of `<dataSpec>`s which end up causing the use of `<elementRef>` or `<anyElement>` in an attribute definition. This could result in an infinite loop, so the recursion needs a check on that.
+
+   * Next meeting will be cancelled because three members cannot attend.
 
 ## Meeting 2023-04-26
 SB, DM, HBS, MH
