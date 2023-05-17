@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-05-17](#meeting-2023-05-17)
   * [Meeting 2023-05-03](#meeting-2023-05-03)
   * [Meeting 2023-04-26](#meeting-2023-04-26)
   * [Meeting 2023-04-19](#meeting-2023-04-19)
@@ -47,6 +48,22 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-05-17
+
+SB, MH, HBS, DM
+
+   * Report from the Council meeting
+       * atop issues were not discussed but a TEIC meeting will be dedicated to them either in June or July. atop members will be invited to this meeting. 
+   * What needs to be done to get testing of transpile step in good condition in < 3 weeks?
+       * PLODD test suite has tackled issues 1 to 9, see [https://github.com/TEIC/atop/wiki/PLODD-features-for-testing-the-transpiler](https://github.com/TEIC/atop/wiki/PLODD-features-for-testing-the-transpiler)
+   * We  have a problem with the ODD for PLODD files, which doesn't have a git-tracked RNG output, meaning that everyone will need to build it locally, and will build it differently. 
+       * Decision: to have the schemas in the repo until we have a complete build process. MH has done this for the PLODD schema.
+   * Building a set of namespaces and prefixes per MH post on Slack.
+       * Original post: _I've been laying the groundwork for the Schematron rendering in the transpile step, avoiding all the difficult issues for now. For our meeting tomorrow, I'd like to just run through that with everyone to make sure I'm not missing anything obvious, but also I think we need to figure out a way to build a map of all active namespaces and their prefixes in the PLODD, which we can use to create a set of sch:ns elements, and also to look up a working prefix for any namespace that shows up when we're constructing the context. We can build a map using `in-scope-prefixes()` and `namespace-uri-for-prefix()`, but I'm a little hazy on the details; ideally we include every prefix which is likely to be used in an inferred context, but also every prefix that has actually been used in an explicit prefix. I'd like to come away from tomorrow's meeting with a clear plan for how to proceed on that._
+       * Decision on the first task:
+           * Build a global map from which we can generate all the ns elements, and which we can use to look up an appropriate prefix for any ns encountered in a Schematron fragment.
+   * Schematron talk @ MarkUp UK? There is probably plenty of interesting stuff for a talk based on simply presenting how TEI embeds Schematron rules and fragments into the Pure ODD structures, and the processing problems this generates. DM created a Google Slides document so we can collaborate [link in the Framapad].
 
 ## Meeting 2023-05-03
 SB, DM, MH
