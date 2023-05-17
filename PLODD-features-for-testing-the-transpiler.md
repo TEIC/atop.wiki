@@ -9,7 +9,7 @@ Most of the content models below need to be expressed with various combinations 
 1. (2)–(5) with `<classRef>`s instead of `<elementRef>`s
 1. (2)–(5) with `<macroRef>`s instead of `<elementRef>`s
 1. (2)–(5) with combinations of `<elementRef>`, `<classRef>`, and `<macroRef>`
-1. --`<classSpec>` with (1)–(9)-- Should not be necessary because should not contain `<content>`
+1. ~~`<classSpec>` with (1)–(9)~~ Should not be necessary because should not contain `<content>`
 1. `<macroSpec>` with (1)–(9) and `<textNode>`
 1. `<elementSpec>` with child `<altIdent>`, `<gloss>`, `<desc>` in various combinations
 1. `<elementSpec>` membership in a model class
