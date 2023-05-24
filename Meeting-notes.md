@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-05-24](#meeting-2023-05-24)
   * [Meeting 2023-05-17](#meeting-2023-05-17)
   * [Meeting 2023-05-03](#meeting-2023-05-03)
   * [Meeting 2023-04-26](#meeting-2023-04-26)
@@ -48,6 +49,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-05-24
+MH, HBS, SB
+
+   * Non-DTD constructs
+       * We decided we should not warn about structures which cannot be converted to DTDs, because that suggests we provide some kind of support for DTDs and might encourage people to use them.
+   * More on Schematron contexts (i.e., namespaces)
+       * Long discussion on the Schematron namespace problem; action on MH to ask the XML Slack group if it's going to be possible to parse XPath and expand the namespaces used.
+       * The current map-building code does not yet account for TEI @ns attributes; nor does it handle namespaces which are associated with a prefix that is also declared for another namespace. Action on MH to keep working on this.
+   * Progress on test suite
+       * Decision: unnecessary to test all possible combinations, just a reasonable subset.
+   * Debugging Syd's build... we ran out of time.
 
 ## Meeting 2023-05-17
 
