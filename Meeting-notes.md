@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-05-31](#meeting-2023-05-31)
   * [Meeting 2023-05-24](#meeting-2023-05-24)
   * [Meeting 2023-05-17](#meeting-2023-05-17)
   * [Meeting 2023-05-03](#meeting-2023-05-03)
@@ -49,6 +50,15 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-05-31
+MH, SB, DM, HBS
+
+   * We talked about DM's Markup UK slides, which are close to finished, and which we will try to do a final proof on soon.
+   * We discussed the progress on Schematron contexts; MH triggered an interesting discussion on the XML Slack which gave us a programmatic solution to parsing `assert/@test` and `@context` attributes should we need to use it, but we're coming to a consensus that we should propose to the TEI that they:
+       * specify exactly which contexts allow Schematron without an explicit `@context`, and
+       * for each of those contexts, clarify exactly how a Schematron processor should act.
+   * Pending such clarification, we agreed to try to supply `@context` only in the case of `elementSpec/child`, `elementSpec/attList/attDef/child`, and `schemaSpec/child`. We will attempt to harvest and sort out ns declarations using all three mechanisms (sch:ns, tei:*/@ns, and xmlns) and supply at least one prefix for each, globally.
 
 ## Meeting 2023-05-24
 MH, HBS, SB
