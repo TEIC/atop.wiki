@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-06-07](#meeting-2023-06-07)
   * [Meeting 2023-05-31](#meeting-2023-05-31)
   * [Meeting 2023-05-24](#meeting-2023-05-24)
   * [Meeting 2023-05-17](#meeting-2023-05-17)
@@ -50,6 +51,22 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-06-07
+MH, SB, DM, HBS
+
+   * Report from Markup UK
+   * review of TEI tickets important to us (in prep for TEI Council meeting, Fri 09): https://github.com/TEIC/TEI/issues?q=is%3Aopen+is%3Aissue+label%3Aatop 
+   * Selection of issues:
+       * 2357 = low priority
+       * 2381 = v. low priority
+       * 2426 = med priority and easy
+       * 2371 = complicated issue that needs more discussion on ticket 1st
+       * 2369 = med priority and easy
+       * 2330 = complicated (because of chaining), we want to discuss more internally
+       * 2306 = high priority and easy
+       * 2285 = done
+       * 2282 = moderately complicated, we want to discuss more internally
 
 ## Meeting 2023-05-31
 MH, SB, DM, HBS
