@@ -56,7 +56,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 ## Meeting 2023-06-13
 MH, SB, DM, HBS
 
-
+   * #2306 — “tagdocs elements are available in silly contexts”: Made GREEN for HC  (with SB contributing) to implement with 6 month deprecation.
+   * #2173 — “Add warning when using <constraintSpec> inside <classSpec>”: 
+       * Council supports solution proposed by SB. See: https://github.com/TEIC/TEI/issues/2173#issuecomment-917810897 
+       * Council may later propose/decide to make @context mandatory for all cases
+v#2369 — “Need to clarify the relationship between classSpec/@generate and classRef/@expand”: The notes do not indicate a definitive answer, but SB and HBS recall that there was an agreement to ignore @generate.
+   * #2426 — “Usage of <dataRef>+<dataSpec> and <macroRef>+<macroSpec>”: Assign to SB Status Go for implementing Schematron. (To implement exactly what, I am not entirely sure. But at least to disallow dataSpec//anyElement and dataSpec//elementRef, I’m pretty sure :-)
+   * MH was writing XSpec test for get-schematron-test() and was using a global map, when he should have of course passed the map as a parameter. We decided that as a core principle we should keep modules discrete so that their tests do not need to depend on other resources.
+   * A possible point to make at the end of the Paderborn conference panel: the process of creating ATOP should hopefully free us from the fear of extending and enhancing ODD, which we have suffered from to some degree simply because it was so difficult to contemplate adding new features to the old Stylesheets codebase.
 
 ## Meeting 2023-06-07
 MH, SB, DM, HBS
