@@ -1,0 +1,1 @@
+A possible point to make at the end of the Paderborn conference panel: the process of creating ATOP should hopefully free us from the fear of extending and enhancing ODD, which we have suffered from to some degree simply because it was so difficult to contemplate adding new features to the old Stylesheets codebase.
