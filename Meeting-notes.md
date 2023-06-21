@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-06-20](#meeting-2023-06-20)
   * [Meeting 2023-06-13](#meeting-2023-06-13)
   * [Meeting 2023-06-07](#meeting-2023-06-07)
   * [Meeting 2023-05-31](#meeting-2023-05-31)
@@ -52,6 +53,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-06-20
+HBS, SB, MH
+   * Progress (if any) on testing of transpiler: We looked briefly at the transpiler and noted that expand-text="yes" is set on the root of the XSLT file. This makes MH and SB uneasy, since we typically only use it in specific contexts where we define it precisely where it's used, but this is presumably DM's normal practice. We should discuss this to see if it should be ATOP-wide, or should be avoided; using it in some places but not others seems risky.
+   * Schematron enhancement proposal issue #62: https://github.com/Schematron/schematron-enhancement-proposals/issues/62 . We looked at this, and none of us actually understand RJ's response. We THINK it means that the XML namespace standard says nothing about qualified QNames used in the context of attribute values, and therefore the standard mechanism for specifying prefixes for element and attribute names has nothing to say about Schematron attributes, but if so that still doesn't explain why Schematron doesn't follow XSLT's lead in simply saying that for attributes bearing XPath-type content, xmlns[:] declarations will be in force. In choosing to have its own mechanism Schematron is making life a bit more complicated and introducing potential confusion. But we want to check in with DM about this before responding.
+   * DM’s slides from MUK: DM missing today so we did not look at these.
+   * Meeting of Wed 05 Jul (SB cannot make it on time, if at all; MH and HBS will meet)
+   * Decision on NS prefixes for Schematron: If there is a prefix defined for a namespace, use it; if there isn't, make one up; if there's more than one, also make one up, to avoid having to decide which to use.
 
 ## Meeting 2023-06-13
 MH, SB, DM, HBS
