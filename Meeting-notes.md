@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-06-28](#meeting-2023-06-28)
   * [Meeting 2023-06-20](#meeting-2023-06-20)
   * [Meeting 2023-06-13](#meeting-2023-06-13)
   * [Meeting 2023-06-07](#meeting-2023-06-07)
@@ -53,6 +54,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-06-28
+HBS, SB, MH
+   * Fix for macroSpec for PLODD schema: see atop-internal chat.
+   * Once that's fixed, we could make the rest of the schematron_in_contexts.plodd file valid
+   * We hereby make a decision: at each stage when a customization is applied to an existing ODD, all sch:ns declarations will be collected into the not-yet-available constraintDecl element, and if we find two namespaces declared with the same prefix, we stop and raise an error. We don't care if multiple prefixes are used for the same namespace.
+   * The current iterative function for generating ns declarations should be turned into a named template which generates a collection of sch:ns elements, which we create as a global variable, and then we just write that out and look stuff up in it. We can generate all the elements in a single pass through the document, and then prune the dupes in a second pass. At that point we can error out if the same prefix is mapped to different namespaces, and we can also simply retain cases where the same ns has multiple prefixes.
+   * We looked at the `@start` attribute, which is optional. SB thinks that `@start` on schemaSpec is not right, and it would have been better for elementSpecs to declare themselves as root elements, but that's not what we have. We are tending towards thinking that by the time we get to PLODD, `@start` should already have been specified, but that's just kicking the problem back along the chain.
 
 ## Meeting 2023-06-20
 HBS, SB, MH
