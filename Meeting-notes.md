@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-07-12](#meeting-2023-07-12)
   * [Meeting 2023-06-28](#meeting-2023-06-28)
   * [Meeting 2023-06-20](#meeting-2023-06-20)
   * [Meeting 2023-06-13](#meeting-2023-06-13)
@@ -54,6 +55,20 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-07-12
+SB & DM
+
+Most of our time was spent discussing Schematron enhancement proposal [issue #62](https://github.com/Schematron/schematron-enhancement-proposals/issues/62). SB to write up a proposed response to R. Jellife’s comments, run them by DM before posting.
+
+DM to put pointer to his MarkupUK talk in Slack, SB will put into repo.
+
+We notice some errors (some minor, several serious) on [the workgroups page](https://tei-c.org/activities/workgroups/):
+1. ATOP is referred to as “The Stylesheets Task Force”, which name is too close to “The Stylesheets Group”. Either “The Stylesheets Re-write Task Force” or just ATOP.
+1. DM is not listed on the ATOP charge page.
+1. The blurb contains “It is aimed at converting ODD to the TEI Guidelines, schemas, and customization ODDs into schemas and customized output.” which is simply incorrect. We are aimed only at converting ODD (whether a single ODD, a customization ODD, or a chain of customization ODDs) to schemas.
+1. The Documentation group that is busy using TEI Publisher to generate HTML Guidelines and customized documentation from ODDs is not mentioned. (And should be.)
+1. On the ATOP charge page I see 5 spaces (U+0020) between “these should be” and “dedicated primarily to”, both in the HTML source and on the page as I see it. I do not understand this, as I thought browsers generally reduced sequences of whitespace characters to a single space. 
 
 ## Meeting 2023-06-28
 HBS, SB, MH
