@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-07-19](#meeting-2023-07-19)
   * [Meeting 2023-07-12](#meeting-2023-07-12)
   * [Meeting 2023-06-28](#meeting-2023-06-28)
   * [Meeting 2023-06-20](#meeting-2023-06-20)
@@ -55,6 +56,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-07-19
+DM, MH
+   * DM walked MH through the process of adding the new Schematron extraction step to the XProc; we tested that, and then removed the Ant equivalent as well as a redundant Ant validation call which is already covered by the XProc pipeline.
+   * We looked at the possibility of validating the Schematron file, and what to validate it with; DM's own Schematron-schematron is one component, the rnc schema for Schematron, and the schematron.sch schema, both from the Schematron project. These three validation steps can be combined in a single XProc step, and their XVRL results combined into a single file which can then be parsed in a subsequent step, which could then choose whether to fail the build or not, and what level of info reporting to provide. **Action on DM** to write a step that validates the Schematron.
+   * **Action on SB and MH** to continue building out the test suite for PLODD.
+   * **Action on ALL** for the next meeting: Discuss the organization of materials in the Lib and Schemas folder. Should all external dependencies go in Lib, or should all schemas based on standards go in the Schemas folder, and all functional code drawn from external sources go in Lib?
 
 ## Meeting 2023-07-12
 SB & DM
