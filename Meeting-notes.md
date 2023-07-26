@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-07-26](#meeting-2023-07-26)
   * [Meeting 2023-07-19](#meeting-2023-07-19)
   * [Meeting 2023-07-12](#meeting-2023-07-12)
   * [Meeting 2023-06-28](#meeting-2023-06-28)
@@ -56,6 +57,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-07-26
+
+MH, SB, DM, HBS
+
+   * The extended abstract for Paderborn is due soon. DM found the HTML rendering of the paper and it is badly structured; nested lists are not working. **Action on MH** to get this fixed via the PC. The first few paragraphs also need to be changed: "We propose a “panel session” centered on" -> "This panel is centered on", "The session will start" -> "The session starts"; "would include" -> "include". DM also points out that the keywords are not always separated from one another correctly in the program listing. 
+   * Reviews are in e-mail dated 2023-06-08; we decided not to change anything material based on the reviews.
+   * The 2022 paper from Newcastle is going to be represented at Balisage in case of absence of scheduled paper. SB will check in the revised version of the slides, probably in < 36 hours
+   * Inclusion of common/conventional namespace bindings in Schematron output: We discussed whether we should include xsl: and xd: automatically, and we should suggest adding to the Guidelines section a link to a working paper which describes in detail how Schematron should be included in ODD,  which proposes that tei:, rng:, xsl:, and xs: bindings will be added automatically and people don't need to specify these bindings themselves. **Action on SB** to raise a ticket on the TEI repo, with the ATOP flag, asking Council whether some namespaces should be declared automatically, and if so, which they should be.
+   * HBS suggests that a TEI SIG should be created for other users interested in specific aspects of Schematron in TEI, so that they could provide us with input of how (for instance) multilingual output messages could be encoded and processed. **Action on HBS**: prepare some notes for next meeting about the formalities related  to creation of a new SIG.
+   * **Action on HBS**: add MEI ODDs to our* in vivo* folder
+
 
 ## Meeting 2023-07-19
 DM, MH
