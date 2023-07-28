@@ -37,6 +37,6 @@ The task force is expected to revise this schedule as needed.
 
 ## Administrative
 
-The task force is chaired by Syd Bauman. Members include Martin Holmes and Helena Bermúdez Sabel. 
+The task force is chaired by Syd Bauman. Members include Martin Holmes, Helena Bermúdez Sabel, and David Maus. 
 
 The task force is required to provide regular progress reports to the TEI Technical Council, which maintains the authority to accept or reject deliverables by the task force. 
