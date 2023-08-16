@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-08-09](#meeting-2023-08-09)
   * [Meeting 2023-07-26](#meeting-2023-07-26)
   * [Meeting 2023-07-19](#meeting-2023-07-19)
   * [Meeting 2023-07-12](#meeting-2023-07-12)
@@ -57,6 +58,19 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-08-09
+MH, SB, DM, HBS
+
+   * Report from Balisage: the paper was not delivered in the end.
+   * Review of to-do items:
+       * #2454 https://github.com/TEIC/TEI/issues/2454
+       * In discussion we realize that <constraintDecl>s will need to be chained, anyway, so allowing in both <encodingDesc> and <schemaSpec> should not be (more of) a problem
+   * Creation of a Schematron SIG. See https://tei-c.org/activities/sig/sig-rules-and-regulations for more information. Those at the Paderborn conference will sound out other people to see who might want to be involved.
+       * Write a proposal including the SIG’s mission and and contact person of the person responsible for the SIG
+       * Send proposal to Technical Council’s chair (ebbondar@gmail.com)
+       * DM to draft initial broad mission statement, to be fleshed out by folks chatting in Paderborn.
+   * TEI Conference paper rendering problem: MH is in touch with PS about how best to make the final tweaks.
 
 ## Meeting 2023-07-26
 
