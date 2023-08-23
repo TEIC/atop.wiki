@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-08-23](#meeting-2023-08-23)
   * [Meeting 2023-08-16](#meeting-2023-08-16)
   * [Meeting 2023-08-09](#meeting-2023-08-09)
   * [Meeting 2023-07-26](#meeting-2023-07-26)
@@ -59,6 +60,38 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-08-23
+SB, HBS, DM, MH
+   * Announcement: TEI now uses Mausatron (at least in a branch) [SB, 1 min]
+   * Whether we have an XProc front-end or not, we still need to have a front-end that does not rely on XProc (but ant is OK), because oXygen does not run XProc 3 (or does it?) [SB, 2 mins]
+   * MH to create ant pipeline for the transpile step to parallel the XProc pipeline
+   * DM proposes creating a specific repo for the transpiler; this would enable people who already write ODDs with no dependence on TEI at all to use it now, and it could also be used as an alternative to the final stage of the current Stylesheets to improve them. HBS agrees; MH and SB both feel a little concerned that this would make current ATOP work more difficult to proceed with, and require that we create an external "application" to act as a front end to the codebase from more than one repository. This may be a good idea down the road, though.
+   * Review & discussion of transpilation process: An interesting discussion around what should happen with moduleRefs pointing at external schemas; an example from Exemplars/tei:svg.odd is this:
+    ~~~~~
+    <moduleRef url="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/svg11.rng">
+              <!-- this needs to be an absolute URI to keep oxGarage happy -->
+              <!-- also add <svg:svg> to class model.graphicLike -->
+              <content>
+                <rng:define name="tei_model.graphicLike" combine="choice">
+                  <rng:ref name="svg"/>
+                </rng:define>
+              </content>
+            </moduleRef>
+    ~~~~~
+       * The plan we have come up with is:
+          * A moduleRef like this will be converted into an rng:div child of the schemaSpec. 
+          * The content of its <content> model will be copied into that rng:div.
+          * The content of the external schema will be copied into the rng:div. We believe that the order of this content does not matter.
+          * The transpiler is expected simply to copy any such content directly to the output schema.
+          * We will start by constructing a test set for this in the PLODD tests, and discover what happens, then fix any problems. 
+       * Currently unresolved questions:
+          * It's not yet clear whether we should copy the entire <grammar> element from the external schema into the PLODD, or whether we should only pull in its children.
+          * If the latter, we should presumably also transfer its namespace declarations to the rng:div container element in the PLODD, but what about attributes such as @datatypeLibrary?
+          * Our initial test can avoid some of these complexities, but eventually of course we have to handle them; at this stage we only need to know what components we expect to find in the PLODD before transpilation.
+   * We intended to discuss this week's test failure, but did not get time.
+   * Discussion of the Paderborn paper.
+
 
 ## Meeting 2023-08-16
 SB, HBS
