@@ -68,7 +68,7 @@ SB, HBS, DM, MH
    * MH to create ant pipeline for the transpile step to parallel the XProc pipeline
    * DM proposes creating a specific repo for the transpiler; this would enable people who already write ODDs with no dependence on TEI at all to use it now, and it could also be used as an alternative to the final stage of the current Stylesheets to improve them. HBS agrees; MH and SB both feel a little concerned that this would make current ATOP work more difficult to proceed with, and require that we create an external "application" to act as a front end to the codebase from more than one repository. This may be a good idea down the road, though.
    * Review & discussion of transpilation process: An interesting discussion around what should happen with moduleRefs pointing at external schemas; an example from Exemplars/tei:svg.odd is this:
-    ~~~~~
+<code>
     <moduleRef url="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/svg11.rng">
               <!-- this needs to be an absolute URI to keep oxGarage happy -->
               <!-- also add <svg:svg> to class model.graphicLike -->
@@ -78,7 +78,7 @@ SB, HBS, DM, MH
                 </rng:define>
               </content>
             </moduleRef>
-    ~~~~~
+</code>
        * The plan we have come up with is:
           * A moduleRef like this will be converted into an rng:div child of the schemaSpec. 
           * The content of its <content> model will be copied into that rng:div.
