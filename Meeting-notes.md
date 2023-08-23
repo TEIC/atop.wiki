@@ -78,15 +78,15 @@ SB, HBS, DM, MH
         </moduleRef>
 ```
    * The plan we have come up with is:
-          * A moduleRef like this will be converted into an rng:div child of the schemaSpec. 
-          * The content of its <content> model will be copied into that rng:div.
-          * The content of the external schema will be copied into the rng:div. We believe that the order of this content does not matter.
-          * The transpiler is expected simply to copy any such content directly to the output schema.
-          * We will start by constructing a test set for this in the PLODD tests, and discover what happens, then fix any problems. 
-       * Currently unresolved questions:
-          * It's not yet clear whether we should copy the entire <grammar> element from the external schema into the PLODD, or whether we should only pull in its children.
-          * If the latter, we should presumably also transfer its namespace declarations to the rng:div container element in the PLODD, but what about attributes such as @datatypeLibrary?
-          * Our initial test can avoid some of these complexities, but eventually of course we have to handle them; at this stage we only need to know what components we expect to find in the PLODD before transpilation.
+       * A moduleRef like this will be converted into an rng:div child of the schemaSpec. 
+       * The content of its <content> model will be copied into that rng:div.
+       * The content of the external schema will be copied into the rng:div. We believe that the order of this content does not matter.
+       * The transpiler is expected simply to copy any such content directly to the output schema.
+       * We will start by constructing a test set for this in the PLODD tests, and discover what happens, then fix any problems. 
+   * Currently unresolved questions:
+       * It's not yet clear whether we should copy the entire <grammar> element from the external schema into the PLODD, or whether we should only pull in its children.
+       * If the latter, we should presumably also transfer its namespace declarations to the rng:div container element in the PLODD, but what about attributes such as @datatypeLibrary?
+       * Our initial test can avoid some of these complexities, but eventually of course we have to handle them; at this stage we only need to know what components we expect to find in the PLODD before transpilation.
    * We intended to discuss this week's test failure, but did not get time.
    * Discussion of the Paderborn paper.
 
