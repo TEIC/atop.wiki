@@ -69,8 +69,6 @@ SB, HBS, DM, MH
    * DM proposes creating a specific repo for the transpiler; this would enable people who already write ODDs with no dependence on TEI at all to use it now, and it could also be used as an alternative to the final stage of the current Stylesheets to improve them. HBS agrees; MH and SB both feel a little concerned that this would make current ATOP work more difficult to proceed with, and require that we create an external "application" to act as a front end to the codebase from more than one repository. This may be a good idea down the road, though.
    * Review & discussion of transpilation process: An interesting discussion around what should happen with moduleRefs pointing at external schemas; an example from Exemplars/tei:svg.odd is this:
 ```<moduleRef url="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/svg11.rng">
-      <!-- this needs to be an absolute URI to keep oxGarage happy -->
-      <!-- also add <svg:svg> to class model.graphicLike -->
       <content>
          <rng:define name="tei_model.graphicLike" combine="choice">
             <rng:ref name="svg"/>
