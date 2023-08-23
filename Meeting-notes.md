@@ -70,14 +70,14 @@ SB, HBS, DM, MH
    * Review & discussion of transpilation process: An interesting discussion around what should happen with moduleRefs pointing at external schemas; an example from Exemplars/tei:svg.odd is this:
 <code>
     <moduleRef url="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/svg11.rng">
-              <!-- this needs to be an absolute URI to keep oxGarage happy -->
-              <!-- also add <svg:svg> to class model.graphicLike -->
-              <content>
-                <rng:define name="tei_model.graphicLike" combine="choice">
-                  <rng:ref name="svg"/>
-                </rng:define>
-              </content>
-            </moduleRef>
+      <!-- this needs to be an absolute URI to keep oxGarage happy -->
+      <!-- also add <svg:svg> to class model.graphicLike -->
+      <content>
+         <rng:define name="tei_model.graphicLike" combine="choice">
+            <rng:ref name="svg"/>
+         </rng:define>
+      </content>
+    </moduleRef>
 </code>
        * The plan we have come up with is:
           * A moduleRef like this will be converted into an rng:div child of the schemaSpec. 
