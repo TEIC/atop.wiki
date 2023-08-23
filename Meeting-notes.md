@@ -77,7 +77,7 @@ SB, HBS, DM, MH
           </content>
         </moduleRef>
 ```
-       * The plan we have come up with is:
+   * The plan we have come up with is:
           * A moduleRef like this will be converted into an rng:div child of the schemaSpec. 
           * The content of its <content> model will be copied into that rng:div.
           * The content of the external schema will be copied into the rng:div. We believe that the order of this content does not matter.
