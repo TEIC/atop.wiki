@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2023-09-13](#meeting-2023-09-13)
   * [Meeting 2023-08-23](#meeting-2023-08-23)
   * [Meeting 2023-08-16](#meeting-2023-08-16)
   * [Meeting 2023-08-09](#meeting-2023-08-09)
@@ -60,6 +61,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-09-13
+SB, HBS, MH
+   * Post-mortem on Paderborn presentation.
+   * Arising from Paderborn: there is a general consensus among those who care that making `@context` mandatory is a good idea, so we will proceed on that basis. **Action on MH and SB** to add `@context` to all our in-vivo ODDs; MH will also look at the TEI source to see if there are any missing there, and do a pull request for Council with added `@context`s, so that we don't end up with the TEI source out of sync with ATOP.
+   * Also from Paderborn: there is general support for a new `<interleave>` element, so we should assume it will appear, and add examples and code for it in the transpiler. MH and SB will meet to look more closely at this before next week's meeting.
 
 ## Meeting 2023-08-23
 SB, HBS, DM, MH
