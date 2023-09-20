@@ -65,7 +65,6 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 ## Meeting 2023-09-20
 HBS, SB, DM, MH
-
    * Next meeting (09-27), SB needs to leave early
    * @context will eventually be required; action on MH to look at the current TEI source and do one or more pull requests adding all the missing contexts.
    * Progress (if any) on TEI tickets tagged ATOP
