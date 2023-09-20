@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-09-20](#meeting-2023-09-20)
   * [Meeting 2023-09-13](#meeting-2023-09-13)
   * [Meeting 2023-08-23](#meeting-2023-08-23)
   * [Meeting 2023-08-16](#meeting-2023-08-16)
@@ -61,6 +62,19 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-09-20
+HBS, SB, DM, MH
+
+   * Next meeting (09-27), SB needs to leave early
+   * @context will eventually be required; action on MH to look at the current TEI source and do one or more pull requests adding all the missing contexts.
+   * Progress (if any) on TEI tickets tagged ATOP
+   * Progress on attribute alternation testing. Works well; still need to add another test for co-occurrence constraints. Action on MH to do that.
+   * Interleave testing, which should be simple, since we don't need to worry about DTDs.
+   * Action on HBS to edit the PLODD schema to disallow the use of `@generate` on `<classSpec>`.
+   * Building a release package for the PLODD transpiler, with documentation: we think it would be a good idea, and we should write documentation for it in Markdown. Action on MH to make a list of what should be included and excluded, and figure out how the documentation might be organized. This release should include (and document) our code to generate a PLODD, but we would want to avoid problems being reported in that stage, which is only a temporary interim thing, rather than in the transpiler.
+   * Setting up some basic timelines for getting our test suite settled and moving on to penultimate ODD → PLODD. Next step will be prune.xslt. This should be fairly simple to do; p5odds schema should be sufficient for validation, right?
+   * Future meetings: DM cannot make regular weekly meetings, so we will continue weekly meetings but expect him to be available only once a month or so. Communication will be in the Slack channels.
 
 ## Meeting 2023-09-13
 SB, HBS, MH
