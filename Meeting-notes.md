@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-09-27](#meeting-2023-09-27)
   * [Meeting-2023-09-20](#meeting-2023-09-20)
   * [Meeting 2023-09-13](#meeting-2023-09-13)
   * [Meeting 2023-08-23](#meeting-2023-08-23)
@@ -62,6 +63,21 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-09-27
+
+HBS, SB, MH
+
+   * Release package branch: [https://github.com/TEIC/atop/tree/release-package](https://github.com/TEIC/atop/tree/release-package)
+   * ant -f buildRelease.xml creates a package and a zip of that package.
+   * Releases will be versioned. Packages will then incorporate the version number as well as the date into folder name and zip file name.
+   * Trying to run a transpile using the release package as currently build generates this error:
+       * <c:errors xmlns:c="[http://www.w3.org/ns/xproc-step](http://www.w3.org/ns/xproc-step)"><c:error code="err:XD0011" href="[file:///home/mholmes/tei/atop/release/2023-09-27/Util/pipeline.xpl](file:///home/mholmes/tei/atop/release/2023-09-27/Util/pipeline.xpl)" line="18" column="86" xmlns:err="[http://www.w3.org/ns/xproc-error](http://www.w3.org/ns/xproc-error)"><message>Error while loading. Resource not found: /home/mholmes/tei/atop/release/2023-09-27/Tests/resources/in\_vitro\_ODDs/transpile.plodd</message></c:error></c:errors>
+       * Why should we require transpile.plodd here? What is it used for?
+       * IIRC, it was used as the default input—Syd
+       * We find 2 definitions of $inputTestPlodd, one of which is transpile.odd
+       * We have fixed this and PLODD building is now working.
+   * During the meeting we added some basic end-user documentation as well as incorporating the version file, tested, and issued a pull request to merge the branch into dev.
 
 ## Meeting 2023-09-20
 HBS, SB, DM, MH
