@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-10-04](#meeting-2023-10-04)
   * [Meeting-2023-09-27](#meeting-2023-09-27)
   * [Meeting-2023-09-20](#meeting-2023-09-20)
   * [Meeting 2023-09-13](#meeting-2023-09-13)
@@ -63,6 +64,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-10-04
+
+SB, MH
+
+   * Evaluated, tested and merged HBS's PR from August which fixed a lot of in-vivo ODD invalidities and added new examples.
+   * Tested the PR for the release-package builder, found several bugs and omissions, fixed them, tested, and merged. We're now in a position to build a release package, which MH will do some time soon.
 
 ## Meeting 2023-09-27
 
