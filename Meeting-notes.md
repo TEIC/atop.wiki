@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-10-11](#meeting-2023-10-11)
   * [Meeting-2023-10-04](#meeting-2023-10-04)
   * [Meeting-2023-09-27](#meeting-2023-09-27)
   * [Meeting-2023-09-20](#meeting-2023-09-20)
@@ -64,6 +65,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-10-11
+
+HBS, SB, MH
+
+   * We created an alpha release of the PLODD transpiler, and posted announcements in Slack and TEI-L.
 
 ## Meeting 2023-10-04
 
