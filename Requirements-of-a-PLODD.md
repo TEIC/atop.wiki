@@ -1,4 +1,4 @@
-A base ODD is an ODD that readily transpiles to a RelaxNG schema without resolving external specifications. A Schematron schema checks if an ODD satisfies these requirements before it is fed to the transpiler.
+A PLODD (pruned and localized ODD) is an ODD that readily transpiles to a RelaxNG schema without resolving external specifications. A Schematron schema checks if an ODD satisfies these requirements before it is fed to the transpiler.
 
 ## References
 
