@@ -69,6 +69,8 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 ## Meeting 2023-10-25
 
+MH, SB, HBS
+
    * MH suggests renaming of PLODD tests to transpile tests, because that's what they are; PLODD tests will be testing the prior step that we're writing next. All agree. **Action on MH to do that.**
    * Things we need to do in the pruning stage (i.e., the stage that converts last derived ODD, i.e. the terminal derived ODD, to a PLODD):
        * Localization, which means: given a single input language parameter, we 
