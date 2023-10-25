@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-10-25](#meeting-2023-10-25)
   * [Meeting-2023-10-11](#meeting-2023-10-11)
   * [Meeting-2023-10-04](#meeting-2023-10-04)
   * [Meeting-2023-09-27](#meeting-2023-09-27)
@@ -65,6 +66,23 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-10-25
+
+   * MH suggests renaming of PLODD tests to transpile tests, because that's what they are; PLODD tests will be testing the prior step that we're writing next. All agree. **Action on MH to do that.**
+   * Things we need to do in the pruning stage (i.e., the stage that converts last derived ODD, i.e. the terminal derived ODD, to a PLODD):
+       * Localization, which means: given a single input language parameter, we 
+           1. select the item with that language specified if there is one; or
+           1. select the English version if there is no target language version; or
+           1. select the version with no specified language if neither of those exist.
+       * `<specGrpRef>`s get resolved
+       * `<moduleRef>`s get resolved
+       * `<attRef>`s get resolved (see below for some stats; also TEI ticket [#2282](https://github.com/TEIC/TEI/issues/2282)). [Because the transpile step does not deal with `<attRefs>`.] This presumably means some potential duplication.
+       * Prose gets nuked
+
+By next week, come up with a decent term for the last derived ODD in the chain, being the one that gets pruned.
+
+N.B.: 447 `<attRef>`s in `in_vivo`, all of which have both `@name` and `@clas`s (they occur only in ~10 files)
 
 ## Meeting 2023-10-11
 
