@@ -82,7 +82,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 By next week, come up with a decent term for the last derived ODD in the chain, being the one that gets pruned.
 
-N.B.: 447 `<attRef>`s in `in_vivo`, all of which have both `@name` and `@clas`s (they occur only in ~10 files)
+N.B.: 447 `<attRef>`s in `in_vivo`, all of which have both `@name` and `@class` (they occur only in ~10 files)
 
 ## Meeting 2023-10-11
 
