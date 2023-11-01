@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-11-01](#meeting-2023-11-01)
   * [Meeting-2023-10-25](#meeting-2023-10-25)
   * [Meeting-2023-10-11](#meeting-2023-10-11)
   * [Meeting-2023-10-04](#meeting-2023-10-04)
@@ -66,6 +67,21 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-11-01
+
+SB, DM, HBS, MH
+
+   * Welcome back David!
+   * Consistent message routine: we should use `@use-when` on `<xsl:message>` and have a global message level that is passed as a parameter. That parameter can be compared to a set of constants defining specific message levels. Questions:
+       * How many levels? What should they be named?
+       * What's the name of the parameter?
+   * Syd’s tweaks to transpile.xslt. Action on SB to create PR for his transpile.xslt tweaks.
+   * Name for penultimate ODD (aka terminal derived ODD). Our terminology page says "The last derived ODD in the chain is then pruned (unnecessary components removed, some or all references resolved) and localized (based on selected language) to create a PLODD. We call this stage pruning." But it doesn't name this specific derived ODD.
+   * Returning to what we do at the assembly and pruning stages: we believe that we only need to care about `<specGrpRef>`s which are inside the `<schemaSpec>`.
+   * SB believes that instead of starting from p5subset, a user could, of course, start from the entire P5 source. 
+   * `<elementRef>`, `<macroRef>`, `<classRef>`, `<dataRef>` (and of course `<moduleRef>`) as child of `<schemaSpec>` get resolved at assemble time; as a descendant of `<elementSpec`> would be resolved by the transpile step (we think — `<attRef>` probably resolved in derivation step; need to sort out, e.g., what happens with an <attRef> to a deleted `<attDef>` or at `<attDef mode='delete'>` referring to an attribute included via `<attRef>`).
+
 
 ## Meeting 2023-10-25
 
