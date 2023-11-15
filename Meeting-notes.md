@@ -78,7 +78,7 @@ MH and HBS
        * We started by examining the simplest part of prune\_compiled\_to\_PLODD.xslt (`<xsl:template match="desc|gloss|valDesc" as="element()?">`), and we think there may be a requirement for more sophisticated logic:
            * If there is an element with the target `@xml:lang`, then it should be used. If there is such an element, all others should be ignored.
            * If there is no element with `@xml:lang` matching the target, then we should presumably choose between using the "en" sibling or using a sibling which lacks an `@xml:lang`; which is preferred? We settled onshould be the latter, because that version must have been created by a customizer in the chain (it can't have come from p5subset). 
-           * If there is no element with `@xml:lang` matching the target, and no element without @xml:lang, then we should choose the "en" version.
+           * If there is no element with `@xml:lang` matching the target, and no element without `@xml:lang`, then we should choose the "en" version.
            * If there is no element with the target language, or "en", or nothing, we should choose the first sibling.
        * We implemented the above by rewriting the template in the xslt file, and created a new XSpec test file for this transformation, with tests for the logic above. See commit: [https://github.com/TEIC/atop/commit/de51ad8da1c3bfde06f24dd448afc3a0bd13fb81](https://github.com/TEIC/atop/commit/de51ad8da1c3bfde06f24dd448afc3a0bd13fb81)
 
