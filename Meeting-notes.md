@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-11-15](#meeting-2023-11-15)
   * [Meeting-2023-11-01](#meeting-2023-11-01)
   * [Meeting-2023-10-25](#meeting-2023-10-25)
   * [Meeting-2023-10-11](#meeting-2023-10-11)
@@ -67,6 +68,20 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-11-15
+
+MH and HBS
+
+   * Any finalizations to derived ODD definition? We think "last derived ODD" is fine, since any derived ODD can become an input for a further derivation.
+   * For pruning stage that converts the last derived ODD to a PLODD, do we want to start with prune\_compiled\_to\_PLODD.xslt (after all, it already does a lot of the stuff we need) or start from fresh (after all, we probably could do better than something Syd threw together in a few minutes)?
+       * We started by examining the simplest part of prune\_compiled\_to\_PLODD.xslt (`<xsl:template match="desc|gloss|valDesc" as="element()?">`), and we think there may be a requirement for more sophisticated logic:
+           * If there is an element with the target `@xml:lang`, then it should be used. If there is such an element, all others should be ignored.
+           * If there is no element with `@xml:lang` matching the target, then we should presumably choose between using the "en" sibling or using a sibling which lacks an `@xml:lang`; which is preferred? We settled onshould be the latter, because that version must have been created by a customizer in the chain (it can't have come from p5subset). 
+           * If there is no element with `@xml:lang` matching the target, and no element without @xml:lang, then we should choose the "en" version.
+           * If there is no element with the target language, or "en", or nothing, we should choose the first sibling.
+       * We implemented the above by rewriting the template in the xslt file, and created a new XSpec test file for this transformation, with tests for the logic above. See commit: [https://github.com/TEIC/atop/commit/de51ad8da1c3bfde06f24dd448afc3a0bd13fb81](https://github.com/TEIC/atop/commit/de51ad8da1c3bfde06f24dd448afc3a0bd13fb81)
+
 
 ## Meeting 2023-11-01
 
