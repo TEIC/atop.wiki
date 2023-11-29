@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-11-29](#meeting-2023-11-29)
   * [Meeting-2023-11-15](#meeting-2023-11-15)
   * [Meeting-2023-11-01](#meeting-2023-11-01)
   * [Meeting-2023-10-25](#meeting-2023-10-25)
@@ -68,6 +69,19 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-11-29
+
+MH and SB
+   * Any success stories from our release? (How many have been downloaded?)
+       * There have been 2. Sigh. MH found out using:
+       * https://tooomm.github.io/github-release-stats/?username=TEIC&repository=atop 
+   * Ticket for requiring `<sch:rule>` with @context. Raised: #2510 (https://github.com/TEIC/TEI/issues/2510).
+   * New prune_and_localize.xslt routine for ultimate derived ODD → PLODD
+       * XSpec test updated to match
+       * old routine has new warning at top
+   * Looked at work done by MH and HBS two weeks ago.
+   * Worked on the first of two outstanding PRs, relating to copying of namespaces, merged it, and did some follow-up.
 
 ## Meeting 2023-11-15
 
