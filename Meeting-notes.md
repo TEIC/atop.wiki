@@ -72,16 +72,19 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 ## Meeting 2023-11-29
 
-MH and SB
-   * Any success stories from our release? (How many have been downloaded?)
-       * There have been 2. Sigh. MH found out using:
-       * https://tooomm.github.io/github-release-stats/?username=TEIC&repository=atop 
-   * Ticket for requiring `<sch:rule>` with @context. Raised: #2510 (https://github.com/TEIC/TEI/issues/2510).
-   * New prune_and_localize.xslt routine for ultimate derived ODD → PLODD
-       * XSpec test updated to match
-       * old routine has new warning at top
-   * Looked at work done by MH and HBS two weeks ago.
-   * Worked on the first of two outstanding PRs, relating to copying of namespaces, merged it, and did some follow-up.
+SB and MH
+
+* There was no meeting 11-22 as 3 of 4 of us could not make it.
+* Q: Any success stories from our release? (How many have been downloaded?)
+  * MH found how to check: https://tooomm.github.io/github-release-stats/?username=TEIC&repository=atop
+  * There have only been 2 downloads of it so far.
+* SB believes that the consensus in Paderborn was that there should be an issue raised for requiring that a Schematron `<constraintSpec>` that has an `<sch:assert>` or a `<sch:report>` should be required to have a context specified (i.e., have a `<sch:rule>` with `@context`). MH created a new ticket [#2510](https://github.com/TEIC/TEI/issues/2510).
+* We discussed some of the ramifications of the new prune_and_localize.xslt routine for ultimate derived ODD → PLODD conversion.
+  * It is now the focus of dev work for that stage of the build.
+  * We updated XSpec test updated to match.
+  * Old routine (XSLT/prune_compiled_to_PLODD.xslt) now has a new health warning at top.
+* We have 2 PRs and 6 issues to be looking at.
+  * We worked on the first of those, relating to copying of namespaces; MH merged it, and did some follow-up.
 
 ## Meeting 2023-11-15
 
