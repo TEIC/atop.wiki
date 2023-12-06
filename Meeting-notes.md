@@ -73,7 +73,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 ## Meeting 2023-12-06
 * Meetings:
-  * URL to use? Agreed to https://meet.google.com/iqz-pson-mta
+  * URL to use? Agreed to one ending in mta
   * Wed 13 Dec (SB probably a little late), — will try to meet
   * Wed 20 Dec (SB probably very late, assuming we want to meet),  — will try to meet &
   * Wed 27 Dec (yes, we are meeting)
