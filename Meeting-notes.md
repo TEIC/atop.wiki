@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-12-06](#meeting-2023-12-06)
   * [Meeting-2023-11-29](#meeting-2023-11-29)
   * [Meeting-2023-11-15](#meeting-2023-11-15)
   * [Meeting-2023-11-01](#meeting-2023-11-01)
@@ -69,6 +70,19 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-12-06
+* Meetings:
+  * URL to use? Agreed to https://meet.google.com/iqz-pson-mta
+  * Wed 13 Dec (SB probably a little late), — will try to meet
+  * Wed 20 Dec (SB probably very late, assuming we want to meet),  — will try to meet &
+  * Wed 27 Dec (yes, we are meeting)
+  * Wed 03 Jan 24 (yes, we are meeting)
+  * Wed 10 Jan 24 (50/50 for SB; others will be available)
+  * Wed 17 Jan 24 (SB will be in Stowe, VT; has not yet decided what he will be doing.)
+* Issues  https://github.com/TEIC/atop/issues/6 &  https://github.com/TEIC/atop/issues/7 — are these settled?
+  * Looked at #6 and determined that it is OK and can be closed; then looked at the peripherally-related issue of whether we should/can support multiple `<altIdent>` elements. We determined that the use-case is identical to that for multilingual `<gloss>`es etc., and so we simply added it to the prune/localize template for those elements. In other words, an incoming customization can have multiple `<altIdents>`, but a PLODD can have only one, and that one will be selected based on the localization rules.
+* Issue  https://github.com/TEIC/atop/issues/8 and thus  TEI https://github.com/TEIC/TEI/issues/2282. We looked at this and determined that using `<attRef>` to point to a collection of one or more attributes defined in RNG is not really a good idea; instead, there should be another way to do this (`<rngRef>`?). Unless and until that happens, ATOP need not concern itself with `<attRef>`s that don't point to ODD-defined entities, and ATOP will require both `@name` and `@class`, and we suggest (see https://github.com/TEIC/TEI/issues/2282) that TEI make the same requirement. 
 
 ## Meeting 2023-11-29
 
