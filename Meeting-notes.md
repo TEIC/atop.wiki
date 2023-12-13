@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-12-13](#meeting-2023-12-13)
   * [Meeting-2023-12-06](#meeting-2023-12-06)
   * [Meeting-2023-11-29](#meeting-2023-11-29)
   * [Meeting-2023-11-15](#meeting-2023-11-15)
@@ -71,7 +72,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+
+## Meeting 2023-12-13
+HBS, SB, MDH
+  * Worked on Issue  #13 (https://github.com/TEIC/atop/issues/13), and eliminated a couple of problems that may form part of it, but did not manage to solve the actual problem.
+
 ## Meeting 2023-12-06
+HBS, SB, MDH
 * Meetings:
   * URL to use? Agreed to one ending in mta
   * Wed 13 Dec (SB probably a little late), — will try to meet
