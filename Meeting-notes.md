@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-12-20](#meeting-2023-12-20)  
   * [Meeting-2023-12-13](#meeting-2023-12-13)
   * [Meeting-2023-12-06](#meeting-2023-12-06)
   * [Meeting-2023-11-29](#meeting-2023-11-29)
@@ -72,6 +73,16 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2023-12-20
+
+HBS, SB, MDH
+
+   * Worked on Issue [#13](https://github.com/TEIC/atop/issues/13), and ended up deferring it.
+   * Issue [#21](https://github.com/TEIC/atop/issues/21): closed
+   * Issue [#16](https://github.com/TEIC/atop/issues/16): 
+       * To be modified so that it includes the localization restrictions because at this point it doesn’t correspond to any stage in our pipeline
+       * New question posed about [`<dataRef>`](https://github.com/TEIC/atop/issues/16#issuecomment-1864810685)
+   * PR [#19](https://github.com/TEIC/atop/pull/19): approved and merged.
 
 ## Meeting 2023-12-13
 HBS, SB, MDH
