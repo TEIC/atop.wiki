@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2023-12-27](#meeting-2023-12-27)  
   * [Meeting-2023-12-20](#meeting-2023-12-20)  
   * [Meeting-2023-12-13](#meeting-2023-12-13)
   * [Meeting-2023-12-06](#meeting-2023-12-06)
@@ -72,6 +73,16 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2023-12-27
+
+HBS, SB, MDH
+
+   * Issue [#2282](https://github.com/TEIC/TEI/issues/2282)
+       * Action on SB and HBS to bring it to Council’s attention
+       * Action on MH to send the approved email to the TEI mailing list to have an idea of how many ODD writers are using `@name` to point to RELAXNG attributes. 
+       * Sum-up of the discussion in [this comment](https://github.com/TEIC/TEI/issues/2282#issuecomment-1870484267)
+       * Action on SB to create a test ODD and a new ticket concerning attributes with the same name that belong to different classes (e.g. `@unit`): what happens when a element is associated to these different classes? See issue [number](link).
 
 ## Meeting 2023-12-20
 
