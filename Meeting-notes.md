@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2024-12-17](#meeting-2024-01-17)
   * [Meeting-2023-12-27](#meeting-2023-12-27)  
   * [Meeting-2023-12-20](#meeting-2023-12-20)  
   * [Meeting-2023-12-13](#meeting-2023-12-13)
@@ -73,6 +74,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-01-17
+HBS, MDH
+   * No official meeting. 
+   * MDH and HBS review SB’s first draft letter to Council discussing DM’s resignation.
+   * MDH and HBS go over the summary that MDH did of the reviewers’ feedback to the Newcastle conference proceedings submission. 
+
 
 ## Meeting 2023-12-27
 
