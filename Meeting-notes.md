@@ -78,8 +78,8 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 ## Meeting 2024-01-17
 HBS, MDH
    * No official meeting. 
-   * MDH and HBS review SB’s first draft letter to Council discussing DM’s resignation.
-   * MDH and HBS go over the summary that MDH did of the reviewers’ feedback to the Newcastle conference proceedings submission. 
+   * We reviewed SB’s first draft letter to Council discussing DM’s resignation.
+   * We went over the summary that MDH did of the reviewers’ feedback to the Newcastle conference proceedings submission. 
 
 
 ## Meeting 2023-12-27
