@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2023-9tvr?lang=en), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2024-12-31](#meeting-2024-01-31)
   * [Meeting-2024-12-24](#meeting-2024-01-24)
   * [Meeting-2024-12-17](#meeting-2024-01-17)
   * [Meeting-2023-12-27](#meeting-2023-12-27)  
@@ -76,9 +77,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2024-01-31
+ * More work on jTEI paper submission for the Newcastle conference (with some snippets from the Paderborn conference as well, now, per reviewer suggestion). 
+
 ## Meeting 2024-01-24
 HBS, SB
-   * We worked on the Newcastle conference proceedings submission. We went over MH changes and we self-assigned certain elements of the reviewers feedback to work on during the week: https://github.com/TEIC/atop/blob/TEI_2022_paper_revisions/Documentation/papers/TEI_2022_Newcastle/TEI_2022_problems.txt
+   * We worked on the Newcastle conference paper submission. We went over MH changes and we self-assigned certain elements of the reviewers feedback to work on during the week: https://github.com/TEIC/atop/blob/TEI_2022_paper_revisions/Documentation/papers/TEI_2022_Newcastle/TEI_2022_problems.txt
 
 
 ## Meeting 2024-01-17
