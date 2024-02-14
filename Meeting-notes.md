@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2024-02-14](#meeting-2024-02-14)
   * [Meeting-2024-02-07](#meeting-2024-02-07)
   * [Meeting-2024-01-31](#meeting-2024-01-31)
   * [Meeting-2024-01-24](#meeting-2024-01-24)
@@ -77,6 +78,10 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-02-14
+HBS, SB, MH
+   * Completed our revisions to the paper, did a final read-through and proof, and submitted the results, along with an explanation of our changes.
 
 ## Meeting 2024-02-07
 HBS, SB, MH
