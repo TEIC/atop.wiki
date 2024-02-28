@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2024-02-28](#meeting-2024-02-28)
   * [Meeting-2024-02-14](#meeting-2024-02-14)
   * [Meeting-2024-02-07](#meeting-2024-02-07)
   * [Meeting-2024-01-31](#meeting-2024-01-31)
@@ -78,6 +79,34 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-02-28
+
+HBS, SB, MH
+
+We discussed in detail a specific approach to the derivation process, and it would be to specify:
+
+   1. The order in which operations should take place (delete, add, modify, for example)
+   1. The order within one operation in which tagdocs components should be processed (valItems, then valLists, then etc.)
+   1. A replace operation could be pre-expanded into a delete and an add.
+
+We think that if it is possible to settle on a precise sequence for these operations, then any paradoxes in the schema specification will be either caught (you can't modify something which is already deleted) or will disappear.
+
+If the Guidelines could incorporate such sequencing as part of the specification, we may then have something that is implementable (we hope). What we can never do is try to guess the user's intention when they do something irrational in a schemaSpec. If it is an error to try to modify an item that doesn't exist, then clearly it matters whether deletions happen before modifications.
+
+Such a defined sequence would also make it possible for us to implement the mode="clone" proposal; if cloning was the first stage, before deletion, it would be trivial to implement and its behaviour would be unambiguous.
+
+1. Factoring: change mode=replace to a "delete" and an "add"
+2. Clone
+3. Delete (including delections factored from replace operations).
+4. Override (atts from classes etc.)
+5. Modify
+6. Add
+
+
+
+Is it an error to try to delete something which doesn't exist? We should probably warn but not fail the process. If the processing of deletions handles classSpecs first, then a subsequent attempt to delete an attribute inherited from an attribute class would generate a warning, but it isn't catastrophic because you already got what you wanted.
+
 
 ## Meeting 2024-02-14
 HBS, SB, MH
