@@ -15,6 +15,6 @@ The use of ```@require```, ```@except```, and ```@defaultExceptions``` allows fo
 
 The ```<anyElement>``` translates to a pattern containing an ```<rng:element>``` with a name class. The name class is constructed as follows:
 
-If the ```<anyElement>``` has a ```@require```, then the name class consists of an ```<rng:nsName>``` for each required namespace URI with an ```<rng:exclude>``` for each not permitted element from this namespace. If the ```@require``` contains more then one namespace URI, the ```<rng:nsName>``` elements are combined within an ```<rng:choice>```.
+If the ```<anyElement>``` has a ```@require```, then the name class consists of an ```<rng:nsName>``` for each required namespace URI with an ```<rng:exclude>``` for each not permitted element from this namespace. If the ```@require``` contains more than one namespace URI, the ```<rng:nsName>``` elements are combined within an ```<rng:choice>```.
 
 Otherwise the name class is an ```<rng:anyElement>``` with an ```<rng:exclude>``` that contains an ```<rng:name>``` for every excluded element and an ```<rng:nsName>``` for every excluded namespace.
