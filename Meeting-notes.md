@@ -87,18 +87,18 @@ HBS, SB, MH
 
 Suggestions buzzing around SB’s head:
 
-   * Replacing <thingSpec ident=duck mode=replace><quack/></> with <thingSpec  mode=delete/><thingSpec ident=duck mode=add><quack/></> could occur in the assemble  stage.
-   * Should modes be named like variables (e.g., either atop:mDeleteStuff or just mDeleteStuff) or like functions (e.g. atop:delete-stuff or just delete-stuff)? MDH likes the former.
+   * Replacing `<thingSpec ident=duck mode=replace><quack/></>` with `<thingSpec  mode=delete/><thingSpec ident=duck mode=add><quack/></>` could occur in the assemble  stage.
+   * Should modes be named like variables (e.g., either `atop:mDeleteStuff` or just `mDeleteStuff`) or like functions (e.g. `atop:delete-stuff` or just `delete-stuff`)? MDH likes the former.
        * For now go with "atop:mDeleteStuff" style names. (If we change our minds it is one global change.)
-   * On <schemaSpec> in derived output:
+   * On `<schemaSpec>` in derived output:
        * The output of a derivation step is (by definition) a complete set of specifications — the customization ODD has been combined with the base ODD, and all the needed specifications should be present.
-       * Unlike P5, the derived ODD is expected to be a complete language (and thus would have a <schemaSpec>, I guess)
-       * Like P5, the derived ODD may be the base ODD for some other customization ODD (and thus you might think it would not have a <schemaSpec>).
-       * I think it is better if the derived ODD has a <schemaSpec>. After all, we need a place to put @start, @docLang, @targetLang, @prefix, etc., right? ABSOLUTELY (MDH)!
-       * That means the derivation step needs to be able to handle a base ODD that either does not have a <schemaSpec> (e.g., p5subset) or does have a <schemaSpec> (e.g., the derived ODD output of a previous customization). I wondering a bit how different these will be, but for the moment am too tired.
+       * Unlike P5, the derived ODD is expected to be a complete language (and thus would have a `<schemaSpec>`, I guess)
+       * Like P5, the derived ODD may be the base ODD for some other customization ODD (and thus you might think it would not have a `<schemaSpec>`).
+       * I think it is better if the derived ODD has a` <schemaSpec>`. After all, we need a place to put @start, @docLang, @targetLang, @prefix, etc., right? ABSOLUTELY (MDH)!
+       * That means the derivation step needs to be able to handle a base ODD that either does not have a `<schemaSpec>` (e.g., p5subset) or does have a `<schemaSpec>` (e.g., the derived ODD output of a previous customization). I wondering a bit how different these will be, but for the moment am too tired.
    * On getting base ODD:
        * We need a function **atop:get-base-odd-uri( $context as node() ) as xs:anyURI** which returns the URI of the base ODD to be used. It needs to examine at least $context/@source and $context/ancestor::schemaSpec/@source.
-       * We need a template **atop:getBaseOdd** which takes the parameter $atop:pBaseOddUri (which is typically set to atop:get-base-odd-uri(.)) and returns a single XML element (typically a <TEI>) which contains the ODD declaration elements (like <elementSpec>) of the base ODD. (Very often the <TEI> returned will be that of p5subset.) 
+       * We need a template **atop:getBaseOdd** which takes the parameter $atop:pBaseOddUri (which is typically set to atop:get-base-odd-uri(.)) and returns a single XML element (typically a <TEI>) which contains the ODD declaration elements (like `<elementSpec>`) of the base ODD. (Very often the `<TEI>` returned will be that of p5subset.) 
        * Should we maybe bend our own rules and just allow a function **atop:base-odd()** to return the needed element? That element is going to mostly be used in XPaths. (E.g., atop:base-odd(.)//elementSpec[ @ident eq $atop:vTheOneIWant ].)
        * MDH \& SB (after the fact, HBS had already left) decided we should follow our rules. So a function gets the URL, that gets handed to a template tests that that thing exists and gets it, and the result of that template is an XML tree snippet that is assigned to a variable that is subsequently used in XPaths.
 
