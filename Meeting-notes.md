@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2024-03-13](#meeting-2024-03-13)
   * [Meeting-2024-03-06](#meeting-2024-03-06)
   * [Meeting-2024-02-28](#meeting-2024-02-28)
   * [Meeting-2024-02-14](#meeting-2024-02-14)
@@ -80,6 +81,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-03-13
+
+HBS, SB, MH
+
+   * We went over the tickets labeled “atop” to see if any need to be discussed in next TEIC Virtual F2F meeting.
+       * Added [https://github.com/TEIC/TEI/issues/2282](https://github.com/TEIC/TEI/issues/2282) to the agenda
+       * Changes issue [https://github.com/TEIC/TEI/issues/2371](https://github.com/TEIC/TEI/issues/2371) to status “Go”
+       * Completed discussion in: [https://github.com/TEIC/TEI/issues/2369](https://github.com/TEIC/TEI/issues/2369) and added to the agenda
+   * Derived from discussing the tickets, we created issue [https://github.com/TEIC/TEI/issues/2533](https://github.com/TEIC/TEI/issues/2533)
+   * Sequence of operations. 
+       * Discussion about when “delete” should come. Possible issues with a “delete within a “change”. Needs further discussion.
 
 ## Meeting 2024-03-06
 
