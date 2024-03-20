@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-03-20](#meeting-2024-03-20)
   * [Meeting-2024-03-13](#meeting-2024-03-13)
   * [Meeting-2024-03-06](#meeting-2024-03-06)
   * [Meeting-2024-02-28](#meeting-2024-02-28)
@@ -81,6 +82,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-03-20
+SB, MH
+
+   * We discussed the fact that the Council FtF did not get around to any ATOP tickets.
+   * We discussed one approach to derivation which would start by building a map of all tagdocs elements with `@mode`, with the keys being the combination of `@ident`, `<altIdent>`, namespace, and ancestry of things that have `@mode`. This actually raises one interesting question: if you have an `<attDef>` with `@mode="change"` in an `<elementSpec>`, but the att itself is in a `<classSpec>`, how do you uniquely identify it in such a way that the map can give you the source tag that you need to actually process?
 
 ## Meeting 2024-03-13
 
