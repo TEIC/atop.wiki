@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-03-27](#meeting-2024-03-27)
   * [Meeting 2024-03-20](#meeting-2024-03-20)
   * [Meeting-2024-03-13](#meeting-2024-03-13)
   * [Meeting-2024-03-06](#meeting-2024-03-06)
@@ -83,6 +84,25 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2024-03-27
+SB, MH, HBS
+
+Main discussion centered on on whether to use XML construct(s) or XSLT map(s) to represent intemediate stages of derivation processing. While we are not 100% sure either way, all three of us are leaning towards maps. The logic is that it is easier to debug a map (i.e., either to write an XSpec to interogate it or to write out a debugging copy of it to disk in the middle of a routine). We think map generation should happen prior to any construct manipulation. (I.e., read in customization ODD and its sources, generate map(s); process map(s) in how ever many passes needed; convert map to ODD and write it out.)
+
+We reached some decisions:
+* Constructs can be deleted only once. We think that, as far as easily possible, the TEI schema should warn against two (or more) deletions of the same construct (identified by QName) in the same file. (We think this because of the observation that the vast majority of the time this occurs it is probably a copy-and-paste error.) If the ATOP processor comes across an instruction to delete something that does not exist (either because it never existed or because it has already been deleted), a warning should be issued, but processing should continue.
+* We notice that there are no `<attRefs>` in our PLODD test suite, so we must go back and add those.
+* To prevent infinite loop type problems, we need to be sure on reading a customization ODD that following the chain of @source attrs (on any tagdoc elements) leads to an ODD that does not have an @source after, say, 10 (or 40,000) steps.
+* We need to test — both what (if anything) does current chapter say about, and what happens with current stylesheets — if you have an `<elementRef>` to an element which is not included via a `<moduleRef>`. There are six cases to be considered:
+  * refering from `schemaSpec/elementRef/@key` to an element whose module is not referred to at all
+  * refering from `schemaSpec/elementRef/@key` to an element whose `moduleRef/@include does not mention it
+  * refering from `schemaSpec/elementRef/@key` to an element whose `moduleRef/@except explicitly says it is not included
+  * refering from `content//elementRef/@key` to an element whose module is not referred to at all
+  * refering from `content//elementRef/@key` to an element whose `moduleRef/@include does not mention it
+  * refering from `content//elementRef/@key` to an element whose `moduleRef/@except explicitly says it is not included
+* We note that `<elementRef>` can occur as a child of `<schemaSpec>`, `<specGrp>`, or a descendant of `<content>`, that last of which has a completely different meaning from the other two. Thus we should raise a ticket to say: TEI should add a constraint (probably in Schematron) that specifies that `content//elementRef` can not have `@source`, and `(schemaSpec|specGrp)/elementRef` can not have either `@minOccurs` or `@maxOccurs`.
+* We also reminded ourselves of the importance of [TEI issue 2306](https://github.com/TEIC/TEI/issues/2306).
+ 
 ## Meeting 2024-03-20
 SB, MH
 
