@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-04-10](#meeting-2024-04-10)
   * [Meeting 2024-03-27](#meeting-2024-03-27)
   * [Meeting 2024-03-20](#meeting-2024-03-20)
   * [Meeting-2024-03-13](#meeting-2024-03-13)
@@ -83,6 +84,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-04-10
+SB, MH, HBS
+
+- We created issue [#25](https://github.com/TEIC/atop/issues/25): we concluded that `attRef` should survive to the PLODD stage, and thus should be handled within transpiling.
+- We added an `<attRef>` scenario to the test suite, commented out for the moment until the transpiling process handles it.
+- Validation of generated schemas was also added to the test suite.
+
 
 ## Meeting 2024-03-27
 SB, MH, HBS
