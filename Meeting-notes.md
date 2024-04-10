@@ -90,7 +90,7 @@ SB, MH, HBS
 
 - We created issue [#25](https://github.com/TEIC/atop/issues/25): we concluded that `attRef` should survive to the PLODD stage, and thus should be handled within transpiling.
 - We added an `<attRef>` scenario to the test suite, commented out for the moment until the transpiling process handles it.
-- Validation of generated schemas was also added to the test suite.
+- We created issue [#26](https://github.com/TEIC/atop/issues/26): the alidation of generated schemas needs to be added to the test suite.
 
 
 ## Meeting 2024-03-27
