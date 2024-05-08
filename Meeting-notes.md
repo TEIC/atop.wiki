@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-05-08](#meeting-2024-05-08)
   * [Meeting 2024-04-10](#meeting-2024-04-10)
   * [Meeting 2024-03-27](#meeting-2024-03-27)
   * [Meeting 2024-03-20](#meeting-2024-03-20)
@@ -84,6 +85,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-05-08
+
+SB, HBS, MH
+
+After a month spent working on the jTEI paper, we're back to ATOP development work.
+
+   * Reviewed all ATOP tickets (#8 --closed, #13, #16, #25, #26).
+   * Did a preliminary implementation of handling for `<attRef>` in the transpile stage; still awaiting full tests before we can issue a PR.
+   * MH agreed to take #26.
+   * HBS will merge the pre-transpile.sch rules into the PLODD ODD file.
+   * We raised a new ticket, #27, concerning what looks to us like weird behaviour in handling moduleRef.
 
 ## Meeting 2024-04-10
 SB, MH, HBS
