@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-05-15](#meeting-2024-05-15)
   * [Meeting 2024-05-08](#meeting-2024-05-08)
   * [Meeting 2024-04-10](#meeting-2024-04-10)
   * [Meeting 2024-03-27](#meeting-2024-03-27)
@@ -85,6 +86,16 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-05-15
+
+SB, HBS, MH
+
+   * Added validation of generated RNG files in the transpile test suite, and closed issue #26.
+   * Made the PLODD schema specification valid against upcoming TEI ODD requirements (specifically `@context`  for Schematron rules, and a wrapping `<sequence>` element for `<content>` contents.
+   * Did a bunch of branch cleanup, including removing the main branch, which we see no use for.
+   * Down to only three open tickets now (#25, #16, #13).
+
 
 ## Meeting 2024-05-08
 
