@@ -92,7 +92,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 SB, HBS, MH
 
    * Added validation of generated RNG files in the transpile test suite, and closed issue #26.
-   * Made the PLODD schema specification valid against upcoming TEI ODD requirements (specifically `@context`  for Schematron rules, and a wrapping `<sequence>` element for `<content>` contents.
+   * Made the PLODD schema specification valid against upcoming TEI ODD requirements (specifically `@context`  for Schematron rules, and a wrapping `<sequence>` element for `<content>` contents).
    * Did a bunch of branch cleanup, including removing the main branch, which we see no use for.
    * Down to only three open tickets now (#25, #16, #13).
 
