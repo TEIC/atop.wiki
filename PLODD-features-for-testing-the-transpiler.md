@@ -22,7 +22,7 @@ Most of the content models below need to be expressed with various combinations 
 1. `<attDef>` with various different `<datatype>`s and a `<valList>` (closed, semi, and open)
 1. `<attDef>` with `<altIdent>`
 1. `<attDef>` with @ns
-1. NOTE: We think this should only happen at the derivation stage, so not relevant here: `<attDef>`s that over-ride various parts (datatype, required, value list, `<altIdent>`) of a definition inherited from a class
+1. NOTE: We think this should only happen at the derivation stage, so not relevant here: ~~`<attDef>`s that over-ride various parts (datatype, required, value list, `<altIdent>`) of a definition inherited from a class~~
 1. `<valItem>` with `<altIdent>`
 1. `<constraintSpec>`s both with and without `<sch:rule>`. (Question from MDH: are constraintSpecs unchanged from source to PLODD? — SB: Good question. At the moment, I think so (although no constraintSpec with @mode survives to a PLODD, those that survive are unchanged, I think). That said, should probably also drop those that are not scheme="schematron", and no need to keep any children other than `<constraint>`, right?)
 26. classRef w/o @expand
