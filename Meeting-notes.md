@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-05-22](#meeting-2024-05-22)
   * [Meeting 2024-05-15](#meeting-2024-05-15)
   * [Meeting 2024-05-08](#meeting-2024-05-08)
   * [Meeting 2024-04-10](#meeting-2024-04-10)
@@ -86,6 +87,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-05-22
+
+SB, HBS, MH
+   * Decided to add validation of Schematron generated during transpile against the Schematron schema, only to discover that it was not valid because it contained no patterns. See issue #29 to see how we worked around this.
+   * Raised issue #30 for adding tests of the Schematron against actual instance files to complete our testing scenario.
 
 ## Meeting 2024-05-15
 
