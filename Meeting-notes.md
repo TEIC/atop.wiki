@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-06-12](#meeting-2024-06-12)
   * [Meeting 2024-05-29](#meeting-2024-05-29)
   * [Meeting 2024-05-22](#meeting-2024-05-22)
   * [Meeting 2024-05-15](#meeting-2024-05-15)
@@ -88,6 +89,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-06-12
+
+SB, HBS, MH
+   * SB reported on recent presentations at XML Prague on XSpec, XPath, Schematron and other ODD-related things.
+   * Planning future work: What steps are in assembly, and what are in deriving? (E.g., are references to the base ODD sucked in during assembly? What about references to external RNG grammars?) These seem to be the two main components of the stage prior to pruning and transpiling. This will be our discussion next time.
 
 ## Meeting 2024-05-29
 
