@@ -2,7 +2,7 @@ We need to establish basic terminology for products and stages in the processing
 
 * The **original base ODD**, which is normally p5subset.xml.
 * A **customization ODD**, which is compiled/expanded/processed against a base ODD.
-* **Assembling** is the process by which references to external components are merged into a customization ODD.
+* **Assembling** is the process by which references to external components are merged into a customization ODD. Our current thinking is that this includes resolving `moduleRef/@uri` by including the entirety of the external schema.
 * **Derivation** is the process by which a customization ODD is compiled/expanded against a base ODD.
 * A **derivation statement** is a *Spec element in the customization with a `@mode` attribute which proposes a change to the base schema.
 * The result of that derivation process (expanded ODD, or compiled ODD, in original terminology) is a **derived ODD**.
