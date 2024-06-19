@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-06-19](#meeting-2024-06-19)
   * [Meeting 2024-06-12](#meeting-2024-06-12)
   * [Meeting 2024-05-29](#meeting-2024-05-29)
   * [Meeting 2024-05-22](#meeting-2024-05-22)
@@ -89,6 +90,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-06-19
+SB, HBS, MH
+
+   * Agreed to remove XProc, since none of us is comfortable with it. Issue [#31](https://github.com/TEIC/atop/issues/31) assigned to MH.
+
+   * Discussed the stage at which we should resolve external references; we came to the conclusion that because external references may be relative, and it may not be possible to re-orient them to a new relative path based on the output location of the base or customization ODD, we should resolve all external references at the first point when they appear.
 
 ## Meeting 2024-06-12
 
