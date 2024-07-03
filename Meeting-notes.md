@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-07-03](#meeting-2024-07-03)
   * [Meeting 2024-06-26](#meeting-2024-06-26)
   * [Meeting 2024-06-19](#meeting-2024-06-19)
   * [Meeting 2024-06-12](#meeting-2024-06-12)
@@ -91,6 +92,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-07-03
+SB, HBS, MH
+   * Worked on issue [#30](https://github.com/TEIC/atop/issues/30). See branch [issue_30_test_the_Schematron](https://github.com/TEIC/atop/tree/issue_30_test_the_Schematron)
+   * MH made progress on issue [#31](https://github.com/TEIC/atop/issues/31).
+   * Opened and closed issue [#31](https://github.com/TEIC/atop/issues/32).
 
 ## Meeting 2024-06-19
 SB, HBS
