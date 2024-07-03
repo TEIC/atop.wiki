@@ -97,7 +97,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 SB, HBS, MH
    * Worked on issue [#30](https://github.com/TEIC/atop/issues/30). See branch [issue_30_test_the_Schematron](https://github.com/TEIC/atop/tree/issue_30_test_the_Schematron)
    * MH made progress on issue [#31](https://github.com/TEIC/atop/issues/31).
-   * Opened and closed issue [#31](https://github.com/TEIC/atop/issues/32).
+   * Opened and closed issue [#32](https://github.com/TEIC/atop/issues/32).
 
 ## Meeting 2024-06-19
 SB, HBS
