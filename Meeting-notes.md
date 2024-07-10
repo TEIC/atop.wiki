@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-07-10](#meeting-2024-07-10)
   * [Meeting 2024-07-03](#meeting-2024-07-03)
   * [Meeting 2024-06-26](#meeting-2024-06-26)
   * [Meeting 2024-06-19](#meeting-2024-06-19)
@@ -92,6 +93,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-07-10
+SB, HBS, MH
+   * MH reported on the work so far completed in the issue #31 branch. One bug was discovered during the meeting. What remains is a) to fix the bug, which might simply amount to running an initial clean process to remove the products of previous test runs, and b) to add the implementations of Schematron and RELAX NG validation of (respectively) the input PLODD and the output schema.
+   * SB reported on his work so far in the issue #30 branch, and we discussed what remains to be done there, which is to implement the running of the Schematron and the post-processing and comparison of actual results.
+   * We all confirmed we're happy with the galley of the article, except for the one dangling citation and the missing images, which we will report.
 
 ## Meeting 2024-07-03
 SB, HBS, MH
