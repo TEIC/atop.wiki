@@ -3,6 +3,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
   * [Meeting 2024-07-24](#meeting-2024-07-24)
+  * [Meeting 2024-07-17](#meeting-2024-07-17)
   * [Meeting 2024-07-10](#meeting-2024-07-10)
   * [Meeting 2024-07-03](#meeting-2024-07-03)
   * [Meeting 2024-06-26](#meeting-2024-06-26)
@@ -95,7 +96,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
-## Meeting 2024-07-24
+# Meeting 2024-07-24
+SB, MH
+   * Worked out a bug in the issue #31 branch, and specced the remaining steps to make that branch complete. MH will finish that work and then do a PR.
+
+## Meeting 2024-07-17
 SB, MH
    * Brief checkin and then MH continued work on issue #31.
 
