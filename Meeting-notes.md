@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-08-21](#meeting-2024-08-21)
   * [Meeting 2024-07-24](#meeting-2024-07-24)
   * [Meeting 2024-07-17](#meeting-2024-07-17)
   * [Meeting 2024-07-10](#meeting-2024-07-10)
@@ -95,6 +96,17 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-08-21
+
+SB, HBS, MH
+
+   * MH reported on progress with issue #31 and the new issue #34, which will follow after #31 is complete.
+   * Next step we're going to address is *assembling*, so we've created a new branch called "assembling", where that work will start immediately. Relative pointers to externals will be resolved relative to the containing file. The resulting file will be written alongside the original file, with a suffix \_assembled.xml. We should have Schematron to immediately confirm that there are no remaining externals. What are the externals to be resolved? 
+       * `<moduleRef>/@url`
+       * `<classRef>/@source`, `<dataRef>/@source`, `<elementRef>/@source`, `<macroRef>/@source`, `<moduleRef>/@source`, or `<schemaSpec>/@source`
+       * We'll need to resolve local URI prefixes per `<prefixDef>`s, so we should create a function for that in the function library and add tests for it there. Action on HBS to do this in its own branch.
+       * We ran up against the problem of competing `@defaultExclusion` attributes in the source and customization ODDs, and this ticket: [https://github.com/TEIC/TEI/issues/2357](https://github.com/TEIC/TEI/issues/2357) which we should have acted on, but which is lacking a clear guide on how chaining should be handled. It's also not clear how `<schemaSpec>/@defaultExclusions` on the base ODD should be combined with a `<schemaSpec>/@defaultExclusions` defined on the customization ODD. Should a union be the result, or is the customization completely overriding the base ODD definition?
 
 # Meeting 2024-07-24
 SB, MH
