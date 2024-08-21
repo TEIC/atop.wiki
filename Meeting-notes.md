@@ -106,7 +106,7 @@ SB, HBS, MH
        * `<moduleRef>/@url`
        * `<classRef>/@source`, `<dataRef>/@source`, `<elementRef>/@source`, `<macroRef>/@source`, `<moduleRef>/@source`, or `<schemaSpec>/@source`
        * We'll need to resolve local URI prefixes per `<prefixDef>`s, so we should create a function for that in the function library and add tests for it there. Action on HBS to do this in its own branch.
-       * We ran up against the problem of competing `@defaultExclusion` attributes in the source and customization ODDs, and this ticket: [https://github.com/TEIC/TEI/issues/2357](https://github.com/TEIC/TEI/issues/2357) which we should have acted on, but which is lacking a clear guide on how chaining should be handled. It's also not clear how `<schemaSpec>/@defaultExclusions` on the base ODD should be combined with a `<schemaSpec>/@defaultExclusions` defined on the customization ODD. Should a union be the result, or is the customization completely overriding the base ODD definition?
+       * We ran up against the problem of competing `@defaultExclusion` attributes in the source and customization ODDs, and ticket [#2357](https://github.com/TEIC/TEI/issues/2357) which we should have acted on, but which is lacking a clear guide on how chaining should be handled. It's also not clear how `<schemaSpec>/@defaultExclusions` on the base ODD should be combined with a `<schemaSpec>/@defaultExclusions` defined on the customization ODD. Should a union be the result, or is the customization completely overriding the base ODD definition?
 
 # Meeting 2024-07-24
 SB, MH
