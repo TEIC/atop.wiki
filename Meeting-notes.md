@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-08-21](#meeting-2024-08-28)
   * [Meeting 2024-08-21](#meeting-2024-08-21)
   * [Meeting 2024-07-24](#meeting-2024-07-24)
   * [Meeting 2024-07-17](#meeting-2024-07-17)
@@ -96,6 +97,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-08-28
+
+SB, HBS, MH
+
+   * Worked through the PR for removing XProc, made some fixes and enhancements, and merged the PR.
+   * Started looking at the use of `@source` on `<schemaSpec>` and e.g. `<elementSpec>`, trying to figure out how best to resolve these imports. We determined that we must support the mixing of random TEI versions even where this is inadvisable; we should raise a ticket on TEI to add Schematron to enforce the assertion that `@source` on tagdocs elements should have only one URL; and we should remember that when looking up an imported specification we need to check not only the ident but also the effective `@ns` value to be sure we are importing the right item.
+   * It is possible that these imports need to be processed recursively, because an imported (say) module may itself contain imports. This raises the issue of relative URLs; when processing a nested import, we would have to know the original URL from which the ancestor import was taken, in order to resolve the local `@source` reference. SB's work on assembly doesn't yet handle namespaces or recursion, but these should be straightforward to add.
 
 ## Meeting 2024-08-21
 
