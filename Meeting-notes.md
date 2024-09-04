@@ -2,7 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
-  * [Meeting 2024-08-21](#meeting-2024-08-28)
+  * [Meeting 2024-08-28](#meeting-2024-08-28)
   * [Meeting 2024-08-21](#meeting-2024-08-21)
   * [Meeting 2024-07-24](#meeting-2024-07-24)
   * [Meeting 2024-07-17](#meeting-2024-07-17)
