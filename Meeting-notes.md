@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-09-04](#meeting-2024-09-04)
   * [Meeting 2024-08-28](#meeting-2024-08-28)
   * [Meeting 2024-08-21](#meeting-2024-08-21)
   * [Meeting 2024-07-24](#meeting-2024-07-24)
@@ -97,6 +98,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-09-04
+SB, HBS, MH
+   * Started looking at SB's work on assembling, and discovered some inconsistencies in file-naming of XSLT files, so remedied that in the dev branch and merged the changes into the assembling branch.
+   * HBS looked at the existing function for resolving Private URI Schemes (prefixDef) and will create a PR with an enhancement to that.
 
 ## Meeting 2024-08-28
 
