@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-09-11](#meeting-2024-09-11)
   * [Meeting 2024-09-04](#meeting-2024-09-04)
   * [Meeting 2024-08-28](#meeting-2024-08-28)
   * [Meeting 2024-08-21](#meeting-2024-08-21)
@@ -98,6 +99,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-09-11
+SB, HBS, MH
+SB, MH, HBS
+
+   * Merged the issue #34 PR (validation modularization).
+   * Fixed some bugs in transpile.xslt, and raised an issue for ourselves to finish documenting it and search for any more cases of missing `<a:documentation>` elements in the output.
+   * Worked on the assembly phase, and ended up raising issue #2591 on `<schemaSpec>/@source`.
 
 ## Meeting 2024-09-04
 SB, HBS, MH
