@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-09-18](#meeting-2024-09-18)
   * [Meeting 2024-09-11](#meeting-2024-09-11)
   * [Meeting 2024-09-04](#meeting-2024-09-04)
   * [Meeting 2024-08-28](#meeting-2024-08-28)
@@ -100,9 +101,21 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2024-09-18
+
+SB, HBS, MH
+
+   * Status of issue 30? Need to check the status; some work definitely done but nothing in the branch itself.
+   * We concluded that `<specGrpRef>` should be resolved at assemble time
+   * Further we note that since a `<specGrp>` may contain a `<specGrpRef>`, the assemble-time code needs to be recursive (or otherwise handle `<specGrp>` nesting)
+   * See ticket #38
+   * We have three tasks:
+       * SB — code in assemble\_odd.xslt for `<specGrpRef>`
+       * HBS — 1. Fix atop:resolve-private-uri()` so that it returns an xs:anyURI (instead of xs:string) and so that input context node is optional and testing to match (issue #38); also create an ODD for post-assemble files iff time
+       * MH — testing of assembly output (initially XSpec, in the assemble branch)
+
 ## Meeting 2024-09-11
 SB, HBS, MH
-SB, MH, HBS
 
    * Merged the issue #34 PR (validation modularization).
    * Fixed some bugs in transpile.xslt, and raised an issue for ourselves to finish documenting it and search for any more cases of missing `<a:documentation>` elements in the output.
