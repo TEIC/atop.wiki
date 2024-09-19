@@ -278,11 +278,11 @@ Suggestions buzzing around SB’s head:
        * The output of a derivation step is (by definition) a complete set of specifications — the customization ODD has been combined with the base ODD, and all the needed specifications should be present.
        * Unlike P5, the derived ODD is expected to be a complete language (and thus would have a `<schemaSpec>`, I guess)
        * Like P5, the derived ODD may be the base ODD for some other customization ODD (and thus you might think it would not have a `<schemaSpec>`).
-       * I think it is better if the derived ODD has a` <schemaSpec>`. After all, we need a place to put @start, @docLang, @targetLang, @prefix, etc., right? ABSOLUTELY (MDH)!
+       * I think it is better if the derived ODD has a `<schemaSpec>`. After all, we need a place to put @start, @docLang, @targetLang, @prefix, etc., right? ABSOLUTELY (MDH)!
        * That means the derivation step needs to be able to handle a base ODD that either does not have a `<schemaSpec>` (e.g., p5subset) or does have a `<schemaSpec>` (e.g., the derived ODD output of a previous customization). I wondering a bit how different these will be, but for the moment am too tired.
    * On getting base ODD:
        * We need a function **atop:get-base-odd-uri( $context as node() ) as xs:anyURI** which returns the URI of the base ODD to be used. It needs to examine at least $context/@source and $context/ancestor::schemaSpec/@source.
-       * We need a template **atop:getBaseOdd** which takes the parameter $atop:pBaseOddUri (which is typically set to atop:get-base-odd-uri(.)) and returns a single XML element (typically a <TEI>) which contains the ODD declaration elements (like `<elementSpec>`) of the base ODD. (Very often the `<TEI>` returned will be that of p5subset.) 
+       * We need a template **atop:getBaseOdd** which takes the parameter $atop:pBaseOddUri (which is typically set to atop:get-base-odd-uri(.)) and returns a single XML element (typically a `<TEI>`) which contains the ODD declaration elements (like `<elementSpec>`) of the base ODD. (Very often the `<TEI>` returned will be that of p5subset.) 
        * Should we maybe bend our own rules and just allow a function **atop:base-odd()** to return the needed element? That element is going to mostly be used in XPaths. (E.g., atop:base-odd(.)//elementSpec[ @ident eq $atop:vTheOneIWant ].)
        * MDH \& SB (after the fact, HBS had already left) decided we should follow our rules. So a function gets the URL, that gets handed to a template tests that that thing exists and gets it, and the result of that template is an XML tree snippet that is assigned to a variable that is subsequently used in XPaths.
 
@@ -427,7 +427,7 @@ SB, DM, HBS, MH
    * Name for penultimate ODD (aka terminal derived ODD). Our terminology page says "The last derived ODD in the chain is then pruned (unnecessary components removed, some or all references resolved) and localized (based on selected language) to create a PLODD. We call this stage pruning." But it doesn't name this specific derived ODD.
    * Returning to what we do at the assembly and pruning stages: we believe that we only need to care about `<specGrpRef>`s which are inside the `<schemaSpec>`.
    * SB believes that instead of starting from p5subset, a user could, of course, start from the entire P5 source. 
-   * `<elementRef>`, `<macroRef>`, `<classRef>`, `<dataRef>` (and of course `<moduleRef>`) as child of `<schemaSpec>` get resolved at assemble time; as a descendant of `<elementSpec`> would be resolved by the transpile step (we think — `<attRef>` probably resolved in derivation step; need to sort out, e.g., what happens with an <attRef> to a deleted `<attDef>` or at `<attDef mode='delete'>` referring to an attribute included via `<attRef>`).
+   * `<elementRef>`, `<macroRef>`, `<classRef>`, `<dataRef>` (and of course `<moduleRef>`) as child of `<schemaSpec>` get resolved at assemble time; as a descendant of `<elementSpec`> would be resolved by the transpile step (we think — `<attRef>` probably resolved in derivation step; need to sort out, e.g., what happens with an `<attRef>` to a deleted `<attDef>` or at `<attDef mode='delete'>` referring to an attribute included via `<attRef>`).
 
 
 ## Meeting 2023-10-25
@@ -470,7 +470,7 @@ HBS, SB, MH
    * ant -f buildRelease.xml creates a package and a zip of that package.
    * Releases will be versioned. Packages will then incorporate the version number as well as the date into folder name and zip file name.
    * Trying to run a transpile using the release package as currently build generates this error:
-       * <c:errors xmlns:c="[http://www.w3.org/ns/xproc-step](http://www.w3.org/ns/xproc-step)"><c:error code="err:XD0011" href="[file:///home/mholmes/tei/atop/release/2023-09-27/Util/pipeline.xpl](file:///home/mholmes/tei/atop/release/2023-09-27/Util/pipeline.xpl)" line="18" column="86" xmlns:err="[http://www.w3.org/ns/xproc-error](http://www.w3.org/ns/xproc-error)"><message>Error while loading. Resource not found: /home/mholmes/tei/atop/release/2023-09-27/Tests/resources/in\_vitro\_ODDs/transpile.plodd</message></c:error></c:errors>
+       * `<c:errors xmlns:c="[http://www.w3.org/ns/xproc-step](http://www.w3.org/ns/xproc-step)"><c:error code="err:XD0011" href="[file:///home/mholmes/tei/atop/release/2023-09-27/Util/pipeline.xpl](file:///home/mholmes/tei/atop/release/2023-09-27/Util/pipeline.xpl)" line="18" column="86" xmlns:err="[http://www.w3.org/ns/xproc-error](http://www.w3.org/ns/xproc-error)"><message>Error while loading. Resource not found: /home/mholmes/tei/atop/release/2023-09-27/Tests/resources/in\_vitro\_ODDs/transpile.plodd</message></c:error></c:errors>`
        * Why should we require transpile.plodd here? What is it used for?
        * IIRC, it was used as the default input—Syd
        * We find 2 definitions of $inputTestPlodd, one of which is transpile.odd
@@ -514,12 +514,12 @@ SB, HBS, DM, MH
 ```
    * The plan we have come up with is:
        * A moduleRef like this will be converted into an rng:div child of the schemaSpec. 
-       * The content of its <content> model will be copied into that rng:div.
+       * The content of its `<content>` model will be copied into that rng:div.
        * The content of the external schema will be copied into the rng:div. We believe that the order of this content does not matter.
        * The transpiler is expected simply to copy any such content directly to the output schema.
        * We will start by constructing a test set for this in the PLODD tests, and discover what happens, then fix any problems. 
    * Currently unresolved questions:
-       * It's not yet clear whether we should copy the entire <grammar> element from the external schema into the PLODD, or whether we should only pull in its children.
+       * It's not yet clear whether we should copy the entire `<grammar>` element from the external schema into the PLODD, or whether we should only pull in its children.
        * If the latter, we should presumably also transfer its namespace declarations to the rng:div container element in the PLODD, but what about attributes such as @datatypeLibrary?
        * Our initial test can avoid some of these complexities, but eventually of course we have to handle them; at this stage we only need to know what components we expect to find in the PLODD before transpilation.
    * We intended to discuss this week's test failure, but did not get time.
@@ -537,7 +537,7 @@ MH, SB, DM, HBS
    * Report from Balisage: the paper was not delivered in the end.
    * Review of to-do items:
        * #2454 https://github.com/TEIC/TEI/issues/2454
-       * In discussion we realize that <constraintDecl>s will need to be chained, anyway, so allowing in both <encodingDesc> and <schemaSpec> should not be (more of) a problem
+       * In discussion we realize that `<constraintDecl>`s will need to be chained, anyway, so allowing in both `<encodingDesc>` and `<schemaSpec>` should not be (more of) a problem
    * Creation of a Schematron SIG. See https://tei-c.org/activities/sig/sig-rules-and-regulations for more information. Those at the Paderborn conference will sound out other people to see who might want to be involved.
        * Write a proposal including the SIG’s mission and and contact person of the person responsible for the SIG
        * Send proposal to Technical Council’s chair (ebbondar@gmail.com)
@@ -597,11 +597,11 @@ HBS, SB, MH
 MH, SB, DM, HBS
 
    * #2306 — “tagdocs elements are available in silly contexts”: Made GREEN for HC  (with SB contributing) to implement with 6 month deprecation.
-   * #2173 — “Add warning when using <constraintSpec> inside <classSpec>”: 
+   * #2173 — “Add warning when using `<constraintSpec>` inside `<classSpec>`”: 
        * Council supports solution proposed by SB. See: https://github.com/TEIC/TEI/issues/2173#issuecomment-917810897 
        * Council may later propose/decide to make @context mandatory for all cases
 v#2369 — “Need to clarify the relationship between classSpec/@generate and classRef/@expand”: The notes do not indicate a definitive answer, but SB and HBS recall that there was an agreement to ignore @generate.
-   * #2426 — “Usage of <dataRef>+<dataSpec> and <macroRef>+<macroSpec>”: Assign to SB Status Go for implementing Schematron. (To implement exactly what, I am not entirely sure. But at least to disallow dataSpec//anyElement and dataSpec//elementRef, I’m pretty sure :-)
+   * #2426 — “Usage of `<dataRef>+<dataSpec>` and `<macroRef>+<macroSpec>`”: Assign to SB Status Go for implementing Schematron. (To implement exactly what, I am not entirely sure. But at least to disallow dataSpec//anyElement and dataSpec//elementRef, I’m pretty sure :-)
    * MH was writing XSpec test for get-schematron-test() and was using a global map, when he should have of course passed the map as a parameter. We decided that as a core principle we should keep modules discrete so that their tests do not need to depend on other resources.
    * A possible point to make at the end of the Paderborn conference panel: the process of creating ATOP should hopefully free us from the fear of extending and enhancing ODD, which we have suffered from to some degree simply because it was so difficult to contemplate adding new features to the old Stylesheets codebase.
 
@@ -818,7 +818,7 @@ HBS not available.
 ## Meeting 2023-01-11
 HBS not available.
  * We agreed that we need an ant target (or XProc pipeline) for the Tests/PLODD_test_suite/\*/\*.plodd files, i.e. a single process that will collect those files, transpile them, and test the outputs.
- * Although it is a reasonable idea to allow PLODD files to have a <revisionDesc> just so we can store changes to our own test files, we agreed not to allow them: the PLODD schema (i.e., Schemas/ploddSchemaSpecification.rnc) should continue to disallow <revisionDesc> in a PLODD, on the theory that a) they are often inaccurate, b) we  want PLODDs to be as trim as possible, and c) we have no changes we want users to know about yet, anyway. (We do want each other to know, but we have git commit msgs and Slack and email and…)
+ * Although it is a reasonable idea to allow PLODD files to have a `<revisionDesc>` just so we can store changes to our own test files, we agreed not to allow them: the PLODD schema (i.e., Schemas/ploddSchemaSpecification.rnc) should continue to disallow `<revisionDesc>` in a PLODD, on the theory that a) they are often inaccurate, b) we  want PLODDs to be as trim as possible, and c) we have no changes we want users to know about yet, anyway. (We do want each other to know, but we have git commit msgs and Slack and email and…)
  * During the meeting, we reorganized the transpile target (of build.xml) so that it expects a .plodd file as input (specified on the -DinputTestPlodd= switch) and outputs a .rng to the same folder.
  * Consider: Do we want to have the content of each of the child directories of Test/PLODD_test_suite/ have a consistent naming convention (like thing2test.plodd, validInputs/ invalidInputs/, whatever). The consensus is that the names within the folder should all be the same (i.e. we should not repeat the directory name in the filename).
 ### Action items:
@@ -856,7 +856,7 @@ HBS not available.
        * validating the generated RELAXNG; and
        * running validation/invalidation tests on instance files against the generated RELAXNG.
 
-   * **Action on SB**: add a comment to issue [#2381](https://github.com/TEIC/TEI/issues/2381) to the effect that we also would like any block of RELAXNG code including in a TEI <content> element to be wrapped in an <rng:div> element, so the single-child model can be consistent. — DONE. (This may require that our pre-PLODD processing add this element to handle legacy ODD files, which should be added to the Things to Remember page.)
+   * **Action on SB**: add a comment to issue [#2381](https://github.com/TEIC/TEI/issues/2381) to the effect that we also would like any block of RELAXNG code including in a TEI `<content>` element to be wrapped in an `<rng:div>` element, so the single-child model can be consistent. — DONE. (This may require that our pre-PLODD processing add this element to handle legacy ODD files, which should be added to the Things to Remember page.)
 
    * We will use the .plodd extension for all our PLODD files, so that a Document Type can be created in Oxygen to validate them against our schema.
 
@@ -867,7 +867,7 @@ HBS not available.
 ## Meeting 2022-12-14
 
    * Progress reports:
-       * SB: <content> now has only 1 child when generated by our PLODD-generation XSLT
+       * SB: `<content>` now has only 1 child when generated by our PLODD-generation XSLT
        * SB: raised issue [https://github.com/TEIC/TEI/issues/2381](https://github.com/TEIC/TEI/issues/2381).
        * MH reported on getting Morgana working with Saxon 10.8, and getting XSpec working (both on all platforms).
    * **Action on MH** to start digging into the XSpec work and report at the next meeting on what it does now, and how we should develop it out.
@@ -933,7 +933,7 @@ DM was absent.
        * MH — .sh and .bat drivers? No time to work on it yet. Windows VM is ready to use for testing, though.
    * Can we start on attDef melding?
    * Testing the transpile step, we found an interesting issue: An attDef with @ident="prev " (with trailing space) is valid (correctly), but generates an error because it's never normalized. We should normalize-space() this (and other similar key-like attributes which are supposed to be QNames) at an earlier stage in the processing, to avoid having to call normalize-space() all over the place in our transpilation functions and keys. **Action on MH** to figure out how/where to record decisions like this, which we can't yet act on but mustn't forget. Wiki page for "Notes on future work", organized by processing step.
-   * We found an instance in the vmachine.odd file where an attDef was duplicated inside an attList; this caused a transpile failure. The current Stylesheets are robust against this, possibly by accident, but we believe it should be made invalid by the addition of a Schematron rule to TEI which says that you can't have two attDefs with the same @ident in the same attList. **Action on MH** to raise the TEI issue for this. (Although there is a counterargument that says user may wish to modify <desc> here and <content> there.) **Action on SB: Comment on ticket.**
+   * We found an instance in the vmachine.odd file where an attDef was duplicated inside an attList; this caused a transpile failure. The current Stylesheets are robust against this, possibly by accident, but we believe it should be made invalid by the addition of a Schematron rule to TEI which says that you can't have two attDefs with the same @ident in the same attList. **Action on MH** to raise the TEI issue for this. (Although there is a counterargument that says user may wish to modify `<desc>` here and `<content>` there.) **Action on SB: Comment on ticket.**
    * **Action on SB:** Change test PLODD generation to normalize-space( @ident ), and to validate PLODD.
    * **Action on SB:** Validate RNG result of transpilation, send results to group.
    * **Action on HBS** to validate all the in-vivo ODDs, and fix any that are not valid against tei\_odds or tei\_all.
@@ -1075,7 +1075,7 @@ MH did some test documentation of the `xsl:key`s DM created, and we determined t
 
 ## Meeting 2022-08-10
 
-We would like to be generating some RELAX NG before the September conference. DM has already made a start on the <content> element. We briefly discussed the possibility of issues arising out of mixed RELAX NG and Pure ODD content, but having checked, it seems that we only have to deal with Pure ODD or RELAX NG, not both together.
+We would like to be generating some RELAX NG before the September conference. DM has already made a start on the `<content>` element. We briefly discussed the possibility of issues arising out of mixed RELAX NG and Pure ODD content, but having checked, it seems that we only have to deal with Pure ODD or RELAX NG, not both together.
 
 Discussion about modularization. DM would like to start with a single `transpile.xslt` file, and then when things are a little developed, start modularizing. Division by grouped elements seems the most practical approach: `attDef + attList + attRef` in one file, for example, or all the `*Ref` elements in one file. DM will check in his transpilation work in the next week or so, and then we can all work on expanding comments and possible modularization. The master file transpile.xslt will go in the XSLT folder directly; any modules with be split out into `modules/transpile/*_module.xslt`.
 
@@ -1097,7 +1097,7 @@ Present: SB (briefly), MH, HBS, & DM. MH volunteers to do notes→minutes conver
 
 * SB: "I think the derivedSchemaSpecification.odd is pretty much ready for usage. I am sure we will find things we want to improve as we go along, but I think it will do for a starting point, now. Others should chime in." The group have these questions for SB: 
     * Why is all the non-schema-specific stuff (biblStruct, postCode, mentioned) in the PLODD schema? Would we not be pruning all of that out at an earlier stage?
-    * In this bit: <sch:let name="elementSpecs" value="for $e in ./tei:elementSpec  return concat('{', ($e/ancestor-or-self::*/@ns)[last()], '}', $e/@ident )"/> We think the @ident is used to create the pattern name and the `<altIdent>` to create the element name, so the namespace is not relevant here; RELAX NG doesn't allow namespace distinctions between patterns. Important conclusion after much discussion: We believe that @ident should be unique for each type of *Spec, so we should not need to include the namespace in this set of values. We don't know what we think about attributes at this point; there will be many attDefs with the same @ident (presumably), so any enumeration of attDefs will have to include further contextualizing information, but namespace would not be the important thing here. DM points to TEI issue #2282, which suggests that it is only possible to refer to an attribute when it is a member of a class, so attRefs can always be resolved based on class, and we could have a Schematron rule that requires both @class and @name on any attRef (cf https://github.com/TEIC/atop/issues/8).
+    * In this bit: `<sch:let name="elementSpecs" value="for $e in ./tei:elementSpec  return concat('{', ($e/ancestor-or-self::*/@ns)[last()], '}', $e/@ident )"/>` We think the @ident is used to create the pattern name and the `<altIdent>` to create the element name, so the namespace is not relevant here; RELAX NG doesn't allow namespace distinctions between patterns. Important conclusion after much discussion: We believe that @ident should be unique for each type of *Spec, so we should not need to include the namespace in this set of values. We don't know what we think about attributes at this point; there will be many attDefs with the same @ident (presumably), so any enumeration of attDefs will have to include further contextualizing information, but namespace would not be the important thing here. DM points to TEI issue #2282, which suggests that it is only possible to refer to an attribute when it is a member of a class, so attRefs can always be resolved based on class, and we could have a Schematron rule that requires both @class and @name on any attRef (cf https://github.com/TEIC/atop/issues/8).
     * Why not delete @rend, @rendition and @style from their global classes rather than from individual elements?
     * HBS points out that all classRef elements should probably have been replaced by their imported classes by the time we get to PLODD, so classRef does not need to be in the PLODD schema. But we also note that classRef can be used in e.g. `<content>`, and the same class may be used in multiple places, so presumably classRef is required to reference the same classSpec from multiple contexts within the PLODD.
 
@@ -1118,7 +1118,7 @@ Present: SB, MH, & DM. SB volunteers to do notes→minutes conversion this week.
   * Action on SB: Update names to match correct ATOP conventions.
   * We decided that `<desc>` elements with a `@type` of "deprecationInfo" should be dropped from the PLODD.
 * On `<altIdent>`:
-  * We convinced ourselves that an `@ident` is used to create a pattern name, and an <altIdent> to create the element name in the output schema, so when we wish to create (for example) two versions of a `<p>` element for use in different contexts, we create two `<elementSpec>`s with different `@ident`s but both having `<altIdent>p</altIdent>`.
+  * We convinced ourselves that an `@ident` is used to create a pattern name, and an `<altIdent>` to create the element name in the output schema, so when we wish to create (for example) two versions of a `<p>` element for use in different contexts, we create two `<elementSpec>`s with different `@ident`s but both having `<altIdent>p</altIdent>`.
   * Any given `<*Spec>` in a PLODD may have at most one `<altIdent>`. Multiple `<altIdent>`s at earlier stages are permitted for the purposes of differentiating element names between language versions, but this should have been processed out by the time we get to the PLODD, which is dealing with only one language.
 
 
@@ -1126,7 +1126,7 @@ Present: SB, MH, & DM. SB volunteers to do notes→minutes conversion this week.
 ## Meeting 2022-07-13
 
 Still need to discuss `<moduleRef>` of a foreign schema some more. If there is a `<moduleRef url="http://www.example.edu/FML.rng"/>` in the input, what ends up in the PLODD? (FML stands for Fun Markup Language :-) Worse, what if there is a 
-
+~~~xml
     <moduleRef url="http://www.example.edu/FML.rng">
       <content>
         <rng:define name="tei_model.pLike" combine="choice">
@@ -1134,7 +1134,7 @@ Still need to discuss `<moduleRef>` of a foreign schema some more. If there is a
         </rng:define>
       </content>
     </moduleRef>
-
+~~~
 What does that even mean?
 
 
@@ -1152,7 +1152,7 @@ A parallel issue is the question of `<dataRef>`. This can point to an XSD dataty
 
 
 
-From 2022-06-29 SB was supposed to check into `<constraintSpec>` inside `<classSpec>`. A quick test says 1) yes, any <constraint> inside a `<classSpec>` should have an `<sch:rule>`, else the context is `"*"` (in the .isosch) or `"tei:"`  (i.e., an error, in the RNG); and 2) there is no constraint that says that (there is one for <macroSpec>). (Note that when you generate the .isosch file you get the message `"INFO: constraint for XXXX class does not have a context=. Resulting rule is applied to *all* elements."`.)
+From 2022-06-29 SB was supposed to check into `<constraintSpec>` inside `<classSpec>`. A quick test says 1) yes, any `<constraint>` inside a `<classSpec>` should have an `<sch:rule>`, else the context is `"*"` (in the .isosch) or `"tei:"`  (i.e., an error, in the RNG); and 2) there is no constraint that says that (there is one for `<macroSpec>`). (Note that when you generate the .isosch file you get the message `"INFO: constraint for XXXX class does not have a context=. Resulting rule is applied to *all* elements."`.)
 
 ## 2022-07-06
 
