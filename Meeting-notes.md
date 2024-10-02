@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-1-=02](#meeting-2024-10-02)
   * [Meeting 2024-09-18](#meeting-2024-09-18)
   * [Meeting 2024-09-11](#meeting-2024-09-11)
   * [Meeting 2024-09-04](#meeting-2024-09-04)
@@ -101,8 +102,15 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
-## Meeting 2024-09-18
+## Meeting 2024-10-02
+MH, SB, HBS
 
+   * Branch issue_38_uris PR: merged.
+   * Branch issue_37_document PR: orthogonal discussion of the case of a teidata.word attribute "data-notes" in the test: for an open valList, should we/can we use teidata.word with maxOccurs="1", or should we use teidata.enumerated? This deserves separate discussion, since it's a strange edge-case of ODD. We should raise a ticket for it on the TEI repo, and investigate what the current stylesheets do in various scenarios. Merged.
+   * Next meetings: 9th is out because of TEI conference, but the rest of the month should be OK.
+   * Over the next two weeks, MH will look at issue #30, HBS will create the ODD for post-assemble files, and SB will work on the assemble code.
+
+## Meeting 2024-09-18
 SB, HBS, MH
 
    * Status of issue 30? Need to check the status; some work definitely done but nothing in the branch itself.
