@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-10-16](#meeting-2024-10-16)
   * [Meeting 2024-10-02](#meeting-2024-10-02)
   * [Meeting 2024-09-18](#meeting-2024-09-18)
   * [Meeting 2024-09-11](#meeting-2024-09-11)
@@ -101,6 +102,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-10-16
+MH, SB, HBS
+
+2024-10-16
+MH, SB, HBS
+
+   * We made a decision on testing remote retrieval of resources, and how to handle the lack of a net connection: let Ant discover whether there is a net connection (e.g. can ping tei-c.org), and if not, set a property which turns off specific tests, or switches them to using local resources. Action on MH to investigate this.
+   * We looked at XSpec tests for the assemble phase.
+   * Action on SB to write template for `<specGrpRef>` in assemble_odd.xslt, because it needs to be processed slightly differently from the other `<*Ref>` elements. The retrieved `<specGrp>` itself is not copied, just its contents; and the retrieved specGrp may contain many irrelevant structures (e.g. `<lg>`), which need to be discarded, but the `<*Spec>` elements inside them need to be retained.
+   * We decided that we should always add the XInclude switch when calling Saxon from Ant, because, at least at the moment, we can not come up with any reason not to process any XInclude when first encountered. Action on MH to do this.
+   * Action on HBS to write the ODD for the assembled ODD.
 
 ## Meeting 2024-10-02
 MH, SB, HBS
