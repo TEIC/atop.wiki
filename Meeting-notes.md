@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-10-30](#meeting-2024-10-30)
   * [Meeting 2024-10-16](#meeting-2024-10-16)
   * [Meeting 2024-10-02](#meeting-2024-10-02)
   * [Meeting 2024-09-18](#meeting-2024-09-18)
@@ -102,6 +103,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-10-30
+HBS, MH, SB
+    Questions (from SB) on assembling ODD:
+
+   * We should probably have a generic “get the element(s) this attribute points at” function which dereferences relative paths and prefixDefs. MH made new ticket #41 for this.
+   * What do we do with a `<specGrp>` that does not have a `<specGrpRef>` pointing to it? — The Guidelines say: "The declarations it contains may be included in a schemaSpec or moduleSpec element only by reference (using a specGrpRef element): it may not be nested within a moduleSpec element." So we should drop it. We consider it a schema check that should warn user when a `<specGrp>` is not referred to by a `<specGrpRef>` in the same document. It is only a warning, as another document may refer to it.
+   * Should comments (and PIs) survive the transform? We decided comments should be killed -- there is no expectation that a comment will survive -- but we discussed whether to preserve PIs in case the end-user wants to act on them downstream. In the end, we didn't see a way to preserve meaningful context for them all the way to RELAXNG, and they would be thrown away anyway if the RNG were converted to RNC. So we resolved to throw away both comments and PIs, which involves no action since they're currently ignored anyway.
 
 ## Meeting 2024-10-16
 MH, SB, HBS
