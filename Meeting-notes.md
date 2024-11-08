@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-11-06](#meeting-2024-11-06)
   * [Meeting 2024-10-30](#meeting-2024-10-30)
   * [Meeting 2024-10-16](#meeting-2024-10-16)
   * [Meeting 2024-10-02](#meeting-2024-10-02)
@@ -103,6 +104,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-11-06
+MH & SB (Get well soon, HBS! :-)
+
+As we were not all present, we deliberately did not try to cover any new ground, but rather handled issue #42, issued a pair of PRs for it, tested them, merged them, and closed the issue (deleting the branch).
 
 ## Meeting 2024-10-30
 HBS, MH, SB
