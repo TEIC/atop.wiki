@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-11-13](#meeting-2024-11-13)
   * [Meeting 2024-11-06](#meeting-2024-11-06)
   * [Meeting 2024-10-30](#meeting-2024-10-30)
   * [Meeting 2024-10-16](#meeting-2024-10-16)
@@ -104,6 +105,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-11-13
+HBS, SB, MH
+   * Starting from HBS's initial work on the post-assembly ODD file, we had a discussion about what we can expect to deal with and what we should disallow. Since `<specGrp>` and `<specGrpRef>` can appear virtually anywhere and must be resolved in-place during assembly, we have to assume that we may have a large quantity of prose with tagdocs elements scattered through it, so the schema cannot be very tight in that respect. However, it can be tight in assuming that all such `<*Ref>` elements have been resolved (along with any other `<*Ref>` tagdocs elements which have `@source` and are not in content models), so the ODD can constrain those aspects. 
+   * We also discussed the issue of what to do if there is (e.g.) one `<elementSpec>` with no `@mode` or with `@mode="add"`, along with two or more `<elementSpec>`s with the same `@ident` purporting to modify the base one. There are two possible scenarios: 1) there are distinguishing `@altIdent`s, in which case we presumably create separate outputs for each `@altIdent`; or 2) there are not, in which case, since it cannot be determined which order each customization spec should be applied, there is no canonical processing approach which can be taken, so we should detect this and fail with a clear error. This can be expressed in the post-assembly schema.
+   * We should check whether our transpile stage correctly handles the first of the two scenarios above; in other words, given a base `<elementSpec>` and two customization `<elementSpec>`s with different `@altIdent`s, do we correctly generate two RELAXNG `<element>`s with distinctive patterns or not? Action on MH to create a test in the transpile test suite for this, in a branch.
 
 ## Meeting 2024-11-06
 MH & SB (Get well soon, HBS! :-)
