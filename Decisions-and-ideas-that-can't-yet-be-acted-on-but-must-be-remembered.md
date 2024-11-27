@@ -17,3 +17,6 @@ Although we don't know what constitutes a "high" value for an item occurrence co
 
 ### XPath variables within e.g. `@select` attributes do not need to follow our naming conventions
 Because they're scoped only for the attribute itself, they can/should be simple and short ("for $p in //p...).
+
+### Re TEI Stylesheets issue #624: external references from a customization
+A customization ODD may contain references to external resources which need to be retrieved. However, we don't believe that a potentially infinite sequence of nested references should be handled by ATOP (and it isn't handled by the Stylesheets either). Any external specification which is referenced in a customization ODD should already be self-contained; in other words, the author of the customization is responsible for resolving any external references in any external file pointed at by the customization before building the schema.
