@@ -2,6 +2,8 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-11-27](#meeting-2024-11-27)
+  * [Meeting 2024-11-20](#meeting-2024-11-20)
   * [Meeting 2024-11-13](#meeting-2024-11-13)
   * [Meeting 2024-11-06](#meeting-2024-11-06)
   * [Meeting 2024-10-30](#meeting-2024-10-30)
@@ -105,6 +107,20 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-11-27
+
+HBS, SB, MH
+
+   * [https://github.com/TEIC/Stylesheets/issues/624](https://github.com/TEIC/Stylesheets/issues/624): We don't believe this potentially infinite sequence of nested references should be handled by ATOP (and it isn't handled by the Stylesheets either). Any external specification which is referenced in a customization ODD should already be self-contained; in other words, the author of the customization is responsible for resolving any external references before building the schema. We must document this somewhere (where?). We analysed our in vivo odd collection and could not find any instances of `@source` appearing on a `<*Spec>` element other than a `<schemaSpec>`, except for two strange cases which we believe were in error, and should have been `<classRef>` rather than `<classSpec>`.
+   * HBS will compile RNG and SCH from her post\_assemble.odd and add them to the assembling branch, then also build an SCH file from the PLODD schema and put that in the dev branch.
+
+## Meeting 2024-11-20
+
+HBS, SB, MH
+
+   * `atop:retrieve-targets()`: does the first draft do what we want?
+   * We should write in documentation (where?) that XPath variables do not have to follow our naming rules for XSLT variables, as their scope ends at the end of the attribute value or TVT.
 
 ## Meeting 2024-11-13
 HBS, SB, MH
