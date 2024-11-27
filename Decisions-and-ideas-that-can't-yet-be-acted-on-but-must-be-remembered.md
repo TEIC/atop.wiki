@@ -14,3 +14,6 @@ If TEI issue 2381 https://github.com/TEIC/TEI/issues/2381 is agreed, then we wil
 
 ### minoccurs and maxoccurs should be checked and a warning possibly issued before the PLODD step
 Although we don't know what constitutes a "high" value for an item occurrence count, it seems a bit strange to have a constraint on occurrence which exists but is inordinately high; when would you want up to 700 instances of an element but no more? So if we can decide on a logical point at which to warn users, we should catch such cases to point out that schemas may get large and slow if you don't use unbounded instead.
+
+### XPath variables within e.g. `@select` attributes do not need to follow our naming conventions
+Because they're scoped only for the attribute itself, they can/should be simple and short ("for $p in //p...).
