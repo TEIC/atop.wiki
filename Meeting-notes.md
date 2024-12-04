@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-12-04](#meeting-2024-12-04)
   * [Meeting 2024-11-27](#meeting-2024-11-27)
   * [Meeting 2024-11-20](#meeting-2024-11-20)
   * [Meeting 2024-11-13](#meeting-2024-11-13)
@@ -107,6 +108,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-12-04
+MH, SB
+   * A customization ODD (A.odd) may certainly point to another customization ODD (B.odd)  as its source, but ATOP processes B.odd — to be precise, it is assembled — before it is used as the source of A.odd, and thus all external references have been resolved. But any ODD can point out to many other ODDs at the level of an external source for a single item such as an elementSpec; do we consider all those to be precursor ODDs in a spaghettified chain and assemble all of those too?
+   * The answer we came up with was a) yes, we should try to retrieve external resources like this, but we should not recursively try to compile them; b) we're already doing it as part of assembling (now we've fixed a minor bug); and c) yes, it is perfectly possible to create nonsensical combinations of things by careless use of external pointers. We will need to provide thorough documentation explaining to a user what will happen, and perhaps warning them of where this might be different than what they want to happen.
 
 ## Meeting 2024-11-27
 
