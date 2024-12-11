@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2024-12-11](#meeting-2024-12-11)
   * [Meeting 2024-12-04](#meeting-2024-12-04)
   * [Meeting 2024-11-27](#meeting-2024-11-27)
   * [Meeting 2024-11-20](#meeting-2024-11-20)
@@ -108,6 +109,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2024-12-11
+HBS, SB, MH
+
+   * Action on MH: Modify XSLT Schematron to allow no @as on templates which have no child.
+   * We discussed how we should approach the derivation stage. There are a number of approaches we could take:
+       1) What current Stylesheets do: read both in, merge, write derived ODD out
+       2) Read in customization & source, write out an XSLT transform which when applied to the source writes out derived ODD
+   * We are leaning towards (2), but have different thoughts on processing approach:
+       * MH prefers an approach in which the first stage is to construct a single identity transform which is to be run against the source file. This transform would be written out for debugging, but would be applied in memory. It would require that the source be read alongside the assembled customization, in order to know what elements (for example) are included in a module but not explicitly mentioned in the customization. Every modification from the customization would be expressed as a template, and the result would be a derived ODD.
+       * SB prefers similar approach but 1st stage would be a pull-process instead. That is, processing of *Ref children of schemaSpec would happen sepaately as a pull-process; the resulting ODD is now the source (as it were) for the rest of the processing, which can be done as a standard identity transform push process on that new source (as it were).
+   * We will each go and try to write the beginnings of an initial implementation of our approach, in order to discover whether there are serious gotchas waiting for us, and which one might prove to be more debuggable, maintainable, and comprehensible.
 
 ## Meeting 2024-12-04
 MH, SB
