@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-01-08](#meeting-2025-01-08)
   * [Meeting 2024-12-11](#meeting-2024-12-11)
   * [Meeting 2024-12-04](#meeting-2024-12-04)
   * [Meeting 2024-11-27](#meeting-2024-11-27)
@@ -109,6 +110,16 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-01-08
+HBS, SB, MH
+
+   * We discussed testing of the assemble stage, and MH volunteered to work on that.
+   * [PR48](https://github.com/TEIC/atop/pull/48/): reviewed and merged.
+   * We agreed to keep named templates in the "functions" module, thus the documentation was updated.
+   * We opened issue [#49](https://github.com/TEIC/atop/issues/49)
+   * We looked at @sydb's code for the initial phase of derivation, and determined that it's a good approach to start by creating a reduced infoset from the source ODD, by pulling in only the `<elementSpecs>` which are specified in the customization's `<moduleRef>`s, along with the `<classSpec>`s, `<moduleSpec>`s, and `<macroSpec>`s which are defined in the `<module>`s referenced in the customization. This infoset would be stored in a variable; then the customization would be processed to generate an XSLT stylesheet also stored in a variable; and then the latter would be applied to the former to generate the derived output. For debugging, these variables would be written out.
+   * We decided on a fixed format for the `mode/@name` attribute, and added a Schematron rule to enforce this, which was checked into dev; this generates lots of errors with the existing use of modes, which MH or SB will fix.
 
 ## Meeting 2024-12-11
 HBS, SB, MH
