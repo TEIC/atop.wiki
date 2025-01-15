@@ -126,9 +126,9 @@ MH, SB, \& HBS (until 17:00Z)
 
 Simple parts of the second phase appear to include:
 
-    mode = add on top-level elements ⇒ the generated template can just copy these elements from the customization or the stripped-down source to the output.
+* `@mode = 'add'` on top-level elements ⇒ the generated template can just copy these elements from the customization or the stripped-down source to the output.
 
-    mode = delete on top-level elements ⇒ the generated template matches something in the is stripped-down source, and does nothing with it.
+* `@mode = 'delete'` on top-level elements ⇒ the generated template matches something in the is stripped-down source, and does nothing with it.
 
     
 
