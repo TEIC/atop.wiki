@@ -117,7 +117,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 MH, SB, \& HBS (until 17:00Z)
 
-@sydb's first shot at the derivation XSLT gave us a start, from which we discussed the exact process, and we think it should work like this:
+SB's first shot at the derivation XSLT gave us a start, from which we discussed the exact process, and we think it should work like this:
 
    * The moduleRefs in the customization are acted on to produce a stripped-down version of the source, stored in a variable; this becomes the "source" on which subsequent operations are performed.
    * The customization is processed to produce an in-memory XSL stylesheet which will be applied to the stripped-down source, drawing on the customization itself. This phase can ignore the moduleRefs since we have already acted on them.
@@ -144,7 +144,7 @@ HBS, SB, MH
    * [PR48](https://github.com/TEIC/atop/pull/48/): reviewed and merged.
    * We agreed to keep named templates in the "functions" module, thus the documentation was updated.
    * We opened issue [#49](https://github.com/TEIC/atop/issues/49)
-   * We looked at @sydb's code for the initial phase of derivation, and determined that it's a good approach to start by creating a reduced infoset from the source ODD, by pulling in only the `<elementSpecs>` which are specified in the customization's `<moduleRef>`s, along with the `<classSpec>`s, `<moduleSpec>`s, and `<macroSpec>`s which are defined in the `<module>`s referenced in the customization. This infoset would be stored in a variable; then the customization would be processed to generate an XSLT stylesheet also stored in a variable; and then the latter would be applied to the former to generate the derived output. For debugging, these variables would be written out.
+   * We looked at SB's code for the initial phase of derivation, and determined that it's a good approach to start by creating a reduced infoset from the source ODD, by pulling in only the `<elementSpecs>` which are specified in the customization's `<moduleRef>`s, along with the `<classSpec>`s, `<moduleSpec>`s, and `<macroSpec>`s which are defined in the `<module>`s referenced in the customization. This infoset would be stored in a variable; then the customization would be processed to generate an XSLT stylesheet also stored in a variable; and then the latter would be applied to the former to generate the derived output. For debugging, these variables would be written out.
    * We decided on a fixed format for the `mode/@name` attribute, and added a Schematron rule to enforce this, which was checked into dev; this generates lots of errors with the existing use of modes, which MH or SB will fix.
 
 ## Meeting 2024-12-11
@@ -976,7 +976,7 @@ HBS not available.
 
    * Should we allow `<front>` and `<revisionDesc>` in a PLODD?— Yes. **Action on SB**: Add them to `ploddSchemaSpecification.odd`. — DONE.
 
-   * During the meeting, we created the first test file, covering points 1 to 5 in the things-to-test list. @sydb will commit the results when they are complete. We put the introductory explanation into the `<front>` element, and the `<schemaSpec>` in the `<body>`, as required by the PLODD schema.
+   * During the meeting, we created the first test file, covering points 1 to 5 in the things-to-test list. SB will commit the results when they are complete. We put the introductory explanation into the `<front>` element, and the `<schemaSpec>` in the `<body>`, as required by the PLODD schema.
 
 ## Meeting 2022-12-14
 
