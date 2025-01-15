@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-01-15](#meeting-2025-01-15)
   * [Meeting 2025-01-08](#meeting-2025-01-08)
   * [Meeting 2024-12-11](#meeting-2024-12-11)
   * [Meeting 2024-12-04](#meeting-2024-12-04)
@@ -111,6 +112,31 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+
+## Meeting 2025-01-15
+
+MH, SB, \& HBS (until 17:00Z)
+
+@sydb's first shot at the derivation XSLT gave us a start, from which we discussed the exact process, and we think it should work like this:
+
+   * The moduleRefs in the customization are acted on to produce a stripped-down version of the source, stored in a variable; this becomes the "source" on which subsequent operations are performed.
+   * The customization is processed to produce an in-memory XSL stylesheet which will be applied to the stripped-down source, drawing on the customization itself. This phase can ignore the moduleRefs since we have already acted on them.
+   * The XSL stylesheet is applied to the stripped-down source to generate the output.
+
+
+Simple parts of the second phase appear to include:
+
+    mode = add on top-level elements ⇒ the generated template can just copy these elements from the customization or the stripped-down source to the output.
+
+    mode = delete on top-level elements ⇒ the generated template matches something in the is stripped-down source, and does nothing with it.
+
+    
+
+More complicated processing needs to happen below the top level.
+
+
+
+We should do an initial check for the paradox whereby BOTH the stripped-down source AND the customization have a spec with the same ident and namespace, and both have @mode="add" or no mode? This would probably be a good idea, and a fairly easy thing to check -- in fact, we could initially construct a map of ident+namespace+mode -> specification element, which will be a useful thing to have anyway, and then just iterate through the map keys, looking for any case where more than one spec element is in the value. All of these cases would be errors, and at that point we can stop the process and report them all.
 ## Meeting 2025-01-08
 HBS, SB, MH
 
