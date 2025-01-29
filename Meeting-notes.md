@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-01-29](#meeting-2025-01-29)
   * [Meeting 2025-01-15](#meeting-2025-01-15)
   * [Meeting 2025-01-08](#meeting-2025-01-08)
   * [Meeting 2024-12-11](#meeting-2024-12-11)
@@ -112,6 +113,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2025-01-29
+HBS, SB, MH
+
+   * Discussed a testing problem in XSpec for assemble, which seems not to be able to test a particular template because of a problem with base and relative URIs. SB confirmed that the problem does not afflict the actual assemble functionality, it's just a side-effect of XSpec, so not a problem (except that it's a test we can't run). MH will continue to try to find a way around it.
+   * Examined and closed issue #30 (https://github.com/TEIC/atop/issues/30), which was complete.
+   * Added response to issue #16 (https://github.com/TEIC/atop/issues/16).
+   * Looked at issue #41, which has some relevance to the XSpec/assemble problem, but may not solve it, since it ends up calling atop:resolve-uri() anyway.
 
 ## Meeting 2025-01-15
 
