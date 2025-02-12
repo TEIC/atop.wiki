@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-02-12](#meeting-2025-02-12)
   * [Meeting 2025-02-05](#meeting-2025-02-05)
   * [Meeting 2025-01-29](#meeting-2025-01-29)
   * [Meeting 2025-01-15](#meeting-2025-01-15)
@@ -114,6 +115,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2025-02-12
+HBS, SB, MH
+
+   * We discussed the possibility of doing chaining via recursion, but we ended up focusing on the issue of what differentiates a base ODD from a customization. SB suggests that the original “SPQRian” definition is that a base ODD is a file which does not have a `<schemaSpec>` element. But it turns out that this is not the common practice in e.g. MEI; most people intuitively believe that any ODD, base or customization, should have a `<schemaSpec>` element. So how do we distinguish a base ODD? The only reliable way is EITHER it has no `<schemaSpec>` OR it has a `<schemaSpec>` with no `@source` (meaning that the source would default to p5subset), BUT there are no `<*Ref>` children of that `<schemaSpec>` invoking content from p5subset so there is no need to retrieve it.
+   * Therefore we need a function which can examine any XML file and determine whether it is a base ODD or not. This function will enable us to determine the base ODD for the entire chain. It will save us from having to retrieve p5subset and process it in a situation where nothing would be done with it.
+   * We also believe at this point that: if you use any `<*Ref>` element at the base level (i.e. as a direct child of `<schemaSpec>`), that constitutes a call to p5subset; but any such ref at a lower level must be referring to what is already in the schema (because it's locally defined, or because it was brought in by a top-level `<moduleRef>`, `<elementRef>`, etc.
+   * Action on MH to write the function specified above, and write some tests for it.
 
 ## Meeting 2025-02-05
 MH, HBS
