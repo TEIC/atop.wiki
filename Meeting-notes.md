@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-02-26](#meeting-2025-02-26)
   * [Meeting 2025-02-12](#meeting-2025-02-12)
   * [Meeting 2025-02-05](#meeting-2025-02-05)
   * [Meeting 2025-01-29](#meeting-2025-01-29)
@@ -114,6 +115,10 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-02-26
+HBS, SB, MH
+   * Discussion of function `atop:is-base-odd()`. This turns out to be more complicated than we thought, because it is possible to put `<moduleRefs>` inside `<specGrps>` which may not be inside the `<schemaSpec>`. So once we have eliminated all simple cases where we can easily prove something is or is not a base odd, we need a final step which expands any `<specGrpRefs>` then recursively calls the same function. **Action on MH** to rewrite this function in the deriving branch.
 
 ## Meeting 2025-02-12
 HBS, SB, MH
