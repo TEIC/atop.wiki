@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-03-05](#meeting-2025-03-05)
   * [Meeting 2025-02-26](#meeting-2025-02-26)
   * [Meeting 2025-02-12](#meeting-2025-02-12)
   * [Meeting 2025-02-05](#meeting-2025-02-05)
@@ -115,6 +116,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-03-05
+HBS, SB, MH
+   * HBS has made progress with the determination of the processing chain, and we discussed recursion, and agreed that writing out files to the filesystem is ideal, not just because of potential memory issues, but to facilitate debugging. SB suggested that files be prefixed with "atop-debug".
+   * Discussion of the possibility of generating tests using fuzzing. Given the complexity of ODD processing, it might be useful to find a way to auto-generate customizations in large numbers, run them through the ATOP process, and then validate the resulting RNG, as a way of finding edge cases we might not be able to predict and test for specifically.
 
 ## Meeting 2025-02-26
 HBS, SB, MH
