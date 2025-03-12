@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-03-12](#meeting-2025-03-12)
   * [Meeting 2025-03-05](#meeting-2025-03-05)
   * [Meeting 2025-02-26](#meeting-2025-02-26)
   * [Meeting 2025-02-12](#meeting-2025-02-12)
@@ -116,6 +117,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-03-12
+HBS, SB, MH
+   * MH walked us through the new version of `atop:is-base-odd()`.
+   * HBS walked us through the https://github.com/TEIC/atop/tree/pipeline code to create the chaining Ant file.
+   * **Action on MDH** to create three tests for the pipeline code: one with a single ODD which is a base, one which is a customization of default TEI, and one which has a precursor which itself depends on TEI.
+   * Discussion of the possibility of creating a documentation-processing engine (in a separate repository) which would be able to combine ODD file processing for documentation with processing of the `<xd:doc>`  elements that currently depend on the Oxygen proprietary processor.
 
 ## Meeting 2025-03-05
 HBS, SB, MH
