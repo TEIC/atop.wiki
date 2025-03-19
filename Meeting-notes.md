@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-03-19](#meeting-2025-03-19)
   * [Meeting 2025-03-12](#meeting-2025-03-12)
   * [Meeting 2025-03-05](#meeting-2025-03-05)
   * [Meeting 2025-02-26](#meeting-2025-02-26)
@@ -117,6 +118,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## 2025-03-19
+SB, MH
+   * Branch review:
+       * ant-on-windows — 1 commit ahead of dev, which seems to be something we should keep for informational purposes (for when we actually want to make things work on Windows)
+       * assembling: Checked there was no unmerged work, and deleted the branch.
+       * issue-41-retrieval: This was both ahead of dev and behind it; after resolving some conflicts, we merged dev into the branch, and postponed to another day the decision on whether we want to merge the branch into dev; raised a PR for later examination.
+    * Resolution: stay on top of branches; all branches should arise from specific Issues if possible, and should be named for them. Branch work should be tracked in the issue, so it's easy to see how far work has proceeded. When a branch is unchanged for any length of time, it should have dev merged into it to make sure future conflicts are less likely.
 
 ## Meeting 2025-03-12
 HBS, SB, MH
