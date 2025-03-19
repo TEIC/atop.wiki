@@ -119,7 +119,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
-## 2025-03-19
+## Meeting 2025-03-19
 SB, MH
    * Branch review:
        * ant-on-windows — 1 commit ahead of dev, which seems to be something we should keep for informational purposes (for when we actually want to make things work on Windows)
