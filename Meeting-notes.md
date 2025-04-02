@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-04-02](#meeting-2025-04-02)
   * [Meeting 2025-03-19](#meeting-2025-03-19)
   * [Meeting 2025-03-12](#meeting-2025-03-12)
   * [Meeting 2025-03-05](#meeting-2025-03-05)
@@ -118,6 +119,20 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-04-02
+SB, MH, HBS
+   * Brief discussion of possible ambiguity in handling `<classes>`.
+   * We looked at the question of how to handle elements with `@mode="add"` which are direct children of the customization `<schemaSpec>`; the answer might be that we can just copy them to the output directly, and this can be done with a single named template which is called directly from the root template of the processing code we are generating. But this would only be true if there were no `@mode` attribute on any of their descendants. Since this is often not the case, it doesn't make sense to try to distinguish these two scenarios. All these elements would just have normal templates applied to them.
+   * After some discussion, we concluded that the base ODD itself contains `@mode` attributes, so it must be "derived" first before the customization can be applied to it. We discussed the possibility that the base ODD and the customization ODD might really constitute a single document that could be processed holistically, but it's probably the case that we must first apply any internal customizations in the base ODD before we then apply the customization to the results of that. So, as a process:
+
+1. Take the assembled base ODD, and derive it against itself.
+2. Take the assembled customization ODD, insert it into the derived base ODD, and derive that.
+
+   * Two things to check: 
+       * What happens with the current stylesheets when a customization conflicts with an internal change in p5subset?
+       * Is our transpile stage sensitive to the situation where an element remains a member of a class but overrides one of its attributes? (This can be tested in our transpile test suite.)
+  * We are reconsidering the question of whether our approach to derivation should be to generate then  apply some XSLT; this may be taking things to meta-level whose difficulty doesn't justify the benefits we might get in terms of debuggability. We'll think about this during the week, and decide at the next meeting.
 
 ## Meeting 2025-03-19
 SB, MH
