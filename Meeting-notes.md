@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-04-09](#meeting-2025-04-09)
   * [Meeting 2025-04-02](#meeting-2025-04-02)
   * [Meeting 2025-03-19](#meeting-2025-03-19)
   * [Meeting 2025-03-12](#meeting-2025-03-12)
@@ -120,6 +121,17 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+
+## Meeting 2025-04-09
+
+HBS, SB, MH
+
+   * Discussion of another oddity of ODD: If the source ODD has a schemaSpec, everything is imported by default. If there is no schemaSpec in the source ODD, the customization ODD needs to have <*Ref> elements.
+   * This week, we believe it is true to say that:
+       * If there is no `schemaSpec`, it must be a base ODD.
+       * If there is a `schemaSpec/*Ref` that has a @key then it is not a base ODD
+       * If there is a `schemaSpec`, and it has a child `*Spec` with `@mode` which is not equal to "add", then it must be a customization, not a base ODD.
+       * When we process a customization to create a derived ODD, we MUST retain the schemaSpec element because that's the only clue we have that this is not some variant of p5subset; this is because when we process a customization against p5subset, we require that you must explicitly import what you need with moduleRefs etc.; but when we process a customization of a non-p5subset file, we assume that you get everything by default, and then only modify. So: a base ODD may or may not have a schemaSpec; if it does, a downstream ODD inherits everything by default, but if it doesn't, you must pick and choose with *Ref.
 ## Meeting 2025-04-02
 SB, MH, HBS
    * Brief discussion of possible ambiguity in handling `<classes>`.
