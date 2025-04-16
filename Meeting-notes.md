@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-04-16](#meeting-2025-04-16)
   * [Meeting 2025-04-09](#meeting-2025-04-09)
   * [Meeting 2025-04-02](#meeting-2025-04-02)
   * [Meeting 2025-03-19](#meeting-2025-03-19)
@@ -121,7 +122,27 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2025-04-16
 
+MH, SB, HBS
+
+   * Plan for TEI 2025:
+       * Short paper on automatic differentiation of type of ODD [see  below]
+       * Progress report at members’ meeting. **Action on SB **by 2025-04-21 — send e-mail to Chair requesting time in the meeting (5 minutes?).
+   * Plan for a short paper on differentiating a base ODD from a customization ODD:
+       * Currently ODD chaining requires end-users to compile each stage separately.
+       * ATOP would like to reduce the complexity and overhead here, by determining mechanically what the entire chain is, starting from the final-stage customization, and detecting each preceding stage in the chain, back to what we refer to as the Base ODD, so that we can build the entire chain in one operation.
+       * However, due to vagueness in the ODD specification and the rather ad-hoc history of ODD development, this proves currently to be hard if not impossible. Our paper will discuss these issues and suggest a simple modification to the TEI infrastructure that would solve the problem.
+       * ODD files have two types of relationship to external resources: an ODD file may include external RNG components using `<moduleRef>` with `@url` or through `<specGrpRef>`, or it may have a specific relationship with a precursor ODD by being a customization of it. In the second case, resources are sometimes imported using the elements of the `model.oddRef` class (`classRef`, `dataRef`, `elementRef`, `macroRef`, and `moduleRef`) with the `@key` attribute, or are simply assumed to be included because the precursor ODD is specified in the `<schemaSpec>`/`@source` attribute.
+       * When we are building this chain, we need to work in sequence from the customization, and determine at each stage whether we have actually reached the Base ODD. This means that we must have a mechanism for determining whether an ODD is a Base ODD or not. 
+       * One might think that the absence of a `<schemaSpec>` element (as for example in P5) would signal that an ODD is a base ODD, but although it is true that an ODD without a `<schemaSpec>` must be a Base ODD, the reverse is not true: it is common to use `<schemaSpec>` in standalone or Base ODDs in many projects, and nothing in our documentation asserts that this is wrong. Similarly, a pre-compiled ODD (which then becomes the base for another chain) will still have its `<schemaSpec>`, because the (current) Stylesheets retain the `<schemaSpec>`.
+       * One might think that the `<schemaSpec>`/`@source` would be the solution to this, but:
+           * Sometimes a Base ODD was actually pre-compiled against a previous base, but the (current) Stylesheets retain the value of its `@source` attribute, presumably for reconstructing provenance.
+           * Even if `@source` is absent (it's optional), the current rules say that we should then assume the source to be the current  current release of the TEI Guidelines.
+       * Our proposed solution is simply this: make `<schemaSpec>`/`@source` a required attribute, and provide a value of 'tei:NONE' as an option. Then, when a processor is deriving the ODD to create a new derived ODD from it (to form the "base" for a subsequent customization, or the input for the compilation step which generates RNG), this interim ODD would have `@source="tei:NONE"` on its `<schemaSpec>`.
+       * Another topic: We are currently planning that atop:is-base-odd() should only be passed a pre-assembled version of an ODD, meaning that the pipeline-building process must, for each precursor ODD found, first assemble it, and then pass the URI of the temporary assembled version to the atop:is-base-odd() function. Since assembly is needed anyway, this is presumably not inefficient. **Action on HBS**: change in the pipeline: the verification of the base ODD is done with an assembled version of the ODD
+       * **Action on HBS**: Add a validation step to the pipeline ant file to check output of each stage.
+       * **Action on SB by 2025-04-22**: Present written short paper proposal to HBS \& MH.
 ## Meeting 2025-04-09
 
 HBS, SB, MH
