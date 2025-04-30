@@ -150,7 +150,8 @@ if we remove `@mode="change"` from the `<attDef>`, the transformation with the c
 
        * it is customized in the element context and then disappears from the class, and so from all other elements which are members of the class.
 
-   * So the next thing to test is: if an attribute from a P5 `<classSpec>` is overridden by P5 itself on an `<elementSpec>`, and the attribute is subsequently deleted from the class by a customization, does the modified local version survive? If yes, the #2 above is correct; if no, then #1 is correct. **Action on MH to test this and report back.**
+   * So the next thing to test is: if an attribute from a P5 `<classSpec>` is overridden by P5 itself on an `<elementSpec>`, and the attribute is subsequently deleted from the class by a customization, does the modified local version survive? If yes, the #2 above is correct; if no, then #1 is correct. **Action on MH to test this and report back: MH did so, and the answer is that the local version DOES NOT survive the deletion of the attribute from the class, which means that case #1 above is correct, and ATOP should adopt this
+approach.** This means that pattern-like elements such as `<classSpec>` and `<macroSpec>` should be processed before e.g. `<elementSpec>`s in the derivation process.
 
 ## Meeting 2025-04-16
 
