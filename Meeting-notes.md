@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-04-30](#meeting-2025-04-30)
   * [Meeting 2025-04-16](#meeting-2025-04-16)
   * [Meeting 2025-04-09](#meeting-2025-04-09)
   * [Meeting 2025-04-02](#meeting-2025-04-02)
@@ -121,6 +122,35 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-04-30
+MH, SB
+
+   * We started looking at particular cases of customizations of the contents of `<elementSpec>s, and determined that it is not clear to us when `@mode="change"` goes out of scope in a descendant tree. For example, in the case of an `<elementSpec>` with  `@mode="change"` such as this tree:
+
+~~~~~
+<elementSpec module="transcr" ident="space" mode="change">
+    <attList>
+            <attDef ident="dim" mode="change">
+                     <valList mode="change">
+                        <valItem mode="add" ident="sloping">
+                           <gloss>At an angle</gloss>
+                        </valItem>
+                     </valList>
+         </attDef>
+    </attList>
+</elementSpec>
+~~~~~
+
+    if we remove `@mode="change"` from the `<attDef>`, the transformation with the current stylesheets results in the loss of the entire `<valList>`, leaving only the `<datatype>`. However, if we leave `@mode="change"` on the `<attDef>`, the result is what we expect: the new `<valItem>` is added to the current list. That means that a `@mode="change"` does not percolate down past the `<attDef>`. The Guidelines prose says of `@mode="change"`: "process identifiable children according to their modes; process unidentifiable children in replace mode; retain existing children where no replacement or change is provided". This isn't what actually happens; omitting `@mode` on `<attDef>` should have triggered an error because the default value is "add", but the attribute already exists, inherited from its `<classSpec>`, so an error should have been raised; however, what results is a borked version of the attribute from the class (no `<valList>`, just a `<datatype>`). So although the current Stylesheets don't process this as expected, ATOP should: in other words, we should raise an error when an `<attDef>` with the same `@ident` as an existing attribute either locally defined or inherited from a class appears without `@mode` or with `@mode="add"`. You should only be able to change, replace, or delete an attribute already present.
+
+   * A corollary of this, which we've discussed before, is that it matters what order operations happen in. If an attribute is deleted from a class, but an element which is a member of that class customizes that attribute, then either
+
+       * the attribute disappears and therefore cannot be customized, generating an error, or
+
+       * it is customized in the element context and then disappears from the class, and so from all other elements which are members of the class.
+
+   * So the next thing to test is: if an attribute from a P5 `<classSpec>` is overridden by P5 itself on an `<elementSpec>`, and the attribute is subsequently deleted from the class by a customization, does the modified local version survive? If yes, the #2 above is correct; if no, then #1 is correct. **Action on MH to test this and report back.**
 
 ## Meeting 2025-04-16
 
