@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-05-07](#meeting-2025-05-07)
   * [Meeting 2025-04-30](#meeting-2025-04-30)
   * [Meeting 2025-04-16](#meeting-2025-04-16)
   * [Meeting 2025-04-09](#meeting-2025-04-09)
@@ -122,6 +123,15 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-05-07
+SB, HBS, MH
+
+   * We should examine the Saxon 12.6 release notes and see if there's a reason to update.
+   * ATOP processing should issue an error when an `<attDef ident="duck">` has `@mode="change"`, but there is no `@duck` to be changed. (Perhaps because it has been deleted from the class which user expected it to be inherited from.)
+   * Today's main insight: a base ODD must reach PLODD status before it can serve as a base for a customization; in other words, a base ODD must not only be assembled, it must be derived as well, and there must be no more instances of `@mode`. Only then can it serve as the basis for a downstream customization. 
+   * We believe we can first process the base ODD in a derivation process to enact all its internal modifications, so that all `@mode` attributes are gone. Then a process that implements all the root `<*Ref>` elements in the customization; that bring things into the customization from the base ODD. Then, after any required checks such as for multiple elements with the same `@ident`, we can run the same derivation process as before on the expanded customization. The result would then also not have any `@mode` attributes, and would be the input for the pruning stage.
+   *  In the pipeline, should we validate the user's customization at the beginning? Yes, we should. If we should, then what schema should we use? It should be tei_odd.rng. One question is whether we should download the tei_odd schema during this process, or include it in our repo/with our package? We haven't yet decided this, but we may have to think about whether ATOP releases should be tied to specific TEI releases or not. We tend towards shipping it with the package just because of the working-on-a-plane scenario.
 
 ## Meeting 2025-04-30
 MH, SB
