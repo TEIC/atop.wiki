@@ -56,6 +56,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting-2024-01-24](#meeting-2024-01-24)
   * [Meeting-2024-12-17](#meeting-2024-01-17)
   * [Meeting-2023-12-27](#meeting-2023-12-27)  
+    
   * [Meeting-2023-12-20](#meeting-2023-12-20)  
   * [Meeting-2023-12-13](#meeting-2023-12-13)
   * [Meeting-2023-12-06](#meeting-2023-12-06)
