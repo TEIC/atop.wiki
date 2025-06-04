@@ -56,7 +56,6 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting-2024-01-24](#meeting-2024-01-24)
   * [Meeting-2024-12-17](#meeting-2024-01-17)
   * [Meeting-2023-12-27](#meeting-2023-12-27)  
-    
   * [Meeting-2023-12-20](#meeting-2023-12-20)  
   * [Meeting-2023-12-13](#meeting-2023-12-13)
   * [Meeting-2023-12-06](#meeting-2023-12-06)
@@ -424,7 +423,7 @@ SB, HBS, MH
        * We'll need to resolve local URI prefixes per `<prefixDef>`s, so we should create a function for that in the function library and add tests for it there. Action on HBS to do this in its own branch.
        * We ran up against the problem of competing `@defaultExclusion` attributes in the source and customization ODDs, and ticket [#2357](https://github.com/TEIC/TEI/issues/2357) which we should have acted on, but which is lacking a clear guide on how chaining should be handled. It's also not clear how `<schemaSpec>/@defaultExclusions` on the base ODD should be combined with a `<schemaSpec>/@defaultExclusions` defined on the customization ODD. Should a union be the result, or is the customization completely overriding the base ODD definition?
 
-# Meeting 2024-07-24
+## Meeting 2024-07-24
 SB, MH
    * Worked out a bug in the issue #31 branch, and specced the remaining steps to make that branch complete. MH will finish that work and then do a PR.
 
