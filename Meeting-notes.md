@@ -2,6 +2,9 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2024), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-06-04](#meeting-2025-06-04)
+  * [Meeting 2025-05-07](#meeting-2025-05-21)
+  * [Meeting 2025-05-07](#meeting-2025-05-14)
   * [Meeting 2025-05-07](#meeting-2025-05-07)
   * [Meeting 2025-04-30](#meeting-2025-04-30)
   * [Meeting 2025-04-16](#meeting-2025-04-16)
@@ -123,6 +126,25 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-06-04
+MH, HBS
+
+   * Brief meeting in which we resolved an issue with the pipeline branch, where there is a need to include an Ant file which is only generated at build time. We were able to avoid the error in Oxygen complaining about the missing file by using an ant task rather than an antcall task.
+   * We also discussed whether, when deriving, anything actually needs to be done in response to `@mode="change"`; MH was not sure that anything did need to be done, and that all actions are actually triggered by other `@mode` values further down the tree, but there are two reasons for using "change": one is to avoid the problem of the default value of "add", which would otherwise generate errors because of duplicate adds, but the other is the (we think) special case of `<gloss>` and `<desc>`, which cannot carry `@mode`, and therefore without an ancestor `@mode="change"` there's no signal that anything needs to be done with these. The question remains: what does the presence of a single `<gloss>` (for example) mean, when the base ODD may have several glosses in different languages -- are they all replaced, or only the one with matching language, or is the new one just added?
+
+##Meeting 2025-05-21
+SB, HBS, MH
+   * Ticket triage and actions arising:
+   * Closed issue #41 by merging PR #53.
+   * Looked at issue #16, and decided we could use the Schematron from @dmj to check derived files; integrated it into dev and closed the issue.
+   * Action on HBS: add comment to the `atop:is-base-odd()` function about how this function assumes that the is analysing a assembled ODD.
+   * Action on SB: add header comment to new Schematron derived.sch (which has @dmj’s self-contained ODD checks) that explains that we use it on derived ODDs, and thus its name, but it what it does is check self-containededness. 
+
+## Meeting 2025-05-14
+SB, HBS, MH
+   * We read the Saxon 12.6 release notes, then updated our Saxon in the dev branch; tests ran without problems. Then SB pulled the change into the derivation branch, and HBS into the pipeline branch.
+   * We revisited the discussion of the difference between deriving a base ODD and deriving via a customization, and realized something critical: in a base ODD, there are no modifications at the base `<*Spec>` level at all (otherwise it wouldn't be a base ODD). All modifications in a base ODD _must_ be below the level of the `<*Spec>` elements, and they must constitute modifications of inherited components. The only types of change that can happen are e.g. changes to an attribute inherited from a class, or `<memberOf>` additions making an element a member of a class -- that sort of thing. Therefore the process of deriving a base ODD is fundamentally different from that of applying a customization to a base ODD, although there are obviously similarities between them.
 
 ## Meeting 2025-05-07
 SB, HBS, MH
