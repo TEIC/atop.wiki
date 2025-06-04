@@ -133,7 +133,7 @@ MH, HBS
    * Brief meeting in which we resolved an issue with the pipeline branch, where there is a need to include an Ant file which is only generated at build time. We were able to avoid the error in Oxygen complaining about the missing file by using an ant task rather than an antcall task.
    * We also discussed whether, when deriving, anything actually needs to be done in response to `@mode="change"`; MH was not sure that anything did need to be done, and that all actions are actually triggered by other `@mode` values further down the tree, but there are two reasons for using "change": one is to avoid the problem of the default value of "add", which would otherwise generate errors because of duplicate adds, but the other is the (we think) special case of `<gloss>` and `<desc>`, which cannot carry `@mode`, and therefore without an ancestor `@mode="change"` there's no signal that anything needs to be done with these. The question remains: what does the presence of a single `<gloss>` (for example) mean, when the base ODD may have several glosses in different languages -- are they all replaced, or only the one with matching language, or is the new one just added?
 
-##Meeting 2025-05-21
+## Meeting 2025-05-21
 SB, HBS, MH
    * Ticket triage and actions arising:
    * Closed issue #41 by merging PR #53.
