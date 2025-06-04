@@ -3,8 +3,8 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
   * [Meeting 2025-06-04](#meeting-2025-06-04)
-  * [Meeting 2025-05-07](#meeting-2025-05-21)
-  * [Meeting 2025-05-07](#meeting-2025-05-14)
+  * [Meeting 2025-05-21](#meeting-2025-05-21)
+  * [Meeting 2025-05-14](#meeting-2025-05-14)
   * [Meeting 2025-05-07](#meeting-2025-05-07)
   * [Meeting 2025-04-30](#meeting-2025-04-30)
   * [Meeting 2025-04-16](#meeting-2025-04-16)
