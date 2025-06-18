@@ -36,3 +36,5 @@ We need to establish basic terminology for products and stages in the processing
 ## Transpiling
 * **Transpiling** is the creation of a RELAX NG file from a PLODD or a self-contained ODD. 
 
+# Original TEI Stylesheets
+* The original TEI Stylesheets use the terms **expanded ODD** and/or **compiled ODD**. These are roughly equivalent to a **derived ODD** in ATOP terminology, although ATOP does not retain prose documentation.
