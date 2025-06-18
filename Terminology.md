@@ -17,6 +17,9 @@ We need to establish basic terminology for products and stages in the processing
 ## Pruned and localized ODD (PLODD)
 * A **PLODD** is a derived ODD from which unnecessary components have been removed, some or all references have been resolved, and localization has been done (based on the selected language, other language content has been removed). The PLODD is the final stage, from which the RELAX NG output is generated.
 
+## Self-contained ODD
+* A **self-contained ODD** is a transpile-ready standalone ODD file, describing a language which does not derive from TEI. Such an ODD can be directly tranpiled to RELAX NG.
+
 # Processing stages
 
 ## Assembling
@@ -24,9 +27,12 @@ We need to establish basic terminology for products and stages in the processing
 
 ## Derivation
 * **Derivation** is the process by which a customization ODD is compiled/expanded against a base ODD, _or_ a base ODD has all its internal modifications realized, so that all `@mode` attributes are gone.
-
 * A **derivation statement** is a *Spec element in the customization with a `@mode` attribute which proposes a change to the base schema.
 * The result of that derivation process (expanded ODD, or compiled ODD, in original terminology) is a **derived ODD**.
 
-* The last **derived ODD** in the chain is then pruned (unnecessary components removed, some or all references resolved) and localized (based on selected language) to create a **PLODD**. We call this stage **pruning**.
-* Creating a RELAX NG file from a PLODD will be referred to as **transpiling**. 
+## Pruning and localizing
+* The last **derived ODD** in the chain is then pruned (unnecessary components removed) and localized (based on selected language) to create a **PLODD**.
+
+## Transpiling
+* **Transpiling** is the creation of a RELAX NG file from a PLODD or a self-contained ODD. 
+
