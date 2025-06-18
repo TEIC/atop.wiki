@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-06-18](#meeting-2025-06-18)
   * [Meeting 2025-06-04](#meeting-2025-06-04)
   * [Meeting 2025-05-21](#meeting-2025-05-21)
   * [Meeting 2025-05-14](#meeting-2025-05-14)
@@ -127,6 +128,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+
+## Meeting 2025-06-18
+
+MH, HBS
+
+   * Looked at reviews of the paper for September, and based on one reviewer's comment, we thought we should include an enumeration of the terminology we have been using for ATOP (on our Terminology wiki page). Thus, we have added sections and subsections to the Wiki page to facilitate cross-referencing.
+   * We have commited some changes to the abstract based on the reviewers’ comments. Action on SB: read the reviewed version and submit it to Conftool.
 ## Meeting 2025-06-04
 MH, HBS
 
