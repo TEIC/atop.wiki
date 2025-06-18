@@ -3,7 +3,7 @@ We need to establish basic terminology for products and stages in the processing
 # Types of ODD
 
 ## Original base ODD
-* The **original base ODD**, which is normally p5subset.xml. This kind of ODD may be distinguished by several factors which include the absence of `<moduleRef>/@ident`, and possibly the absence of `<schemaSpec>`, although this cannot be relied on.
+* The **original base ODD**, which is normally p5subset.xml. This kind of ODD may be distinguished by several factors which include the absence of `<moduleRef>/@key`, and possibly the absence of `<schemaSpec>`, although this cannot be relied on.
 
 ## Customization ODD
 * A **customization ODD**, which is compiled/expanded/processed against a base ODD.
