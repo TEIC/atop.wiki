@@ -12,7 +12,7 @@ We need to establish basic terminology for products and stages in the processing
 * An _assembled ODD_ is any ODD which has all external references resolved (except for references to a base ODD). In other words, all externals such as links using `<moduleRef>/@url` have been processed and the target content included.
 
 ## Derived ODD
-* The _derived ODD_ is the result of a derivation process by which an assembled ODD is processed against a base ODD. A derived ODD should not have any references to any base ODDs via `@source` on *Spec elements. It may be used as the base ODD for a subsequent chained derivation step.
+* The _derived ODD_ is the result of a derivation process by which an assembled ODD is processed against a base ODD. A derived ODD should not have any references to any base ODDs via `@source` on `<*Spec>` elements. It may be used as the base ODD for a subsequent chained derivation step.
 
 ## Pruned and localized ODD (PLODD)
 * A _PLODD_ is a derived ODD from which unnecessary components have been removed, some or all references have been resolved, and localization has been done (based on the selected language, other language content has been removed). The PLODD is the final stage, from which the RELAX NG output is generated.
@@ -23,7 +23,7 @@ We need to establish basic terminology for products and stages in the processing
 # Processing stages
 
 ## Assembling
-* _Assembling_ is the process by which references to external components are merged into an ODD. Both base ODDs and customization ODDs may need assembly. Our current thinking is that this includes both resolving `moduleRef/@url` by including the entirety of the external schema [component]. This is in addition to XInclude processing and resolving `<specGrpRef>` elements.
+* _Assembling_ is the process by which references to external components are merged into an ODD. Both base ODDs and customization ODDs may need assembly. Our current thinking is that this includes both resolving `<moduleRef>/@url` by including the entirety of the external schema [component]. This is in addition to XInclude processing and resolving `<specGrpRef>` elements.
 
 ## Derivation
 * _Derivation_ is the process by which a customization ODD is compiled/expanded against a base ODD, _or_ a base ODD has all its internal modifications realized, so that all `@mode` attributes are gone.
@@ -31,7 +31,7 @@ We need to establish basic terminology for products and stages in the processing
 * The result of that derivation process (expanded ODD, or compiled ODD, in original terminology) is a _derived ODD_.
 
 ## Pruning and localizing
-* The last _derived ODD_ in the chain is then pruned (unnecessary components removed) and localized (based on selected language) to create a **PLODD**.
+* The last _derived ODD_ in the chain is then pruned (unnecessary components removed) and localized (based on selected language) to create a _PLODD_.
 
 ## Transpiling
 * _Transpiling_ is the creation of a RELAX NG file from a PLODD or a self-contained ODD. 
