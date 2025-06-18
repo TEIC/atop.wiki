@@ -134,7 +134,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 MH, HBS
 
    * Looked at reviews of the paper for September, and based on one reviewer's comment, we thought we should include an enumeration of the terminology we have been using for ATOP (on our Terminology wiki page). Thus, we have added sections and subsections to the Wiki page to facilitate cross-referencing.
-   * We have commited some changes to the abstract based on the reviewers’ comments. Action on SB: read the reviewed version and submit it to Conftool.
+   * We have commited some changes to the abstract based on the reviewers’ comments. **Action on SB** before July 11: read the reviewed version and submit it to Conftool.
 ## Meeting 2025-06-04
 MH, HBS
 
