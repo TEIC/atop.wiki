@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-06-25](#meeting-2025-06-25)
   * [Meeting 2025-06-18](#meeting-2025-06-18)
   * [Meeting 2025-06-04](#meeting-2025-06-04)
   * [Meeting 2025-05-21](#meeting-2025-05-21)
@@ -128,6 +129,16 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2025-06-25
+SB, HBS, MH
+
+* Proposal -> abstract for Krakow: We tidied up one or two final issues in the ODT. Action on SB to submit.
+
+* Avoiding schemas.xml in tests -- we decided that emacs's tendency to scatter schemas.xml files everywhere, including in the instances-valid and instances-invalid folders in the tests, is actually a configuration issue with emacs, and not something we need to allow for in the tests. 
+
+* Tweaks to `transpile.xslt`: @SB refactored a couple of things in the Schematron output in `dev`.
+
+* We decided that the current deriving branch should be put on hold, and we should create a new branch to start from scratch doing direct output rather than creating interim XSLT.
 
 ## Meeting 2025-06-18
 
