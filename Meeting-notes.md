@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-07-02](#meeting-2025-07-02)
   * [Meeting 2025-06-25](#meeting-2025-06-25)
   * [Meeting 2025-06-18](#meeting-2025-06-18)
   * [Meeting 2025-06-04](#meeting-2025-06-04)
@@ -128,6 +129,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-07-02
+SB, HBS, MH
+
+* We initially discussed the way in which `@mode` cascades through a specification element. If a `<classes>` element has `@mode="change"`, then any child `<memberOf>` which does not have `@mode` would be considered to be `"add"`; it seems clear in this case exactly what should happen in derivation, so this simple case might be a good place to start working out our approach. But then as we considered more complex cases in other parts of the `<schemaSpec>`, we hit some problems we have discussed before, but which are slowly becoming clearer to us, such as:
+* Question to raise as a TEI ticket: If `gloss[parent::attDef[@mode="change"]]`, what should happen? Should this gloss be deemed to replace some existing gloss -- and if so, if there are multiple glosses, then which one? The one with the same `@xml:lang`? And if there isn't one with the same `@xml:lang`, should it just be added? Action on MH to raise this ticket. And in the case of `<remarks>`, should we be matching the combination of `@xml:lang` and `@ident`? (This leaves aside the question of `<exemplum>`, which we believe should also have `@ident` and `@mode` to potentially enable the same mechanism, but which has other unsolved problems being handled in https://github.com/TEIC/TEI/issues/1933.
+* Finally we completed submission of our revised abstract for the TEI conference.
 
 ## Meeting 2025-06-25
 SB, HBS, MH
