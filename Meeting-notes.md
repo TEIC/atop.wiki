@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-07-30](#meeting-2025-07-30)
   * [Meeting 2025-07-02](#meeting-2025-07-02)
   * [Meeting 2025-06-25](#meeting-2025-06-25)
   * [Meeting 2025-06-18](#meeting-2025-06-18)
@@ -129,6 +130,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-07-30
+HBS, SB, MH
+* Plan for presentation work: second week in August, everyone think about turning the abstract into individual slides, and who would present each block of slides. So on August 13 we lay out the full outline.
+* SB worked on ATOP: pushed work in deriving branch to origin, but we will abandon that branch; then created deriving2 which is branched from pipeline, not dev. There are possible dependencies in the pipeline branch on the abandoned deriving branch.
+* Also changed the assemble process to add `@mode="add"` to every item which is missing `@mode`, to make things explicit. We agree this is a good idea.
+* We decided that all three of us imagine slightly different approaches to the deriving step: SB wants to preprocess the source to merge it with the customization before processing the combination; HBS wants to try pre-processing the source to enact all the required deletions before then applying the remaining instructions from the customization; and MH wants to build a single map of all actions required, and then process the source in one pass based on that map. Next week, MH and HBS will write a very basic test set consisting of a fully-derived source ODD and a customization, so that we can all experiment with our approaches using that test set.
 
 ## Meeting 2025-07-02
 SB, HBS, MH
