@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-08-06](#meeting-2025-08-06)
   * [Meeting 2025-07-30](#meeting-2025-07-30)
   * [Meeting 2025-07-02](#meeting-2025-07-02)
   * [Meeting 2025-06-25](#meeting-2025-06-25)
@@ -130,6 +131,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-08-06
+HBS, MH
+2025-08-06
+HBS, MH
+* Working in the dev branch, we created a very simple test suite for the derivation process, with the intention that the three of us can play around with our three different approaches to derivation using this test set, to get a sense of how practical each approach is.
+* Then we set up a presentation file for Krakow in Google Docs, and put an outline slide in it.
 
 ## Meeting 2025-07-30
 HBS, SB, MH
