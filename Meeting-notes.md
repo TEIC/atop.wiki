@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-08-13](#meeting-2025-08-13)
   * [Meeting 2025-08-06](#meeting-2025-08-06)
   * [Meeting 2025-07-30](#meeting-2025-07-30)
   * [Meeting 2025-07-02](#meeting-2025-07-02)
@@ -132,9 +133,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2025-08-13
+HBS, SB, MH
+* HBS and MH brought SB up to date on the new simple test materials for our approaches to deriving.
+* MH reported that those test materials were currently excluded from the regular test suite because they break the Jenkins build; when they're ready to be used as regular tests rather than dev materials, a little more sophistication will need to be added to the testing structure, since they function differently from the existing tests.
+* We discussed the Krakow presentation outline.
+* We looked at two ATOP-labelled tickets in the TEI repo and made some responses; HBS added one to the F2F agenda.
+
 ## Meeting 2025-08-06
-HBS, MH
-2025-08-06
 HBS, MH
 * Working in the dev branch, we created a very simple test suite for the derivation process, with the intention that the three of us can play around with our three different approaches to derivation using this test set, to get a sense of how practical each approach is.
 * Then we set up a presentation file for Krakow in Google Docs, and put an outline slide in it.
