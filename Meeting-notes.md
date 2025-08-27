@@ -2,6 +2,8 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2025-08-27](#meeting-2025-08-27)
+  * [Meeting 2025-08-20](#meeting-2025-08-20)
   * [Meeting 2025-08-13](#meeting-2025-08-13)
   * [Meeting 2025-08-06](#meeting-2025-08-06)
   * [Meeting 2025-07-30](#meeting-2025-07-30)
@@ -132,6 +134,16 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+
+## Meeting 2025-08-27
+MH, SB, HBS
+* We went through the presentation again, and made some changes; HBS will export it to ODP and put it in the repository with some font and style updates. MH and SB will look at it there.
+* We spent the rest of the meeting preparing for the patch release tomorrow and making tweaks to TCW22 to help us with that. 
+
+## Meeting 2025-08-20
+MH, SB
+* We worked on the conference presentation.
 
 ## Meeting 2025-08-13
 HBS, SB, MH
