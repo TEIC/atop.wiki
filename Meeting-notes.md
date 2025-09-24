@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2025-09-24](#meeting-2025-09-24)
   * [Meeting 2025-08-27](#meeting-2025-08-27)
   * [Meeting 2025-08-20](#meeting-2025-08-20)
   * [Meeting 2025-08-13](#meeting-2025-08-13)
@@ -135,6 +136,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2025-09-24
+HBS, MH, SB
+
+* First we tested and merged a PR to fix a build break on Jenkins.
+* We also discussed the issue/PR to add a third coordinate to `@points`.
+* With regard to ATOP, we acknowledged that we have completely failed to convince some key TEI brains that making `<schemaSpec>/@source` required is a good idea, mainly because we did not make an effort to explain why automated ODD-chain detection and processing is a good idea, having assumed that would be obvious. We resolved to first create a PR which adds `@source="tei:current"` explicitly to all the exemplars, as a sort of rhetorical gesture, and then to create an issue which requests that `<schemaSpec>/@source` be required, with a more well-thought-out argument pointing out the value of automated ODD chaining and the relatively small backward-incompatibility that would result from this valuable change. This at least would trigger a full discussion in Council, whereas at the paper there was little time and few people were engaged.
 
 ## Meeting 2025-08-27
 MH, SB, HBS
