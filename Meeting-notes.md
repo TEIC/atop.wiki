@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2025-10-01](#meeting-2025-10-01)
   * [Meeting-2025-09-24](#meeting-2025-09-24)
   * [Meeting 2025-08-27](#meeting-2025-08-27)
   * [Meeting 2025-08-20](#meeting-2025-08-20)
@@ -135,6 +136,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+##Meeting 2025-10-01
+MH, SB
+* SB brought his first work on derivation to the meeting, and we discussed it. We decided that:
+* The base ODD for a customization must be passed as a parameter, not discovered from the customization itself, because it may have had to be derived at a point earlier in the chain.
+* The first non-housekeeping passes must be a sequence of deletions, and we think that deleting `<elementSpec>`s first (along with any references to them) makes sense.
+* We considered the question of whether attribute classes should be processed in any particular order (for example, classes not members of other classes first, followed by those which are members of other classes), and determined that this is probably not necessary.
+* We pair-programmed the pass (pass03, following two housekeeping passes) which deletes `<elementSpec>`s and references to them; then we started testing these deletions, but didn't have time to finish.
 
 ## Meeting 2025-09-24
 HBS, MH, SB
