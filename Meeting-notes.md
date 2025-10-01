@@ -137,7 +137,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
-##Meeting 2025-10-01
+## Meeting 2025-10-01
 MH, SB
 * SB brought his first work on derivation to the meeting, and we discussed it. We decided that:
 * The base ODD for a customization must be passed as a parameter, not discovered from the customization itself, because it may have had to be derived at a point earlier in the chain.
