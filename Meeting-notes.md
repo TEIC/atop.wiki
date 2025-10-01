@@ -228,19 +228,19 @@ MH, SB
 
    * We started looking at particular cases of customizations of the contents of `<elementSpec>s, and determined that it is not clear to us when `@mode="change"` goes out of scope in a descendant tree. For example, in the case of an `<elementSpec>` with  `@mode="change"` such as this tree:
 
-~~~~~
+~~~xml
 <elementSpec module="transcr" ident="space" mode="change">
-    <attList>
-            <attDef ident="dim" mode="change">
-                     <valList mode="change">
-                        <valItem mode="add" ident="sloping">
-                           <gloss>At an angle</gloss>
-                        </valItem>
-                     </valList>
-         </attDef>
-    </attList>
+  <attList>
+    <attDef ident="dim" mode="change">
+      <valList mode="change">
+        <valItem mode="add" ident="sloping">
+          <gloss>At an angle</gloss>
+        </valItem>
+      </valList>
+    </attDef>
+  </attList>
 </elementSpec>
-~~~~~
+~~~
 
 if we remove `@mode="change"` from the `<attDef>`, the transformation with the current stylesheets results in the loss of the entire `<valList>`, leaving only the `<datatype>`. However, if we leave `@mode="change"` on the `<attDef>`, the result is what we expect: the new `<valItem>` is added to the current list. That means that a `@mode="change"` does not percolate down past the `<attDef>`. The Guidelines prose says of `@mode="change"`: "process identifiable children according to their modes; process unidentifiable children in replace mode; retain existing children where no replacement or change is provided". This isn't what actually happens; omitting `@mode` on `<attDef>` should have triggered an error because the default value is "add", but the attribute already exists, inherited from its `<classSpec>`, so an error should have been raised; however, what results is a borked version of the attribute from the class (no `<valList>`, just a `<datatype>`). So although the current Stylesheets don't process this as expected, ATOP should: in other words, we should raise an error when an `<attDef>` with the same `@ident` as an existing attribute either locally defined or inherited from a class appears without `@mode` or with `@mode="add"`. You should only be able to change, replace, or delete an attribute already present.
 
