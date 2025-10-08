@@ -143,10 +143,10 @@ SB, HBS, MH
 
 * Should there be a constraint that says you can only have one `<remarks>` element per language? (Raise a ticket.) The reason is that without `@ident` on `<remarks>`, you can't easily identify which one needs to be replaced, deleted, etc. Also, it's called `<remarks>`, not "remark". This constraint exists in tei_odds.odd, and our ticket should recommend moving this to P5.
 * We think there may be four sorts of base component in an ODD derivation:
-       * Original base ODD declaration element with no `@mode`.
-       * Customization ODD declaration element which is simply added, and has no other `@mode`.
-       * Customization ODD declaration element which specifies changes to be made to a base ODD declaration.
-       * Customization ODD declaration element which specifies changes to be made to another customization ODD declaration.
+    1. Original base ODD declaration element with no `@mode`.
+    2. Customization ODD declaration element which is simply added, and has no other `@mode`.
+    3. Customization ODD declaration element which specifies changes to be made to a base ODD declaration.
+    4. Customization ODD declaration element which specifies changes to be made to another customization ODD declaration.
     Of course these may be mixed and matched within one declaration.
 * We might consider implementing an internal mechanism using `memberOf/@except`, which we could use to clarify that an overridden `<attDef>` was originally derived from a class, but has lost its `@mode` because the changes have been carried out.
 * If we assume that all `@mode` attributes are acted on during derivation, and thus removed, then we can consider that the base ODD has no `@mode` attributes. And if we force-add `@mode='add'` where appropriate during assembly, then even if we treat both ODDs as a single document, we can easily see which components are from the customization and which from the base ODD; and we can determine when we have successfully finished the derivation (if as seems possible it might require recursion) when no `@mode` attributes are left.
