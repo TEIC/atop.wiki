@@ -142,9 +142,9 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 ## Meeting 2025-10-15
 SB, HBS, MH
 * There are three cases of customization where we do not know what the derivation stage should do, when an element is a member of a class, and overrides one of its attributes:
-       * The class containing the attribute is deleted.
-       * The attribute is deleted from the class. 
-       * The `<memberOf>` element in the element's `<elementSpec>` is deleted. 
+    * The class containing the attribute is deleted.
+    * The attribute is deleted from the class. 
+    * The `<memberOf>` element in the element's `<elementSpec>` is deleted. 
 * In all these cases, the current Stylesheets remove the attribute entirely, even from elements which have overrides.
 * It seems clear that the current Stylesheets have some awareness of where overrides take place, because when an attDef is overridden in the base ODD, then again in the customization, both are applied in the right order. However, we have currently only been able to test with a `<valList>` with `@mode="change"`; HBS will test what happens when the base ODD has `<valList mode="replace">`, while the customization ODD has a `<valItem mode="add">`.
 * @sydb raised the issue of what happens to model classes in transpile.xslt; we raised issue #55 on the ATOP repository.
