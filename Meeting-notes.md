@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2025-10-15](#meeting-2025-10-15)
   * [Meeting-2025-10-08](#meeting-2025-10-08)
   * [Meeting-2025-10-01](#meeting-2025-10-01)
   * [Meeting-2025-09-24](#meeting-2025-09-24)
@@ -137,6 +138,16 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-10-15
+SB, HBS, MH
+* There are three cases of customization where we do not know what the derivation stage should do, when an element is a member of a class, and overrides one of its attributes:
+       * The class containing the attribute is deleted.
+       * The attribute is deleted from the class. 
+       * The `<memberOf>` element in the element's `<elementSpec>` is deleted. 
+* In all these cases, the current Stylesheets remove the attribute entirely, even from elements which have overrides.
+* It seems clear that the current Stylesheets have some awareness of where overrides take place, because when an attDef is overridden in the base ODD, then again in the customization, both are applied in the right order. However, we have currently only been able to test with a `<valList>` with `@mode="change"`; HBS will test what happens when the base ODD has `<valList mode="replace">`, while the customization ODD has a `<valItem mode="add">`.
+* @sydb raised the issue of what happens to model classes in transpile.xslt; we raised issue #55 on the ATOP repository.
 
 ## Meeting 2025-10-08
 SB, HBS, MH
