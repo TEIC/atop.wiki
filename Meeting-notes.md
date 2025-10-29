@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2025-10-29](#meeting-2025-10-29)
   * [Meeting-2025-10-15](#meeting-2025-10-15)
   * [Meeting-2025-10-08](#meeting-2025-10-08)
   * [Meeting-2025-10-01](#meeting-2025-10-01)
@@ -138,6 +139,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-10-29
+SB, HBS, MH
+* Initial discussion of `<dataRef>` discovered that the three attributes which are within a choice `<attList>` on the `<dataRef>` `<elementSpec>` should all have `@usage="required"` because otherwise they all default to optional, meaning that you can create a "valid" `<dataRef>` without any of them. SB will open a ticket for this.
+* We looked at SB's considerable progress on the derivation_bis branch, and got into a discussion of whether we think each intermediate phase of an ODD should actually be a valid ODD. SB believes this is not necessary. MH believes that the idea that each phase results in a valid ODD is both principled and useful. So if you are deleting something, you should in the same pass delete all references to it. If you don't, then a) your intermediate ODD is not internally consistent, and b) you have the burden of remembering the additional references that you'll need to come back and delete later. Whatever the case, the current work does save copies of each intermediate stage so we can look at them.
 
 ## Meeting 2025-10-15
 SB, HBS, MH
