@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2025-11-05](#meeting-2025-11-05)
   * [Meeting-2025-10-29](#meeting-2025-10-29)
   * [Meeting-2025-10-15](#meeting-2025-10-15)
   * [Meeting-2025-10-08](#meeting-2025-10-08)
@@ -139,6 +140,10 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2025-11-05
+SB, MH
+* This meeting resulted in this issue: https://github.com/TEIC/TEI/issues/2840, which captures the whole discussion we had. 
 
 ## Meeting 2025-10-29
 SB, HBS, MH
