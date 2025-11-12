@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2025-11-12](#meeting-2025-11-12)
   * [Meeting-2025-11-05](#meeting-2025-11-05)
   * [Meeting-2025-10-29](#meeting-2025-10-29)
   * [Meeting-2025-10-15](#meeting-2025-10-15)
@@ -140,6 +141,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+
+## Meeting 2025-11-12
+MH, HBS
+* We worked on the initial ingestion phase (we're calling it "collection") of the derivation process, in the deriving_mdh branch.
 
 ## Meeting 2025-11-05
 SB, MH
