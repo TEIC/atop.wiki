@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2025-11-19](#meeting-2025-11-19)
   * [Meeting-2025-11-12](#meeting-2025-11-12)
   * [Meeting-2025-11-05](#meeting-2025-11-05)
   * [Meeting-2025-10-29](#meeting-2025-10-29)
@@ -142,6 +143,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+
+## Meeting 2025-11-12
+SB, HBS, MH
+
+* We initially reviewed a PR from SB for the Stylesheets Test suite, not strictly relevant to ATOP.
+* We talked through the work done last week, and discussed the difficulties arising from trying to sequence operations such as addition and deletion. It is difficult to determine if and when the base ODD content should be blended with the customization content. SB's approach assumes that this should happen immediately after the collection phase (the assembly of base ODD components that are specified through `<moduleRef>`s). This results of course in multiple instances of the same specification elements, each of which may contain modifications to the same content (so an elementSpec in the base ODD may for instance delete an attribute, while a customization for the same elementSpec could conceivably add it back). MH's approach was to keep the two collections separate throughout, treating the customization as a set of instructions to be enacted on the base ODD content, but of course as soon as `@mode="add"` instructions are carried out, there is content from the customization in the main ODD, and that content may itself incorporate further instructions -- you may add an `<elementSpec>` which then modifies an attribute -- so now there are instructions in both sets.
+* HBS suggested that processing might have to be recursive, cycling until all `@mode` attributes have been removed. This seems like it might be the solution.
+* This gave rise to a discussion about how ODD might develop for P6, and a GH ticket (https://github.com/TEIC/TEI/issues/2843).
 
 ## Meeting 2025-11-12
 MH, HBS
