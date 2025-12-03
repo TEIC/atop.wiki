@@ -147,7 +147,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 ## Meeting 2025-12-03
 SB, HBS, MH
 
-* We focused on the issue of which instances of `@ident` could or should be unique in a single ODD file, and through the discussion, we raised issues #2847 and #2848; we also discussed and closed issue #2845.
+* We focused on the issue of which instances of `@ident` could or should be unique in a single ODD file, and through the discussion, we raised issues https://github.com/TEIC/TEI/issues/2847 and https://github.com/TEIC/TEI/issues/2848; we also discussed and closed issue https://github.com/TEIC/TEI/issues/2845.
 
 ## Meeting 2025-11-12
 SB, HBS, MH
