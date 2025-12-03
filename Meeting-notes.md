@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2025-12-03](#meeting-2025-12-03)
   * [Meeting-2025-11-19](#meeting-2025-11-19)
   * [Meeting-2025-11-12](#meeting-2025-11-12)
   * [Meeting-2025-11-05](#meeting-2025-11-05)
@@ -143,6 +144,10 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2025-12-03
+SB, HBS, MH
+
+* We focused on the issue of which instances of `@ident` could or should be unique in a single ODD file, and through the discussion, we raised issues #2847 and #2848; we also discussed and closed issue #2845.
 
 ## Meeting 2025-11-12
 SB, HBS, MH
