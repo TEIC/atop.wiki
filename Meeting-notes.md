@@ -1,7 +1,8 @@
 # ATOP Meeting Notes
-Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2025), and then transfer them here.
+Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-01-21](#meeting-2026-01-21)
   * [Meeting-2025-12-03](#meeting-2025-12-03)
   * [Meeting-2025-11-19](#meeting-2025-11-19)
   * [Meeting-2025-11-12](#meeting-2025-11-12)
@@ -143,6 +144,19 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-01-21
+HBS, MH, SB (briefly)
+
+2026-01-21
+HBS, MH, SB
+
+* We discussed RV's claim that 
+    *  "I think we're coming to a consensus that components of a schemaSpec are uniquely identified by @ident + @prefix (or schemaSpec/@prefix or "tei_"). Why this is necessary when namespaces exist still makes my head hurt, but it's what we've got."
+    * We decided that this can't be right, because you cannot change a namespace while retaining the identity of an element; the current Stylesheets do not support this (they ignore any `<elementSpec>` with `@mode="change"` which applies a different namespace. Therefore we can continue to rely on our uniqueness-test which is a combination of `@ident` and namespace in force for the `<elementSpec>`.
+    * It is not practical to catch an error whereby a customization attempts to change an existing element and the change includes a new namespace, because the two `<elementSpec>`s are in different files, one in the base ODD and the other in the customization. So this error can only be detected at build time, when we might choose to raise an error (although the current Stylesheets do not).
+
+* We worked on the pipeline branch created by HBS and neglected for many months. We found a couple of inconsistencies in one of the main Schema ODD files and fixed these, then regenerated the schemas from it, and then worked on a build failure in the pipelining code itself. There is an invalidity problem caused by our validating p5subset.xml, but this ticket (https://github.com/TEIC/TEI/issues/2832) and the resulting PR should fix this in the next release of TEI.
 
 ## Meeting 2025-12-03
 SB, HBS, MH
