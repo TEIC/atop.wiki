@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-01-28](#meeting-2026-01-28)
   * [Meeting-2026-01-21](#meeting-2026-01-21)
   * [Meeting-2025-12-03](#meeting-2025-12-03)
   * [Meeting-2025-11-19](#meeting-2025-11-19)
@@ -145,11 +146,20 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2026-01-28
+MH, SB
+
+* We agreed on names of construct identification functions: `atop:unique-ident()` (which is unchanged) and `atop:common-ident()` (which Syd had called what-I-specify() locally on the "deriving" branch, but luckily had not checked-in that horrible name, yet.)
+* We set out to determine whether there is a natural order to the processing of e.g. adds, deletes, replaces and changes. We tested a case where the `@type` attribute was deleted from its class, but was at the same time overridden in member `<elementSpec>`s, and we determined that the current Stylesheets behave according to the specification, in that:
+    *  An override of an attribute without `@mode` is treated as `@mode="add"`, meaning that the attribute appears on the element. No components of the original `<classSpec>` definition are inherited.
+    *  An override of an attribute with `@mode="add"` causes the attribute to appear on the element. No components of the original `<classSpec>` definition are inherited.
+    *  An override of an attribute with `@mode="change"` does not result in the attribute appearing on the element, because there is nothing to change.
+    *  The attribute is of course dropped whenever there is no override.
+
+* This on the face of it suggests that deletions are processed before overrides; or at least that `<classSpec>`s are processed before `<elementSpec>`s; but in fact the current Stylesheets seem to use a single pass to process everything, and therefore the order might be accidental or in document order, and if we were to change the sequence of tagdocs elements in the base ODD, the behaviour might be different. This remains to be investigated.
+
 ## Meeting 2026-01-21
 HBS, MH, SB (briefly)
-
-2026-01-21
-HBS, MH, SB
 
 * We discussed RV's claim that 
     *  "I think we're coming to a consensus that components of a schemaSpec are uniquely identified by @ident + @prefix (or schemaSpec/@prefix or "tei_"). Why this is necessary when namespaces exist still makes my head hurt, but it's what we've got."
