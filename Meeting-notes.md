@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-02-04](#meeting-2026-02-04)
   * [Meeting-2026-01-28](#meeting-2026-01-28)
   * [Meeting-2026-01-21](#meeting-2026-01-21)
   * [Meeting-2025-12-03](#meeting-2025-12-03)
@@ -145,6 +146,23 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+
+## Meeting 2026-02-04
+SB, MH
+
+* Output of derive.xslt — What should value of schemaSpec/@source be? Possibilities:
+    *  same as input
+    *  there should be no schemaSpec/@source
+    *  atop:USED_TO_BE_{value of input schemaSpec/@source}
+    *  atop:NONE
+    *  tei:NONE
+    *  . (i.e., dot for "here, now, this")
+* An example on the `<schemaSpec>` spec page shows this:
+    *  `<schemaSpec ident="Bare-plus" source="tei_bare.compiled.odd" start="TEI">`
+  suggesting that it should be the filename of the base ODD as compiled/derived. Since that file is transient, we considered using the filename of the pre-derived base ODD instead. The example clearly comes from a scenario where the ODD chain has to be manually compiled in stages. However, in ATOP, we might consider that the derived file, being transient, doesn't need any source attribute at all. Unless debugging is turned on, we will presumably delete it after the schema is generated. After some discussion, SB and MH decided on atop:DERIVED. Some value is required, unfortunately, because absence of the attribute means the default tei:current is assumed, and that would be misleading.
+* Note for the future: if/when we have a schema for derived files, it should insist on this value.
+* Following this, we worked on SB's derivation code, in particular on the [first?] replace pass, trying to determine whether all replacements can be done in one pass, or whether there is a requirement for multiple replacement passes.
 
 ## Meeting 2026-01-28
 MH, SB
