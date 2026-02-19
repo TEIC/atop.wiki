@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-02-19](#meeting-2026-02-19)
   * [Meeting-2026-02-04](#meeting-2026-02-04)
   * [Meeting-2026-01-28](#meeting-2026-01-28)
   * [Meeting-2026-01-21](#meeting-2026-01-21)
@@ -147,6 +148,20 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2026-02-19
+SB, MH
+
+* Meeting schedule for future:
+    *  The new meeting time will be Tuesdays 08.30 Pacific, 11.30 Eastern, and 17.30 CET.
+
+* What should `common-ident()` return for elements that have `@mode` but do not have `@ident`?
+    *  Those elements are: `<defaultVal>`, `<valDesc>`, and `<valList>`; also `<classes>` [change,replace] & `<memberOf>` [add,delete]
+    *  Also, should it (`common-ident()`) be renamed if it is not relying on `@ident`?
+    *  In all .xml, .tei, & .odd files in our repo we have 1,484 `<valList>`s:
+        *  1308 in attDef with 0 valList siblings
+        *  144 in content with 0 valList siblings
+        *  32 in alternate with 0 valList siblings
+* MH believes this problem is similar to the issue with `<gloss>`, `<desc>`, and `<remarks>`, where our previous discussions, and issue https://github.com/TEIC/TEI/issues/2729, have centered around whether one or more of these elements, if supplied in the context of an ancestor `@mode="change"`, should replace all of the existing such elements, or should be selectively matched against only those in the base ODD which share the same `@xml:lang`; and if the latter, then what should happen to any such element lacking `@xml:lang`, either in the base ODD or in the customization. `<remarks>` is an additional oddity in that it has `@ident` but not `@mode`. 
 
 ## Meeting 2026-02-04
 SB, MH
