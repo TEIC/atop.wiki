@@ -152,7 +152,8 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 SB, MH
 
 * Meeting schedule for future:
-    *  The new meeting time will be Tuesdays 08.30 Pacific, 11.30 Eastern, and 17.30 CET.
+    *  The new meeting time will be Tuesdays @ 16.30 UTC = 08.30 Pacific, 11.30 Eastern, and 17.30 CET.
+        * We will have to hammer out exactly when the 03-18 & 03-25 meetings will be due to DST mis-match.
 * What should `common-ident()` return for elements that have `@mode` but do not have `@ident`?
     *  Those elements are: `<defaultVal>`, `<valDesc>`, and `<valList>`; also `<classes>` [change,replace] & `<memberOf>` [add,delete]
     *  Also, should it (`common-ident()`) be renamed if it is not relying on `@ident`?
