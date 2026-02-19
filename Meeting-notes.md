@@ -153,7 +153,6 @@ SB, MH
 
 * Meeting schedule for future:
     *  The new meeting time will be Tuesdays 08.30 Pacific, 11.30 Eastern, and 17.30 CET.
-
 * What should `common-ident()` return for elements that have `@mode` but do not have `@ident`?
     *  Those elements are: `<defaultVal>`, `<valDesc>`, and `<valList>`; also `<classes>` [change,replace] & `<memberOf>` [add,delete]
     *  Also, should it (`common-ident()`) be renamed if it is not relying on `@ident`?
