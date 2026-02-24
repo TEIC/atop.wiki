@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-02-24](#meeting-2026-02-24)
   * [Meeting-2026-02-19](#meeting-2026-02-19)
   * [Meeting-2026-02-04](#meeting-2026-02-04)
   * [Meeting-2026-01-28](#meeting-2026-01-28)
@@ -147,6 +148,21 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-02-24
+SB, MH, HBS
+
+
+   * SB has created a new test directory for deriving, which will be checked in.
+   * HBS will update the pipeline code to hard-code the name of the XSLT for deriving (which we previously thought would be a generated lib for each chain deriving step); since we're now no longer taking that approach, that filename (derive\_deriver.xslt) can be hard-coded. This change will be made in the pipeline branch, and then the objective will be to merge those changes into the dev and deriving\_bis branches.
+   * SB will merge his new tests into dev, and thence into deriving\_bis.
+   * MH will investigate writing the deriving specification in the form of an AI prompt, to investigate whether this is a good approach for documentation itself, and perhaps for generating an alternative derivation script.
+   * We discussed the possibility of submissions to the conference on P6 ODD issues, and how to coordinate submissions with the deadline, which comes before the Council F2F.
+
+
+
+
+
 
 ## Meeting 2026-02-19
 SB, MH
