@@ -159,8 +159,13 @@ SB, MH, HBS
 ## Meeting 2026-03-17
 SB, MH, HBS
 
+   * We worked on post-deletion cleanup in derive.xslt.
+
 ## Meeting 2026-03-03
 SB, MH, HBS
+
+   * HBS merged dev into pipeline, then pipeline back into dev, making all of the pipeline work part of dev. Then we discussed nomenclature, and settled on `oddToSchemas` as the name for the target which does everything (figures out the pipeline, writes the temporary Ant file to manage the process, then runs that file).
+   * Another discussion revolved around the name for the documents which go into the derivation process; `$atop:pSource` is the (assembled and derived) precursor ODD, provided as a parameter, and the other file is the customization, which is the actual input to the derive.xslt. The term `base ODD` is reserved for the initial ODD in the chain, which will usually be p5subset, but of course may not always be. 
 
 ## Meeting 2026-02-24
 SB, MH, HBS
