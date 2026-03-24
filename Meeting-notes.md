@@ -2,6 +2,9 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-03-24](#meeting-2026-03-24)
+  * [Meeting-2026-03-17](#meeting-2026-03-17)
+  * [Meeting-2026-03-03](#meeting-2026-03-03)
   * [Meeting-2026-02-24](#meeting-2026-02-24)
   * [Meeting-2026-02-19](#meeting-2026-02-19)
   * [Meeting-2026-02-04](#meeting-2026-02-04)
@@ -149,9 +152,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
-## Meeting 2026-02-24
+
+## Meeting 2026-03-24
 SB, MH, HBS
 
+## Meeting 2026-03-17
+SB, MH, HBS
+
+## Meeting 2026-03-03
+SB, MH, HBS
+
+## Meeting 2026-02-24
+SB, MH, HBS
 
    * SB has created a new test directory for deriving, which will be checked in.
    * HBS will update the pipeline code to hard-code the name of the XSLT for deriving (which we previously thought would be a generated lib for each chain deriving step); since we're now no longer taking that approach, that filename (derive\_deriver.xslt) can be hard-coded. This change will be made in the pipeline branch, and then the objective will be to merge those changes into the dev and deriving\_bis branches.
