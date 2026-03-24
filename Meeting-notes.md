@@ -154,7 +154,9 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 
 ## Meeting 2026-03-24
-SB, MH, HBS
+SB, MH
+   * Looking at the original Stylesheets, we note that they allow multiple `<schemaSpec>` elements to be part of the ODD file, with one specified by `@ident` as the target; `tei_customization.odd` does not allow multiple `<schemaSpec>`s, and for ATOP, we have decided not to handle cases where there are multiple `<schemaSpec>`s in the same customization.
+   * Next, we looked at the possibility of creating a map of customization elements to their base ODD equivalents, based on an expanded version of the function `atop:common-ident()`. This would need to be expanded to include gloss, desc, and remarks elements, and in those cases, to incorporate their `@xml:lang` attribute. In the absence of `@xml:lang` on any of these elements, or in the ancestor tree (i.e., ancestor-or-self::*[@xml:lang][1]/@xml:lang), "en" should be assumed. Since we expect the number of elements in the customization to be smaller than that in the base ODD under normal circumstances, the map keys should be customization elements and the values base ODD elements. The current version of the function relies on the local name, namespace, and `@ident`, but for descendant elements, we will need an additional mechanism to distinguish them; possibly the chain of ancestor `@ident`s, combined with its `@xml:lang`?
 
 ## Meeting 2026-03-17
 SB, MH, HBS
