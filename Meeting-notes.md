@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-04-14](#meeting-2-26-04-14)
   * [Meeting-2026-03-31](#meeting-2026-03-31)
   * [Meeting-2026-03-24](#meeting-2026-03-24)
   * [Meeting-2026-03-17](#meeting-2026-03-17)
@@ -153,12 +154,18 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2026-04-14
+SB, HBS, MH
+
+   * We focused on the comprehensive test ODD MH has been working on, identifying a couple of obvious errors and fixing them, and also determining that the tei_customization schema is the wrong schema for this particular ODD, because it isn't really sensitive to multilingual content issues, which are important for the deriving phase.
+   *  MH will continue adding new permutations to the test ODD, and will also start building a Schematron ruleset which tests each of the particular issues exemplified in the ODD. The test process will be to run the deriving phase, then run the Schematron on the result. Of course, the same ODD can be run through the entire ATOP process eventually, becoming one of the standard test ODDs in the normal way.
+
 ## Meeting 2026-03-31
 SB, MH, HBS
 
-We considered the mechanisms for specifying the namespace of an attribute (if not the empty namespace), and determined that the current Stylesheets do not handle prefixes in the `@ident` of an `<attDef>` except if the prefix is “xlink:” (or “xml:”, of course). It turns out “xlink:” is special-cased in the Stylesheets. The template "generateOutput" in file odd2relax.xsl hard-codes a binding of the XLink namespace to “xlink:”.
+   * We considered the mechanisms for specifying the namespace of an attribute (if not the empty namespace), and determined that the current Stylesheets do not handle prefixes in the `@ident` of an `<attDef>` except if the prefix is “xlink:” (or “xml:”, of course). It turns out “xlink:” is special-cased in the Stylesheets. The template "generateOutput" in file odd2relax.xsl hard-codes a binding of the XLink namespace to “xlink:”.
 
-We believe that ATOP should reject as invalid any `attDef/@ident` that contains a colon, other than those that start with “xml:“ — ODD writers should use the `@ns` of `<attDef>`, and instance writers should (of course) make up a prefix to use for that namespace. We think this invalidity should be flagged (probably using a Schematron `<cosntraintSpec>`) by the pre-processing schema (probably to be called atop.odd or ATOP.odd), and thus the actual XSLT need never worry about it.
+   * We believe that ATOP should reject as invalid any `attDef/@ident` that contains a colon, other than those that start with “xml:“ — ODD writers should use the `@ns` of `<attDef>`, and instance writers should (of course) make up a prefix to use for that namespace. We think this invalidity should be flagged (probably using a Schematron `<cosntraintSpec>`) by the pre-processing schema (probably to be called atop.odd or ATOP.odd), and thus the actual XSLT need never worry about it.
 
 Furthermore, SB thinks (and I _think_ MH & HBS agree) we should raise a ticket against the Stylesheets to remove the magic of "xlink:" (with deprecation). 
 
