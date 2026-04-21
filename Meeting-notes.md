@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-04-21](#meeting-2026-04-21)
   * [Meeting-2026-04-14](#meeting-2026-04-14)
   * [Meeting-2026-03-31](#meeting-2026-03-31)
   * [Meeting-2026-03-24](#meeting-2026-03-24)
@@ -153,6 +154,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-04-21
+SB, MH
+
+   * We worked on the TEI ticked for `<interleave>`, which has not yet been merged, because we will need to handle it in the transpile phase of ATOP.
 
 ## Meeting 2026-04-14
 SB, HBS, MH
