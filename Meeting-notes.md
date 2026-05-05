@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-05-05](#meeting-2026-05-05)
   * [Meeting-2026-04-21](#meeting-2026-04-21)
   * [Meeting-2026-04-14](#meeting-2026-04-14)
   * [Meeting-2026-03-31](#meeting-2026-03-31)
@@ -154,6 +155,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-05-05
+SB, HBS, MH
+   * We discussed conventions for inline documentation, and the question of how to escape parentheses at the command line when they are part of an XPath parameter passed to Saxon (backslashes).
+   * We decided that, in general, `@expand-text="true"` could be specified on the root `<xsl:stylesheet>` of our XSLT programs. 
+   * We discussed the question of whether a derived ODD could be validated using `p5odds.rng`, and we believe that it probably can and should be, since any derived ODD may be the source for a subsequent customization in the chain. This also means that we can use our own deriving.sch schema to validate it. We tested that by validating our atop-local copy of `p5subset.xml` against `deriving.sch`, and (after fixing a bug in the Schematron itself) confirmed that it worked.
 
 ## Meeting 2026-04-21
 SB, MH
