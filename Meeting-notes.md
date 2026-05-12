@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-05-12](#meeting-2026-05-12)
   * [Meeting-2026-05-05](#meeting-2026-05-05)
   * [Meeting-2026-04-21](#meeting-2026-04-21)
   * [Meeting-2026-04-14](#meeting-2026-04-14)
@@ -155,6 +156,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-05-12
+SB, HBS, MH
+   * We addressed the problem of how to handle a customization's modification of `<*Spec>` element children which lack `@mode`. This is where we ended up:
+   * For `<gloss>` and `<desc>`, every element in the base ODD and in the customization has an explicit or an inferred (from ancestors) `@xml:lang`. Based on these, where the customization element matches the base ODD element, then it replaces it. Importantly, because the base language of the customization (and therefore the derived ODD) may be different from that of the base ODD, any such element without `@xml:lang` which is going to end up in the derived ODD must be explicitly decorated with `@xml:lang` based on its source effective language.
+   * For `<equiv>`, every instance in both the source and the customization gets copied over; these do not need to be decorated with `@xml:lang`.
+   * For `<altIdent>`, the problem is much more complicated, because `<altIdent>` has two purposes: allowing multiple element definitions to be used with the same element name, and be used in different contexts; and also to replace the element name itself in a schema in e.g. a specific language. The problem is knowing what to do when both the base ODD and the customization have `<altIdent>`s with no explicit `@xml:lang`. 
+   * A further note: if P6 retains anything like ODD, we should consider that any element that is subject to modification, deletion, or replacement, should have an explicit identifier or at least an unambiguous algorithm should be able to identify it; and it should also have `@mode`. This would reduce the complexity of ODD processing considerably; so much of the P5 ODD processor's work consists of tortuous inference. 
 
 ## Meeting 2026-05-05
 SB, HBS, MH
