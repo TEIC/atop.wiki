@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-05-19](#meeting-2026-05-19)
   * [Meeting-2026-05-12](#meeting-2026-05-12)
   * [Meeting-2026-05-05](#meeting-2026-05-05)
   * [Meeting-2026-04-21](#meeting-2026-04-21)
@@ -156,6 +157,17 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+
+## Meeting 2026-05-19
+
+SB, HBS, MH
+
+Short meeting.
+
+   * We discussed whether we need to process the base ODD in a derivation mode in order to realize any internal modifications (such as overriding an `<attDef>` inherited from a class) before enacting the downstream customization.
+   * We discussed whether it would make sense to decorate all relevant elements with `@atop:mode` as the first stage, in order to make it easier to process later. The question here is whether this would result in anything different from `ancestor-or-self::*[@mode][1]/@mode`.
+   * Action on MDH to discover what the current stylesheets do when the base ODD p5subset.xml overrides e.g. the `<valList>` for  e.g. `@type`, but then the downstream customization adds a new `<valItem>`: does that work (in which case the first modification is done prior to the customization), or does it fail (in which case the downstream customization ignores the prior modification)?
 
 ## Meeting 2026-05-12
 SB, HBS, MH
