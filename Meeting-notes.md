@@ -166,23 +166,23 @@ SB, MH
 SB & MH
 
    * Discussing the issue of nested `<classSpec>`s, we decided that the first stage in fully realizing `<attDef>`s in a base ODD (which we believe needs to happen before a customization can be applied to it) requires determining the nesting order of `<classSpecs>`; in other words, we should process ancestor `<classSpec>`s before their children, and at the same time we can detect and raise errors in the case of circular class membership. To do this:
-    *  FOR EACH `<classSpec>` that does not have a `<memberOf>` child
-    *  find each `<classSpec>` that has a `<memberOf>` that refers to it
-    *  process that, and then move on to its members
-    *  as you go keep a growing list of all the `@ident`s of `<classSpec>`s as you process them
-    *  if the `@ident` you are processing is on the growing list, error out, this means that you have circular class membership, which is not allowed.
+           * FOR EACH `<classSpec>` that does not have a `<memberOf>` child
+           * find each `<classSpec>` that has a `<memberOf>` that refers to it
+           * process that, and then move on to its members
+           * as you go keep a growing list of all the `@ident`s of `<classSpec>`s as you process them
+           * if the `@ident` you are processing is on the growing list, error out, this means that you have circular class membership, which is not allowed.
    * We are going to need to make a presentation to Council on this to find out what happens in the following case:
-    *  class att.A defines attr @X
-    *  class att.B is a member of att.A
-    *  class att.B overrides @X (with `<attDef mode="change">`)
-    *  element `<duck>` is a member of class att.B
-    *  it (`<duck>`) overrides @X (with `<attDef mode="change">`)
-    *  now a customization comes along and deletes att.A
-    *  what the F happens to `duck/@X`?
+           * class att.A defines attr @X
+           * class att.B is a member of att.A
+           * class att.B overrides @X (with `<attDef mode="change">`)
+           * element `<duck>` is a member of class att.B
+           * it (`<duck>`) overrides @X (with `<attDef mode="change">`)
+           * now a customization comes along and deletes att.A
+           * what the F happens to `duck/@X`?
 
    * Options are:
-    *  Since it now has no ancestor, it doesn't really exist, and therefore an error should be raised.
-    *  Since its direct ancestor, in att.B, still exists and is fully realized, `duck/@X` should be realized as a modification of `att.B/@X`.
+           * Since it now has no ancestor, it doesn't really exist, and therefore an error should be raised.
+           * Since its direct ancestor, in att.B, still exists and is fully realized, `duck/@X` should be realized as a modification of `att.B/@X`.
 
    * The presentation should start from the simpler case of att.A/@X directly to `<duck>`, where `att.A` is deleted.
 
