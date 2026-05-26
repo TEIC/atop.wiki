@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-05-26](#meeting-2026-05-26)
   * [Meeting-2026-05-19](#meeting-2026-05-19)
   * [Meeting-2026-05-12](#meeting-2026-05-12)
   * [Meeting-2026-05-05](#meeting-2026-05-05)
@@ -159,12 +160,36 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
 
+## Meeting 2026-05-26
+SB, MH
+2026-05-26
+SB & MH
+
+   * Discussing the issue of nested `<classSpec>`s, we decided that the first stage in fully realizing `<attDef>`s in a base ODD (which we believe needs to happen before a customization can be applied to it) requires determining the nesting order of `<classSpecs>`; in other words, we should process ancestor `<classSpec>`s before their children, and at the same time we can detect and raise errors in the case of circular class membership. To do this:
+    *  FOR EACH `<classSpec>` that does not have a `<memberOf>` child
+    *  find each `<classSpec>` that has a `<memberOf>` that refers to it
+    *  process that, and then move on to its members
+    *  as you go keep a growing list of all the `@ident`s of `<classSpec>`s as you process them
+    *  if the `@ident` you are processing is on the growing list, error out, this means that you have circular class membership, which is not allowed.
+   * We are going to need to make a presentation to Council on this to find out what happens in the following case:
+    *  class att.A defines attr @X
+    *  class att.B is a member of att.A
+    *  class att.B overrides @X (with `<attDef mode="change">`)
+    *  element `<duck>` is a member of class att.B
+    *  it (`<duck>`) overrides @X (with `<attDef mode="change">`)
+    *  now a customization comes along and deletes att.A
+    *  what the F happens to `duck/@X`?
+
+   * Options are:
+    *  Since it now has no ancestor, it doesn't really exist, and therefore an error should be raised.
+    *  Since its direct ancestor, in att.B, still exists and is fully realized, `duck/@X` should be realized as a modification of `att.B/@X`.
+
+   * The presentation should start from the simpler case of att.A/@X directly to `<duck>`, where `att.A` is deleted.
+
 ## Meeting 2026-05-19
 
 SB, HBS, MH
-
 Short meeting.
-
    * We discussed whether we need to process the base ODD in a derivation mode in order to realize any internal modifications (such as overriding an `<attDef>` inherited from a class) before enacting the downstream customization.
    * We discussed whether it would make sense to decorate all relevant elements with `@atop:mode` as the first stage, in order to make it easier to process later. The question here is whether this would result in anything different from `ancestor-or-self::*[@mode][1]/@mode`.
    * Action on MDH to discover what the current stylesheets do when the base ODD p5subset.xml overrides e.g. the `<valList>` for  e.g. `@type`, but then the downstream customization adds a new `<valItem>`: does that work (in which case the first modification is done prior to the customization), or does it fail (in which case the downstream customization ignores the prior modification)?
