@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-06-02](#meeting-2026-06-02)
   * [Meeting-2026-05-26](#meeting-2026-05-26)
   * [Meeting-2026-05-19](#meeting-2026-05-19)
   * [Meeting-2026-05-12](#meeting-2026-05-12)
@@ -159,11 +160,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2026-06-02
+SB, MH
+* ToDo: SB to check with HBS to see if this is still a good meeting time
+* We looked at two of the existing unsolved ambiguities in ODD processing that are preventing us from proceeding with derivation: the nested `<attDef>` problem discussed last week, and the evaporating wrapper attribute problem raised in Slack by SB. MH will write a presentation on the former, and SB on the latter; then we will ask for an opportunity to present these to Council, generate a discussion, and vote on a solution for each. If we cannot do this at a live Council meeting, we will make the presentations available and ask Council to read, comment, and vote on Slack or in GitHub discussion.
 
 ## Meeting 2026-05-26
 SB, MH
-2026-05-26
-SB & MH
 
 * Discussing the issue of nested `<classSpec>`s, we decided that the first stage in fully realizing `<attDef>`s in a base ODD (which we believe needs to happen before a customization can be applied to it) requires determining the nesting order of `<classSpecs>`; in other words, we should process ancestor `<classSpec>`s before their children, and at the same time we can detect and raise errors in the case of circular class membership. To do this:
     *   FOR EACH `<classSpec>` that does not have a `<memberOf>` child
