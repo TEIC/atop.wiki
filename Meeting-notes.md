@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-06-09](#meeting-2026-06-09)
   * [Meeting-2026-06-02](#meeting-2026-06-02)
   * [Meeting-2026-05-26](#meeting-2026-05-26)
   * [Meeting-2026-05-19](#meeting-2026-05-19)
@@ -159,6 +160,10 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-06-09
+HBS, MH, SB
+We worked through the presentations created for the next Council meeting by SB and MH, and some minor fixes were suggested.
 
 ## Meeting 2026-06-02
 SB, MH
