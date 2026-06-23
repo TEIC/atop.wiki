@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-06-23](#meeting-2026-06-23)
   * [Meeting-2026-06-09](#meeting-2026-06-09)
   * [Meeting-2026-06-02](#meeting-2026-06-02)
   * [Meeting-2026-05-26](#meeting-2026-05-26)
@@ -160,6 +161,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-06-23
+MH & SB
+* Worked on PR #2915 (issue #2913) following Council's decision on June 22 to allow singleton children of grouping elements in content models; merged that PR.
+* Updated `p5subset.xml` in the Stylesheets repo dev branch to ensure any fallout from the above merge was handled.
+* Started a new document, TCW33, in the Documentation repo, where we will finally start to lay out a proper specification for an ODD processor. MH suggests that one way to test the clarity and completeness of this specification will be to hand it to a coding LLM and ask it to create an ODD processor on the basis of it.
+* Reviewed issue #2840, realizing that the Council decision to make `@module` required everywhere is a step too far; specified some contexts where it's impractical and undesirable, one where it's desirable (`<elementSpec>`, which we can now proceed with), and several which need further consideration.
 
 ## Meeting 2026-06-09
 HBS, MH, SB
