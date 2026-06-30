@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-06-30](#meeting-2026-06-30)
   * [Meeting-2026-06-23](#meeting-2026-06-23)
   * [Meeting-2026-06-09](#meeting-2026-06-09)
   * [Meeting-2026-06-02](#meeting-2026-06-02)
@@ -161,6 +162,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-06-30
+MH & SB
+* Worked on PR #2918, and after debugging and fixing tests, we merged it. All `<remarks>` elements will now have usable `@ident` values.
+* Updated TCW20 in the Documentation repository to explain this requirement, and the mechanism for creating consistent `@ident` values.
 
 ## Meeting 2026-06-23
 MH & SB
