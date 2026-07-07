@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-07-07](#meeting-2026-07-07)
   * [Meeting-2026-06-30](#meeting-2026-06-30)
   * [Meeting-2026-06-23](#meeting-2026-06-23)
   * [Meeting-2026-06-09](#meeting-2026-06-09)
@@ -162,6 +163,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-07-07
+MH & SB
+* SB encountered a problem passing the param atop:pSource into the XSLT processing at the command line. This turned out to be because "If the parameter name is in a non-null namespace, the parameter can be given a value using the syntax {uri}localname=value" (from Saxon docs). 
+* Q: Should grouping element (`<alternate>`, `<interleave>`, `<sequence>`) with only 1+ `<empty>` children also be deleted? The `atop:has-no-content-content(.)` says no, my raw code says yes. :-) We decided that any combination of `<empty>` elements or the absence of any elements should result in a single `<empty>` element.
+    *   We think it (the `<alternate>`, `<interleave>`, or `<sequence>` that now has only `<empty>` children) should be replaced by a single `<empty>`.
+    *   Corollary: If a `<content>` ends up with no children (because we have deleted its child), we need to insert an `<empty>` child.
+* ODD specification problem: When a customization provides a `<valList>` inside a `<content>` element, it is by no means clear what should happen. If the `<valList>` has no `@mode` or it has `@mode="add"`, then one option is to put the `<valList>` in alternation with the existing content model. However, if the `<valList>` has `@mode="change"`, and there is an existing `<valList>` in the source content model, it's difficult to know if one should replace or add -- in other words, in one should replace the entire `<valList>`, or add these items. Because `@mode` on `<valList>` is optional, and its default is "add", it can be misaligned with the `@mode` attribute on the parent element. This is compounded by the problem that `<content>` has no `@mode`, so the assumption is that its contents would normally replace those of the source, but because its descendant `<val*>` elements can have `@mode`, that expectation may need to be reinterpreted.
 
 ## Meeting 2026-06-30
 MH & SB
