@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-07-14](#meeting-2026-07-14)
   * [Meeting-2026-07-07](#meeting-2026-07-07)
   * [Meeting-2026-06-30](#meeting-2026-06-30)
   * [Meeting-2026-06-23](#meeting-2026-06-23)
@@ -163,6 +164,12 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-07-14
+HBS, MH, SB
+* Created a branch and added Schematron rules for issue #2840.
+* Tests failed, but because of a problem in dev, caused by a merge in the Stylesheets repo.
+* Worked on the problem inherited from the Stylesheets merge (magical ns declaration for xlink was no longer provided by the Stylesheets, so P5 files needed to have declarations added).
 
 ## Meeting 2026-07-07
 MH & SB
