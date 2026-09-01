@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-09-01](#meeting-2026-09-01)
   * [Meeting-2026-08-25](#meeting-2026-08-25)
   * [Meeting-2026-07-14](#meeting-2026-07-14)
   * [Meeting-2026-07-07](#meeting-2026-07-07)
@@ -165,6 +166,10 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-09-01
+MH, SB
+* Discussed the possibility of using AI to draft the derivation stage of the processing. The initial requirement would be a specification detailed enough for AI to act on, which we can build out in TCW33, and which we surely need anyway, so while SB continues to work on the current draft of derivation, we agreed to collaborate on writing that specification. Any interaction with an AI codewriter would also surface further ambiguities or deficiencies in the specification as we have inherited it.
 
 ## Meeting 2026-08-25
 HBS, MH, SB
