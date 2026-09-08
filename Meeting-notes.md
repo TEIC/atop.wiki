@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-09-01](#meeting-2026-09-08)
   * [Meeting-2026-09-01](#meeting-2026-09-01)
   * [Meeting-2026-08-25](#meeting-2026-08-25)
   * [Meeting-2026-07-14](#meeting-2026-07-14)
@@ -166,6 +167,14 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+
+## Meeting 2026-09-08
+HBS, MH, SB
+
+* Reviewed SB’s progress in derivation concerning the processing of `constraintSpec` and multiple-language support.
+* Opened issues [#2966](https://github.com/TEIC/TEI/issues/2966) and [#2967](https://github.com/TEIC/TEI/issues/2967)
+
 
 ## Meeting 2026-09-01
 MH, SB
