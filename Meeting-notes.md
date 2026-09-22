@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-09-22](#meeting-2026-09-22)
   * [Meeting-2026-09-08](#meeting-2026-09-08)
   * [Meeting-2026-09-01](#meeting-2026-09-01)
   * [Meeting-2026-08-25](#meeting-2026-08-25)
@@ -169,12 +170,17 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
 
+## Meeting 2026-09-22
+MH, SB
+* Went through tickets (both issues & PRs) labelled ATOP on TEI/ and Stylesheets/ repositories, and selected several for discussion at tomorrow’s Council meeting; put them on the [agenda](https://docs.google.com/document/d/1wLLkHfyZLCyTPosxjpfAbA6iuorZvMLJDD5MGAXu26c/edit?pli=1&tab=t.0).
+* We looked at the case of a `dataSpec[@mode eq 'change']/content/valList/valItem[@mode eq 'delete']`, and determined that since the `<valList>` has no `@mode`, it defaults to "add", which means that the deletion is paradoxical. The assembly process should have raised a warning or outright error, or validation should have prevented the situation. The current Stylesheets do the wrong thing both with and without the correct specification of `mode="change"` on the `<valList>`. Action on SB to submit a ticket to the Stylesheets repo for this.
+* We considered SB’s question of an `<equiv>` child of a *Spec element with mode="change", and decided that ATOP should simply follow the (silly) rules specified at the end of 23.8.1, to wit the customization `<equiv>`s “win” and replace those of the base ODD’s. 
+
 ## Meeting 2026-09-08
 HBS, MH, SB
 
 * Reviewed SB’s progress in derivation concerning the processing of `constraintSpec` and multiple-language support.
 * Opened issues [#2966](https://github.com/TEIC/TEI/issues/2966) and [#2967](https://github.com/TEIC/TEI/issues/2967)
-
 
 ## Meeting 2026-09-01
 MH, SB
