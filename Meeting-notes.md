@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-10-06](#meeting-2026-10-06)
   * [Meeting-2026-09-22](#meeting-2026-09-22)
   * [Meeting-2026-09-08](#meeting-2026-09-08)
   * [Meeting-2026-09-01](#meeting-2026-09-01)
@@ -169,6 +170,9 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2026-10-06
+MH, SB
+ * We worked on the XSpec in the issue-50-assemble-testing branch, which had been stalled due to a context problem since January. Eventually we figured out that the problem was that the XSpec processor compiles its XSLT files into a subfolder called "xspec", so any relative URI which was established from content in the XSpec file itself would end up being inaccurate; adding a ../ to the URI solves the problem. 
 
 ## Meeting 2026-09-22
 MH, SB
