@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-10-27](#meeting-2026-10-27)
   * [Meeting-2026-10-06](#meeting-2026-10-06)
   * [Meeting-2026-09-22](#meeting-2026-09-22)
   * [Meeting-2026-09-08](#meeting-2026-09-08)
@@ -169,6 +170,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-10-27
+SB, MH
+ * We briefly discussed SB's work on the `<valList>` processing, during which it became clear that processing at the level of the `<attDef>` or the `<valList>` itself is problematic; instead, the XSLT cascade needs to proceed down so that individual requirements to delete, replace, or modify `<valItem>`s can be handled by their own templates. In other words, the cascade needs to maintain state via `@mode`, or (probably better) via a tunnelled parameter (a feature not available when the original stylesheets were written, but which enables as many values as required to be transmitted to downstream templates). 
+ * This insight led to a more abstract discussion of how ODD might be better specified so that it is much easier to process, leading to issue #2996.
 
 ## Meeting 2026-10-06
 MH, SB
