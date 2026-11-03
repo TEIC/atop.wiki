@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-11-03](#meeting-2026-11-03)
   * [Meeting-2026-10-27](#meeting-2026-10-27)
   * [Meeting-2026-10-06](#meeting-2026-10-06)
   * [Meeting-2026-09-22](#meeting-2026-09-22)
@@ -170,6 +171,13 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+## Meeting 2026-11-03
+HBS, MH
+ * In preparation for the Council meeting the next day, we looked at three ATOP-related issues on the TEI repo: 
+    *   For #2966, we did some explicit testing so that the issue is ready for a decision by Council.
+    *   On #2929, we determined that we don't yet have a recommendation to bring forward, but we could still have a useful discussion.
+    *   On #2877 we proposed a choice between two options for Council to consider. 
 
 ## Meeting 2026-10-27
 SB, MH
