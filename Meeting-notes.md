@@ -2,6 +2,7 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting-2026-11-03](#meeting-2026-11-10)
   * [Meeting-2026-11-03](#meeting-2026-11-03)
   * [Meeting-2026-10-27](#meeting-2026-10-27)
   * [Meeting-2026-10-06](#meeting-2026-10-06)
@@ -171,6 +172,19 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-05-04](#meeting-2022-05-04)
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
+
+
+## Meeting 2026-11-10
+
+HBS, SB, MH
+
+   * Yes, need to apply templates because `<valList>` might be in mode=change, thus need to interogate each valItem.
+   * We confirmed that `<valList>` as a child of `<elementSpec>` is now deprecated, and `<valList>` as a child of `<macroSpec>` and `<dataSpec>` is now disallowed (as a corrigible error).
+       * This means ATOP never has to worry about `<valList>` anywhere other than `<content>` and `<attDef>`; we don’t even have to make our schema reject it. (But we do have to make sure this detail stays in Syd’s head!)
+   * We poked around and realized PR #2306 has been done as deprecation.
+       * Put entry on TEI Calendar a week or two before end-of-deprecation to remind ourselves to make real change
+       * Created new “Status: Pending (Deprecation)" label, and applied it to this PR
+   * Reviewed and tweaked PR #2888’s branch, LingSIG/lingsig-att.linguistic.dependency. Presuming all tests pass on Jenkins SB will merge in a few hours.
 
 ## Meeting 2026-11-03
 HBS, MH
