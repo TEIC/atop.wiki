@@ -2,6 +2,9 @@
 Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei-atop-2026), and then transfer them here.
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
+  * [Meeting 2026-12-08](#meeting-2026-12-08)
+  * Meeting 2026-12-01: SB & MH worked on a tei-oxygen ticket
+  * Meeting 2026-11-24: SB, MH, & HBS worked on a TEI ticket
   * [Meeting-2026-11-10](#meeting-2026-11-10)
   * [Meeting-2026-11-03](#meeting-2026-11-03)
   * [Meeting-2026-10-27](#meeting-2026-10-27)
@@ -173,6 +176,11 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
   * [Meeting 2022-04-27](#meeting-2022-04-27)
   * [Meeting 2022-04-20](#meeting-2022-04-20)
 
+## Meeting 2026-12-08
+
+SB & MH
+
+Worked (quite fruitfully) on debugging derive.xslt.
 
 ## Meeting 2026-11-10
 
