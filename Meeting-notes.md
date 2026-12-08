@@ -3,7 +3,7 @@ Note that we _take_ notes on the [scratchpad](https://annuel2.framapad.org/p/tei
 
 - [ATOP Meeting Notes](#atop-meeting-notes)
   * [Meeting 2026-12-08](#meeting-2026-12-08)
-  * Meeting 2026-12-01: SB & MH worked on a tei-oxygen ticket
+  * Meeting 2026-12-01: SB & MH worked on an oxygen-tei ticket
   * Meeting 2026-11-24: SB, MH, & HBS worked on a TEI ticket
   * [Meeting-2026-11-10](#meeting-2026-11-10)
   * [Meeting-2026-11-03](#meeting-2026-11-03)
