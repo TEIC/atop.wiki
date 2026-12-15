@@ -20,3 +20,6 @@ Because they're scoped only for the attribute itself, they can/should be simple 
 
 ### Re TEI Stylesheets issue #624: external references from a customization
 A customization ODD may contain references to external resources which need to be retrieved. However, we don't believe that a potentially infinite sequence of nested references should be handled by ATOP (and it isn't handled by the Stylesheets either). Any external specification which is referenced in a customization ODD should already be self-contained; in other words, the author of the customization is responsible for resolving any external references in any external file pointed at by the customization before building the schema.
+
+### Re the multiple passes in the Derivation stage
+The cleanup pass which up to now has been pass07, and which does things like add the `<empty/>` element to empty `<content>` elements, should be the final pass of all, since for all preceding passes we have no requirement for that kind of fix.
